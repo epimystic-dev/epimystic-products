@@ -1,0 +1,34 @@
+{
+ "households": 4000,
+ "orders": 3853,
+ "groups": 9444,
+ "repaired": 3030,
+ "impossible": 523,
+ "evenings": 436,
+ "secretsPut": 1268,
+ "rings": 190,
+ "steps": 2773,
+ "back": 900,
+ "tangles": {
+  "all": 24,
+  "finished": 23,
+  "same": 24
+ },
+ "large": [
+  {
+   "things": 45,
+   "out": 29,
+   "repairs": 7,
+   "exact": true,
+   "ms": 7
+  },
+  {
+   "things": 120,
+   "out": 82,
+   "repairs": 10,
+   "exact": true,
+   "ms": 65
+  }
+ ],
+ "checks": 71484
+}

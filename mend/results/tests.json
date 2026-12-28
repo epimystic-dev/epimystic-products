@@ -1,0 +1,134 @@
+{
+ "checks": 68401,
+ "seconds": 61,
+ "parts": {
+  "heal": {
+   "rounds": 1100,
+   "healed": 1003,
+   "within": 732,
+   "beyond": 271,
+   "refused": 97,
+   "moved": 427,
+   "pieces": 20846
+  },
+  "each": {
+   "places": 5621,
+   "cuts": 1169,
+   "runs": 847
+  },
+  "bears": {
+   "more": 220,
+   "over": 110,
+   "stretches": 220
+  },
+  "power": {
+   "cuts": 1144
+  },
+  "stop": {
+   "stops": 78
+  },
+  "hand": {
+   "times": 47
+  },
+  "says": {
+   "offers": 518
+  },
+  "life": {
+   "rounds": 900,
+   "healed": 545,
+   "refused": 66,
+   "nothing": 274,
+   "hands": 287
+  },
+  "places": {
+   "rounds": 170,
+   "choices": 1088,
+   "few": 502,
+   "helped": 292,
+   "not": 388,
+   "anew": 152
+  },
+  "python": {
+   "healed": 34,
+   "refused": 14,
+   "gathered": 12
+  }
+ },
+ "said": [
+  [
+   "sums",
+   "The fast way against the definition, with a multiplication done bit by bit (wasm, relaxed)",
+   "15,372 sums closed; 260 times as many blocks missing as there are sums, all healed; all 386 choices of up to 4 of 10 blocks healed"
+  ],
+  [
+   "heal",
+   "1,100 files and folders made up by chance, damaged by chance in the file, the companion or both (flipped bits, stretches overwritten, ends cut or doubled, bytes cut out or put in, files lost)",
+   "732 within the promise, all healed exactly. 271 beyond it and healed exactly all the same, 97 beyond it and refused with nothing changed. None was healed wrongly. Each of the 20,846 damaged blocks and leaves was named, and no other"
+  ],
+  [
+   "each",
+   "A file of 230 bytes and its companion of 9,216: every single byte changed (of the words at its beginning every sixteenth), every length at which the file can be cut or be too long, stretches from everywhere to everywhere",
+   "5,621 bytes, 1,169 ends, 847 stretches: each named and healed exactly, or beyond the promise and refused"
+  ],
+  [
+   "bears",
+   "Mend taken at its word: as many more damaged blocks as it says it could still bear, by chance and in the worst places, or one stretch of the length it says",
+   "220 times healed exactly, with one more in the worst place refused 110 times. 220 stretches healed exactly"
+  ],
+  [
+   "power",
+   "The power cut after every single step of protecting, renewing, healing, healing onto another disk, laying into pieces, gathering and making a piece again, on disks with and without second names for a file. What had not been pressed to the disk was lost",
+   "1,144 cuts. Every file was as before or as it should become, what was damaged was still there, and beginning again finished it"
+  ],
+  [
+   "disk",
+   "Places that the disk cannot read, a disk that is full at every possible point, files held by another program",
+   "27 times healed around unreadable places; 72 times too little room, nothing changed; 12 times the held file left alone and healed later"
+  ],
+  [
+   "stop",
+   "Stopped by hand at every moment at which it can be stopped",
+   "78 times everything was as before"
+  ],
+  [
+   "ways",
+   "Files changed on purpose, moved, new, two damaged copies, a disk that shows damage twice, dates that shift by a time zone, foreign leaves, names that lead out of the folder, empty files and folders",
+   "each told apart and answered as it should be"
+  ],
+  [
+   "hand",
+   "What a person wrote: saved again, saved every hour on the hour, saved while it was healed, written after a power cut in what lay there, corrected in a damaged file that was kept, protected from a second window, thrown away on purpose, held open",
+   "47 times it was not called damage, was not replaced unasked, and was still there"
+  ],
+  [
+   "names",
+   "Names of up to 255 signs, names that were devices once, files that can only be read, a stick that is pulled out, healing onto another disk",
+   "28 times healed exactly, or said in plain words before anything was made"
+  ],
+  [
+   "says",
+   "The numbers it says: how much is borne at sizes up to 30 GB and seven strengths, what is lost and what can come back, one and many, what lies on one disk, what is in the list",
+   "518 promises, none larger than what is borne. Each sentence was right"
+  ],
+  [
+   "life",
+   "900 lives of files made up by chance: damaged, lost, edited, given other names, replaced by older versions, protected anew, on disks of every kind",
+   "545 times healed, 66 refused, 274 with nothing to do. No healing was wrong, no content was gone, and none of the 287 files that a person had changed was called damaged or replaced unasked"
+  ],
+  [
+   "places",
+   "170 files and folders laid into 2 to 9 pieces",
+   "1,088 choices of enough pieces: each brought all of it back. 502 choices of one too few: refused. With all pieces damaged at once 292 came back exactly and 388 were refused. 152 pieces were made again, byte for byte the same"
+  ],
+  [
+   "python",
+   "`heal.py`, a second program in another language. It was written from the description below alone, by an author who never saw the first",
+   "34 damaged files and folders healed exactly, 10 refused, 12 gathered from pieces, 4 refused with too few"
+  ],
+  [
+   "threads",
+   "A file of 11 MB with and without threads, all at once and in up to 40 strips one after the other",
+   "the same companion and pieces, byte for byte, 4 times; all healed"
+  ]
+ ]
+}

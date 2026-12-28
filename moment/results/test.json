@@ -1,0 +1,24 @@
+{
+ "moments": 500,
+ "flips": 2400,
+ "sealSigns": 172,
+ "keySigns": 106,
+ "attacked": 160,
+ "moves": 2131,
+ "attackedOpen": 107,
+ "attackedShut": 53,
+ "styles": 19,
+ "chats": 228,
+ "draws": 60000,
+ "even": [
+  0.1,
+  1.4,
+  1.3,
+  0
+ ],
+ "numbers": 6000,
+ "numbersAsked": 688,
+ "sentences": 13478,
+ "longest": 282625,
+ "checks": 44079
+}

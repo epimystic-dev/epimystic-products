@@ -1,0 +1,38 @@
+{
+ "checks": 9688,
+ "reading": {
+  "checks": 564,
+  "seconds": 1
+ },
+ "words": {
+  "checks": 812,
+  "seconds": 0
+ },
+ "finding": {
+  "checks": 8225,
+  "seconds": 2
+ },
+ "folders": {
+  "checks": 10,
+  "seconds": 1
+ },
+ "server": {
+  "checks": 77,
+  "seconds": 7
+ },
+ "tried": {
+  "damagedFiles": 500,
+  "filesMadeToHoldItUp": 9,
+  "textsCut": 400,
+  "resultsHeldAgainstTheText": 2696,
+  "phrases": 60,
+  "questionsCountedAgain": 25,
+  "otherWords": {
+   "asked": 177,
+   "bringOthers": 47,
+   "others": 59,
+   "sameSubject": 26,
+   "byChance": 5
+  }
+ }
+}

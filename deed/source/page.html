@@ -1,0 +1,77 @@
+<!doctype html>
+<!-- Copyright 2026 Epimystic. SPDX-License-Identifier: Apache-2.0 -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Epimystic Deed</title>
+<link house>
+<link rel="stylesheet" href="page.css">
+</head>
+<body>
+<div class="page">
+  <aside>
+    <p class="band"><b>EPIMYSTIC</b></p>
+    <h1>Deed<sup class="tm">&trade;</sup></h1>
+    <p class="deck">Every deed knows its undoing.</p>
+    <section id="writing">
+      <label for="text">Write what shall be done, one act on each line</label>
+      <textarea id="text" rows="14" spellcheck="false" autocomplete="off"></textarea>
+      <ul id="faults" class="small warn" role="status"></ul>
+      <p id="file" class="soft small"></p>
+      <p class="row small"><button type="button" class="quiet" id="open">Open a file</button><button type="button" class="quiet" id="save">Save it</button><button type="button" class="quiet" id="empty">Begin empty</button></p>
+      <form id="where" class="small" hidden><label for="place" id="wherename">Where is the file?</label><input id="place" autocomplete="off" spellcheck="false" placeholder="C:\my deeds\move.deed"><p class="row"><button class="quiet" id="wherego">Open it</button><button type="button" class="quiet" id="choose">Choose it</button><button type="button" class="quiet" id="wherenot">Leave it</button></p></form>
+      <p class="row small"><label class="inline" for="examples">Look at</label><select id="examples"></select></p>
+      <details id="learn">
+        <summary>How to write it</summary>
+        <dl id="how"></dl>
+      </details>
+    </section>
+    <section id="reading" hidden>
+      <p class="label">What was to be done</p>
+      <div id="lines"></div>
+      <p class="row small"><button type="button" class="quiet" id="again">Write another one</button><button type="button" class="quiet" id="take">Take this text</button></p>
+    </section>
+    <section id="earlier" hidden><h2>Deeds so far</h2><div id="broken" class="small warn"></div><ul id="deeds"></ul></section>
+  </aside>
+  <main>
+    <figure><svg id="figure" role="img" aria-label="The acts of this deed as dots on a line, and below each what takes it back"></svg></figure>
+    <section id="question" hidden><p id="asks" tabindex="-1"></p><p class="row"><button type="button" class="go" id="yes">Yes</button><button type="button" class="quiet" id="no">No</button></p></section>
+    <section id="says" aria-live="polite"><h2 id="head" tabindex="-1"></h2><div id="more"></div></section>
+    <p id="note" class="warn" role="alert"></p>
+    <div id="start" hidden><p class="label">How to write it</p></div>
+    <div id="table" hidden><p id="base" class="soft small"></p><p class="titles small soft" aria-hidden="true"><span></span><span>What happens</span><span>What takes it back</span></p><ol id="acts"></ol></div>
+    <section id="deeds2"><div id="programs"></div><div id="kept"></div><p id="changed" class="warn" role="status"></p>
+      <p class="row" id="does"><button type="button" class="go" id="do" hidden>Carry it out</button><button type="button" class="quiet" id="halt" hidden>Stop, and take it apart</button><button type="button" class="go" id="goon" hidden>Go on</button><button type="button" class="quiet" id="back" hidden>Take it apart</button><button type="button" class="quiet" id="leave" hidden>I have undone this act by hand</button><button type="button" class="quiet" id="close" hidden>Close it</button><button type="button" class="quiet" id="forget" hidden>Forget it</button></p>
+      <p id="way" class="soft small"></p></section>
+  </main>
+  <footer class="band"><span>An Epimystic product</span><button type="button" class="quiet" id="openlimits">What it cannot do</button></footer>
+</div>
+<dialog id="closing">
+  <h2>Close this deed?</h2>
+  <p id="closes"></p>
+  <ul id="goes" class="plain small"></ul>
+  <div id="works" class="warn"></div>
+  <p class="row"><button type="button" class="go" id="closeyes">Close it</button><button type="button" class="quiet" data-close autofocus>Leave it open</button></p>
+</dialog>
+<dialog id="limits">
+  <h2>What it cannot do</h2>
+  <ul class="plain">
+    <li>It cannot look into a program. A program can do anything on this computer that you can do, and Deed knows only what the deed says about it. The undoing you write for a program is yours: it has to work also when the program came only part of the way, and it must do no harm if it runs twice. What someone has changed in its folder since is copied aside before, but only where no more than 5,000 files and folders lie there.</li>
+    <li>It cannot know if a deed is good for you. It says what would happen, and shows the reasons of whoever wrote it as they are written. Whether you want that is yours to decide.</li>
+    <li>It cannot call back what has left the computer: a message, an upload, a payment. The deed has to say so, and then the way back ends there.</li>
+    <li>While a deed is being carried out, others can see it half done. Only at its end is it whole. What someone does in the same places at the same moment can be mistaken for the deed&rsquo;s own, and a file that arrives at a place in the very instant in which the deed fills it is replaced.</li>
+    <li>What another program holds open cannot be moved. Then the act fails, or the way back waits until you have closed that program.</li>
+    <li>It keeps files and folders. It does not keep databases, the registry, services or other settings of Windows.</li>
+    <li>Whatever may have to come back is kept until you close the deed. That needs room on the drive.</li>
+    <li>A changed file and what is put back after a program are copies with the old rights. The day a thing was first made, its owner, and the dates and marks of folders are not carried over.</li>
+    <li>It works on drives with a letter. On sticks and cards that are formatted as FAT or exFAT, and on drives in the network, a power cut can leave more disorder than Deed can foresee.</li>
+    <li>A program that a program has started and let go of completely can go on running without Deed seeing it.</li>
+  </ul>
+  <p><button type="button" class="go" data-close>Close</button></p>
+</dialog>
+<script src="page.js"></script>
+</body>
+</html>

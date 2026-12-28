@@ -1,0 +1,84 @@
+{
+ "sentences": {
+  "laws": 1214,
+  "rows": 72840
+ },
+ "dust": {
+  "1": 103,
+  "2": 170,
+  "3": 214,
+  "4": 487,
+  "5": 30703,
+  "6": 31956,
+  "7": 31962,
+  "byHand": 67245
+ },
+ "worlds": {
+  "to": 1200,
+  "large": 8,
+  "least": 21,
+  "most": 83,
+  "parts": 733,
+  "deep": 1108,
+  "twice": 2
+ },
+ "players": {
+  "1": {
+   "worlds": 5,
+   "tell": 7,
+   "blind": 13
+  },
+  "2": {
+   "worlds": 7,
+   "tell": 8,
+   "blind": 12
+  },
+  "3": {
+   "worlds": 12,
+   "tell": 8,
+   "blind": 13
+  },
+  "4": {
+   "worlds": 10,
+   "tell": 9,
+   "blind": 29
+  },
+  "5": {
+   "worlds": 8,
+   "tell": 15,
+   "blind": 25
+  },
+  "6": {
+   "worlds": 4,
+   "tell": 15,
+   "blind": 37
+  },
+  "8": {
+   "worlds": 2,
+   "tell": 15,
+   "blind": 18
+  }
+ },
+ "telling": {
+  "rows": 431,
+  "middle": 50,
+  "worst": 73
+ },
+ "asked": {
+  "games": 64,
+  "early": 5479,
+  "fooled": 6,
+  "near": 79,
+  "passed": 0,
+  "asked": 192,
+  "short": 25,
+  "unfair": 0
+ },
+ "made": {
+  "made": 845,
+  "refused": 55,
+  "typos": 53676,
+  "passed": 2
+ },
+ "checks": 10326
+}

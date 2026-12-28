@@ -1,0 +1,16 @@
+deed A release goes out
+# Everything happens in a folder that this deed makes for itself. The program that sends only pretends to.
+# Look at what is said about act 5: something that can still fail comes after it.
+let place be "{here}\a release"
+
+do "parts\a small program.deed"
+  let place be "{place}"
+copy "{place}\work" to "{place}\release 1.1"
+change in "{place}\release 1.1\about.txt" "version 1.0" to "version 1.1"
+run node check.js in "{place}\release 1.1"
+  expect it says "nothing is missing"
+  there is nothing to undo, because it only looks
+run node send.js in "{place}"
+  expect file "{place}\sent to everyone.txt"
+  this cannot be taken back, because then everyone has it
+remove "{place}\work\old notes.txt"

@@ -1,0 +1,98 @@
+<!doctype html>
+<!-- Copyright 2026 Epimystic. SPDX-License-Identifier: Apache-2.0 -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src data:; base-uri 'none'; form-action 'none'">
+<title>Epimystic Promise</title>
+<link house>
+<link rel="stylesheet" href="page.css">
+</head>
+<body>
+<div class="page">
+  <aside>
+    <p class="band"><b>EPIMYSTIC</b></p>
+    <h1>Promise<sup class="tm">&trade;</sup></h1>
+    <p class="deck">What have I promised, and can all of it be kept?</p>
+
+    <section class="ask">
+      <h2>Before you promise</h2>
+      <p class="line"><label for="newhours">Something that takes</label><input id="newhours" inputmode="decimal" autocomplete="off" placeholder="12"><span>hours</span></p>
+      <p id="honest" aria-live="polite" class="soft">Say how long it takes, and see the earliest day you can honestly name.</p>
+      <p><button type="button" class="go" id="promiseit" hidden>Promise it</button></p>
+    </section>
+
+    <details id="hours" open>
+      <summary><h2>My hours</h2><span class="soft small" id="hourssay"></span></summary>
+      <p class="soft small">What you can really give on each day, after sleep, meals and everything else.</p>
+      <div id="week" role="group" aria-label="Hours on each day of the week"></div>
+      <p class="line small"><label for="left">Still left of today</label><input id="left" inputmode="decimal" autocomplete="off"><span>hours</span></p>
+      <ul id="different" class="small"></ul>
+      <button type="button" class="quiet small" id="adddifferent">A day that is different</button>
+    </details>
+
+    <p class="row small"><button type="button" class="quiet" id="save">Save to a file</button><button type="button" class="quiet" id="open">Open a file</button><button type="button" class="quiet" id="example">Look at an example</button><button type="button" class="quiet" id="before" hidden>Bring back what was here before</button><input type="file" id="file" accept=".json,application/json" hidden></p>
+  </aside>
+
+  <main>
+    <p id="note" role="status"></p>
+    <section id="answer" aria-live="polite"></section>
+    <figure id="chart"></figure>
+    <section>
+      <div class="titleline"><h2>What I have promised</h2><button type="button" class="quiet" id="add">Add a promise</button></div>
+      <ul id="list"></ul>
+    </section>
+    <section id="money">
+      <div class="titleline"><h2>And money</h2></div>
+      <div id="moneysays"></div>
+      <p class="line small"><label for="hand">In hand now</label><input id="hand" inputmode="decimal" autocomplete="off" placeholder="0"><label for="unit">in</label><input id="unit" maxlength="6" autocomplete="off" placeholder="&#8377;, &euro;, $"></p>
+      <div class="twolists">
+        <div><h3>I have promised to pay</h3><ul id="out"></ul><button type="button" class="quiet small" id="addout" aria-label="Add what I have promised to pay">Add</button></div>
+        <div><h3>Promised to me</h3><ul id="come"></ul><button type="button" class="quiet small" id="addcome" aria-label="Add what is promised to me">Add</button></div>
+      </div>
+    </section>
+    <section id="mirror"></section>
+  </main>
+  <footer class="band"><span>An Epimystic product</span><button type="button" class="quiet" id="openlimits">What it cannot do</button></footer>
+</div>
+
+<dialog id="edit" aria-labelledby="edittitle"><form method="dialog">
+  <h2 id="edittitle"></h2>
+  <label>What do you promise? <input name="what" maxlength="120" required autocomplete="off"></label>
+  <label>To whom? <input name="to" maxlength="60" autocomplete="off" placeholder="myself"></label>
+  <div class="pair"><label>Hours it still takes <input name="hours" inputmode="decimal" required autocomplete="off"></label><label>Done by the evening of <input name="by" type="date" required></label></div>
+  <details><summary>More</summary>
+    <label>It cannot be begun before <input name="from" type="date"></label>
+    <label>It is a part of <select name="of"></select></label>
+  </details>
+  <p class="warn" role="alert"></p>
+  <p class="row"><button class="go" value="save">Write it down</button><button type="button" class="quiet" data-close>Cancel</button></p>
+</form></dialog>
+
+<dialog id="end" aria-labelledby="endtitle"><form method="dialog">
+  <h2 id="endtitle"></h2>
+  <div id="endbody"></div>
+  <p class="warn" role="alert"></p>
+  <p class="row"><button class="go" value="yes" id="endyes"></button><button type="button" class="quiet" data-close>Not yet</button></p>
+</form></dialog>
+
+<dialog id="limits" aria-labelledby="limitstitle">
+  <h2 id="limitstitle">What it cannot do</h2>
+  <ul class="plain">
+    <li>It knows your promises only as you wrote them. What you promised and did not write down breaks the sum without a sign.</li>
+    <li>The hours are your own estimate. It can tell you, after a few kept promises, how far your estimates lie from what things take.</li>
+    <li>It treats work as something that can be divided over the days. What has to be done in one piece may need more room than it shows.</li>
+    <li>It does not know that one thing has to be finished before another can begin, except by the day you give.</li>
+    <li>It says what fits. It does not say what matters. Which promise you move is for you and the other person to decide.</li>
+    <li>It is no financial advice. It adds and subtracts what you wrote, and nothing else.</li>
+    <li>It does not measure you. A broken promise is a fact about a promise.</li>
+  </ul>
+  <p><button type="button" class="go" data-close>Close</button></p>
+</dialog>
+
+<script src="promise.js"></script>
+<script src="page.js"></script>
+</body>
+</html>

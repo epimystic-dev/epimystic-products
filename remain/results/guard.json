@@ -1,0 +1,38 @@
+{
+ "byHand": 233,
+ "ordinaryByHand": 323,
+ "danger": 32,
+ "calm": 27,
+ "cards": 4000,
+ "codes": 5906,
+ "telephoneMade": 1000,
+ "recovery": 1500,
+ "sheaf": 1800,
+ "passwords": 6000,
+ "passwordsSeen": 5955,
+ "numbers": 6000,
+ "likeCards": 28,
+ "telephones": 3000,
+ "plain": 3000,
+ "second": {
+  "secrets": 282,
+  "refused": 249,
+  "ordinary": 572,
+  "refusedWithoutNeed": 3,
+  "need": 268,
+  "heard": 254,
+  "calm": 245,
+  "wrong": 2
+ },
+ "firstLook": {
+  "need": 148,
+  "heard": 89,
+  "calm": 161,
+  "wrong": 5,
+  "secrets": 55,
+  "refused": 48,
+  "ordinary": 99,
+  "refusedWithoutNeed": 1
+ },
+ "checks": 33729
+}

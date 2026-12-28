@@ -1,0 +1,35 @@
+{
+ "level": 7,
+ "when": "2026-11-25T10:53:38.447Z",
+ "node": "v26.13.1",
+ "rows": [
+  {
+   "file": "noise4m_four_times.bin",
+   "size": 16777216,
+   "seed": 4201855,
+   "held": false,
+   "ok": true,
+   "tc": 152.387,
+   "tu": 190.801
+  },
+  {
+   "file": "text_four_times.txt",
+   "size": 6221312,
+   "seed": 203888,
+   "held": false,
+   "ok": true,
+   "tc": 39.671,
+   "tu": 52.739
+  },
+  {
+   "file": "zeros_16m.bin",
+   "size": 16777216,
+   "seed": 23,
+   "held": false,
+   "ok": true,
+   "tc": 84.875,
+   "tu": 106.302
+  }
+ ],
+ "note": "Seed only: condensed, unfolded and compared with the original on one computer."
+}

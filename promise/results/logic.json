@@ -1,0 +1,19 @@
+{
+ "checks": 50439,
+ "lives": 4000,
+ "tooMuch": 1923,
+ "livesWithLate": 1136,
+ "hoursInThem": 11402,
+ "money": 3000,
+ "waysToWrite": 66,
+ "sumsInOtherStyles": 136,
+ "damaged": 4000,
+ "refused": 2646,
+ "taken": 1354,
+ "milliseconds": {
+  "120 promises over a year": 290,
+  "60 promises, far too many": 460,
+  "a promise in the year 2199 among ten": 241,
+  "and no hours on any day": 579
+ }
+}

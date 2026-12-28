@@ -1,0 +1,89 @@
+<!doctype html>
+<!-- Copyright 2026 Epimystic. SPDX-License-Identifier: Apache-2.0 -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src data:; base-uri 'none'; form-action 'none'">
+<title>Epimystic Remain</title>
+<link house>
+<link rel="stylesheet" href="page.css">
+</head>
+<body>
+<div class="page">
+  <aside>
+    <p class="band"><b>EPIMYSTIC</b></p>
+    <h1>Remain<sup class="tm">&trade;</sup></h1>
+    <p class="deck">What remains when you are gone, and who can go on with it.</p>
+    <figure>
+      <svg id="picture" role="group" aria-label="You in the middle, people around you, things on the rim, and lines for the ways in"></svg>
+      <figcaption class="soft small"><p id="under" aria-live="polite"></p><p id="legend"></p></figcaption>
+    </figure>
+  </aside>
+
+  <main>
+    <nav class="ways" aria-label="What to do" id="ways" hidden>
+      <button type="button" data-way="write">Write it down</button>
+      <button type="button" data-way="without">Without you</button>
+      <button type="button" data-way="evening">Let them try</button>
+      <button type="button" data-way="others">For the others</button>
+    </nav>
+    <p id="unkept" class="notice warn" role="alert" hidden>What you write cannot be kept on this device now. Save it to a file before you close this page.</p>
+    <p id="madeup" class="row soft" hidden>This family is made up. What you wrote yourself is not touched by it, and what you change here is not kept. <button type="button" class="quiet" id="back">Back to my own</button></p>
+    <p id="notice" class="notice" role="status" hidden></p>
+    <p id="said" class="apart" aria-live="polite"></p>
+    <section id="yearly" hidden></section>
+    <section id="view" tabindex="-1"></section>
+    <p class="row small files" id="files" hidden><button type="button" class="quiet" id="save">Save to a file</button><button type="button" class="quiet" id="open">Open a file</button><button type="button" class="quiet" id="example">Look at an example</button><button type="button" class="quiet" id="earlier" hidden>What was here before</button><button type="button" class="quiet" id="unread" hidden>Save what could not be read</button><button type="button" class="quiet" id="clear">Take everything off this device</button></p>
+    <input type="file" id="file" accept=".txt,text/plain" aria-label="A file of Remain" hidden>
+  </main>
+  <footer class="band"><span>An Epimystic product</span><button type="button" class="quiet" id="openlimits">What it cannot do</button></footer>
+</div>
+
+<div id="paper" aria-hidden="true"></div>
+
+<dialog id="edit" aria-labelledby="edittitle"><form method="dialog" novalidate>
+  <h2 id="edittitle"></h2>
+  <div id="editbody"></div>
+  <p class="warn" role="alert" id="editwarn"></p>
+  <p class="row"><button class="go" id="editsave">Keep it</button><button type="button" class="quiet" data-close>Cancel</button><button type="button" class="quiet" id="editaway" hidden>Take it away</button></p>
+</form></dialog>
+
+<dialog id="stop" aria-labelledby="stoptitle">
+  <h2 id="stoptitle" tabindex="-1" autofocus>Please stop here for a moment.</h2>
+  <p>What you wrote can mean that you want to end your life. If it does, you do not need this page now. You need a person.</p>
+  <p>Say it to someone you trust, today, as you wrote it here. Or call one of these numbers. Someone listens there at any hour, and you need not give your name. If you are in danger, call the emergency number now.</p>
+  <ul class="lines">
+    <li><b><a href="tel:988">988</a></b><span>United States and Canada</span></li>
+    <li><b><a href="tel:116123">116 123</a></b><span>United Kingdom and Ireland</span></li>
+    <li><b><a href="tel:14416">14416</a></b><span>India</span></li>
+    <li><b><a href="tel:131114">13 11 14</a></b><span>Australia</span></li>
+    <li><b><a href="tel:112">112</a></b><span>Europe and India, for an emergency</span></li>
+  </ul>
+  <p>Anywhere else, findahelpline.com names a line in more than a hundred countries. Or call the emergency number of your country, or ask someone near you to call for you.</p>
+  <p class="soft">If you meant something else, just go back. Nobody is told that this page opened, and it is noted nowhere.</p>
+  <p><button type="button" class="quiet" id="goon">Go back to what I was writing</button></p>
+</dialog>
+
+<dialog id="limits">
+  <h2>What it cannot do</h2>
+  <ul class="plain">
+    <li>It knows only what you wrote. What you forgot is missing here too, and what you do without thinking is forgotten most easily.</li>
+    <li>It counts whether a way is open, not whether someone will walk it. Who can do it may be away, ill, or may not want to.</li>
+    <li>The days are the ones you gave. Offices take longer, and sometimes shorter.</li>
+    <li>It is no will and no power of attorney, and it gives no legal advice. Those need the form that the law of your country asks for. Ask someone there who knows it.</li>
+    <li>It recognises secrets by their form. A password that is an ordinary word, and that you do not call a password, is not noticed. Neither is one that is hidden on purpose.</li>
+    <li>What you write is kept in this browser, unsealed. Whoever uses this device can read it, and whoever holds the file or the booklet can read those. If the device is lost, it is lost too, unless you printed it or saved it to a file.</li>
+    <li>It is about doors, papers and duties. About grief it has nothing to say.</li>
+    <li>It recognises only a few of the words with which someone says that they want to end their life. If you think of it, do not turn to a page. Speak with a person you trust, or call a crisis line. The numbers it gives were checked in December 2026. Numbers can change.</li>
+  </ul>
+  <p><button type="button" class="go" data-close>Close</button></p>
+</dialog>
+
+<script src="guard.js"></script>
+<script src="remain.js"></script>
+<script src="asks.js"></script>
+<script src="page.js"></script>
+</body>
+</html>

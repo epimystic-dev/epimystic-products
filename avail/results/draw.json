@@ -1,0 +1,36 @@
+{
+ "says": "In how many of 100 rounds of four weeks a real difference is noticed. Each number is exact to about 2.",
+ "rounds": 2000,
+ "found": {
+  "every day by itself": {
+   "all days at once": 72.8,
+   "week by week": 71.5,
+   "week by week, free days apart": 69.9,
+   "the same draw, usual formula": 71.9
+  },
+  "free days higher by 1.5": {
+   "all days at once": 55.7,
+   "week by week": 54,
+   "week by week, free days apart": 71.6,
+   "the same draw, usual formula": 57.5
+  },
+  "days like the day before": {
+   "all days at once": 74.4,
+   "week by week": 81.7,
+   "week by week, free days apart": 86.1,
+   "the same draw, usual formula": 79
+  },
+  "rising by 2 over the weeks": {
+   "all days at once": 59,
+   "week by week": 70.3,
+   "week by week, free days apart": 69.2,
+   "the same draw, usual formula": 61.5
+  },
+  "all three together": {
+   "all days at once": 49.5,
+   "week by week": 52.4,
+   "week by week, free days apart": 79.2,
+   "the same draw, usual formula": 46.1
+  }
+ }
+}

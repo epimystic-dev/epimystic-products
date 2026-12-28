@@ -1,0 +1,75 @@
+{
+ "set": "answers",
+ "texts": 163,
+ "words": 24437,
+ "passages": 272,
+ "seconds": {
+  "reading": 0.2,
+  "kinship": 0.9
+ },
+ "millisecondsPerQuestion": 2,
+ "rows": {
+  "BM25, exact words, both, k1 1.2, b 0.75": {
+   "mrr": 0.6207,
+   "first": 50.3,
+   "five": 73,
+   "ten": 84
+  },
+  "BM25, English stems without small words, both, k1 1.2, b 0.75": {
+   "mrr": 0.7132,
+   "first": 58.9,
+   "five": 85.9,
+   "ten": 90.8
+  },
+  "BM25, its best of 180 ways: English stems without small words, both, k1 2, b 0.9": {
+   "mrr": 0.7369,
+   "first": 63.2,
+   "five": 87.1,
+   "ten": 90.8
+  },
+  "Kin, by words alone": {
+   "mrr": 0.6933,
+   "first": 58.3,
+   "five": 82.2,
+   "ten": 88.3
+  },
+  "Kin": {
+   "mrr": 0.6836,
+   "first": 55.8,
+   "five": 82.8,
+   "ten": 88.3
+  }
+ },
+ "againstBest": {
+  "difference": -0.0533,
+  "from": -0.0943,
+  "to": -0.0134,
+  "byChance": 0.0114,
+  "better": 25,
+  "worse": 40,
+  "same": 98
+ },
+ "againstExact": {
+  "difference": 0.0372,
+  "from": 0.0028,
+  "to": 0.0737,
+  "byChance": 0.0468,
+  "better": 44,
+  "worse": 25,
+  "same": 94
+ },
+ "againstWordsAlone": {
+  "difference": -0.0097,
+  "from": -0.0335,
+  "to": 0.0132,
+  "byChance": 0.42176,
+  "better": 23,
+  "worse": 24,
+  "same": 116
+ },
+ "otherShares": {
+  "0.05": 0.6886,
+  "0.3": 0.6679,
+  "0.5": 0.6511
+ }
+}

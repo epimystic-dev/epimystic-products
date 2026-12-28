@@ -1,0 +1,18 @@
+{
+ "runs": 3,
+ "busy": true,
+ "words": 1180000,
+ "learnSeconds": 13.2,
+ "askMilliseconds": 14.9,
+ "pdf": [
+  {
+   "pages": 320,
+   "seconds": 1.1
+  },
+  {
+   "pages": 460,
+   "seconds": 5.8
+  }
+ ],
+ "said": "1.2 million words took 13 seconds to learn from, a thousand pages of PDF 3 to 13 seconds to read (the best of three runs; the computer was busy with other work)."
+}

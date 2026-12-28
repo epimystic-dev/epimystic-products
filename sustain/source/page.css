@@ -1,0 +1,68 @@
+/* Copyright 2026 Epimystic. SPDX-License-Identifier: Apache-2.0 */
+.page { max-width: 82rem; margin: 0 auto; padding: 2rem 1.5rem 1.2rem; display: grid; grid-template-columns: 22rem minmax(0, 1fr); gap: 1.5rem 4rem; min-height: 100vh; grid-template-rows: 1fr auto; }
+aside h1 { margin-top: 2.6rem; font-size: clamp(2.4rem, 5vw, 3.4rem); }
+.deck { margin: .7rem 0 1.5rem; font-size: 1.2rem; line-height: 1.32; letter-spacing: -.012em; color: var(--soft); }
+aside textarea { font-size: .95rem; line-height: 1.6; min-height: 15rem; field-sizing: content; max-height: 34rem; }
+aside > * + .row, aside details { margin-top: .8rem; }
+.inline { display: inline; }
+#examples { width: auto; max-width: 100%; flex: 1; margin: 0; padding: .4rem .6rem; font-size: .95rem; }
+#faults li { margin-top: .4rem; }
+#faults li.ask { color: var(--soft); }
+summary { cursor: pointer; color: var(--soft); font-size: .92rem; padding: .35rem 0; }
+dl { margin: .7rem 0 0; font-size: .88rem; line-height: 1.45; }
+dt { color: var(--ink); } dd { margin: 0 0 .6rem; color: var(--soft); }
+
+main { min-width: 0; max-width: 46rem; overflow-wrap: anywhere; }
+figure { margin: 0; }
+#picture { display: block; width: 100%; max-width: 37rem; margin: 0 auto; overflow: visible; }
+#picture .rim { fill: none; stroke: var(--rule); stroke-width: 1; }
+#picture .link { fill: none; stroke: var(--ink); stroke-width: .8; opacity: .34; transition: opacity .3s; }
+#picture .link.or { stroke-dasharray: 3 3.5; }
+#picture .tip { fill: var(--ink); opacity: .55; transition: opacity .3s; }
+#picture .part { cursor: pointer; transition: opacity .6s; outline: none; }
+#picture .part circle.dot { fill: var(--ink); stroke: var(--ink); stroke-width: 1.3; transition: fill .6s; }
+#picture .part circle.ring { fill: none; stroke: var(--ink); stroke-width: 1; }
+#picture .part.falls circle.dot, #picture .part.open circle.dot { fill: var(--field); stroke-dasharray: 2.4 2.4; }
+#picture .part.ended circle.dot { fill: var(--field); } #picture .part.ended { opacity: .42; } #picture .part.ended circle.ring { opacity: 0; }
+#picture .part.first { opacity: 1; } #picture .part.first circle.dot { stroke-width: 2.2; }
+#picture text { font-size: 13.5px; fill: var(--ink); paint-order: stroke; stroke: var(--field); stroke-width: 4px; stroke-linejoin: round; }
+#picture .part.falls text, #picture .part.open text { fill: var(--soft); }
+#picture text { transition: opacity .3s; } #picture .part.mute text { display: none; } #picture .part.mute.on text, #picture .part.mute.first text { display: block; }
+#picture.full .link { opacity: .2; } #picture.full .tip { opacity: .4; } #picture.full.near .part:not(.on) text { opacity: .16; }
+#picture .part:focus-visible circle.hit { stroke: var(--ink); stroke-width: 1.5; }
+#picture .touch { fill: transparent; } #picture .hit { fill: none; }
+#picture.near .link, #picture.near .tip { opacity: .08; } #picture.near .link.on, #picture.near .tip.on { opacity: 1; }
+#picture .cut { opacity: .07 !important; }
+#legend { display: flex; flex-wrap: wrap; justify-content: center; gap: .3rem 1.4rem; margin-top: .9rem; }
+#legend span { display: inline-flex; align-items: center; gap: .5rem; }
+#legend svg { width: 18px; height: 18px; overflow: visible; }
+#legend circle { stroke: var(--ink); }
+
+#if { margin-top: 1.4rem; min-height: 3rem; }
+#if h2 { margin-bottom: .6rem; } #if p + p { margin-top: .4rem; }
+.time { display: grid; grid-template-columns: fit-content(42%) minmax(0, 1fr); gap: .25rem 1.3rem; margin: .5rem 0 .9rem; }
+.time dt { color: var(--soft); font-variant-numeric: tabular-nums; } .time dd { color: var(--ink); margin: 0; font-size: 1rem; }
+.time { font-size: 1rem; }
+#says { margin-top: 1.6rem; display: grid; gap: 1.7rem; border-top: 1px solid var(--rule); padding-top: 1.6rem; }
+#says h3 { margin-bottom: .35rem; }
+#says p + p, #says ul + p, #says p + ul { margin-top: .5rem; }
+#says ul { display: grid; gap: .5rem; }
+#says .way { margin: 0; }
+#says .way i { font-style: normal; color: var(--soft); font-size: .92rem; margin: 0 .2rem; }
+
+footer.band { grid-column: 1 / -1; align-items: center; border-top: 1px solid var(--rule); padding-top: .8rem; }
+dialog { background: var(--paper); color: var(--ink); border: 1px solid var(--rule); border-radius: 6px; padding: 1.8rem; width: min(36rem, calc(100vw - 2rem)); }
+dialog::backdrop { background: rgba(20, 20, 18, .4); }
+dialog > * + * { margin-top: 1.2rem; }
+ul.plain { display: grid; gap: .7rem; }
+
+@media (min-width: 981px) { aside { position: sticky; top: 1.2rem; align-self: start; max-height: calc(100vh - 2rem); overflow: auto; padding: .4rem 6px 1rem; margin: -.4rem -6px 0; scrollbar-width: thin; } }
+@media (max-width: 980px) { .page { grid-template-columns: minmax(0, 1fr); padding: 1.2rem 1.1rem; } aside h1 { margin-top: 1.4rem; } #picture text { font-size: 19px; } }
+#paper { display: none; }
+/* on paper: the picture, what is said, and the lines it was said about. Always dark on white. */
+@media print {
+  :root { --field: #fff; --paper: #fff; --ink: #141412; --soft: #65615a; --rule: #c9c6bd; } body { font-size: 10.5pt; }
+  aside label, aside textarea, aside .row, aside details, #faults, footer.band, #if .soft, #if button { display: none; }
+  .page { display: block; padding: 0; } .deck { margin-bottom: .6rem; } main { max-width: none; } #picture { max-width: 13.5cm; } #picture text { font-size: 13.5px; } #if { min-height: 0; } #says > div, #if, figure { break-inside: avoid; } #says h3 { break-after: avoid; }
+  #paper { display: block; margin-top: 1.7rem; border-top: 1px solid var(--rule); padding-top: 1.2rem; } #lines { font: inherit; white-space: pre-wrap; margin: .5rem 0 0; }
+}

@@ -1,0 +1,101 @@
+{
+ "says": "The smallest difference that a plan notices in 80 of 100 rounds, in units of the usual spread of the days (a third of the way between the two numbers between which nine of ten days lie). One day in ten missed. Exact to about 0.05. half: how often, of 100 rounds, half of that difference is noticed.",
+ "plans": [
+  {
+   "lasts": 0,
+   "days": 14,
+   "each": 1,
+   "draws": 800,
+   "spread": 1.83,
+   "half": 27.6
+  },
+  {
+   "lasts": 0,
+   "days": 21,
+   "each": 1,
+   "draws": 16000,
+   "spread": 1.42,
+   "half": 29.3
+  },
+  {
+   "lasts": 0,
+   "days": 28,
+   "each": 1,
+   "draws": 320000,
+   "spread": 1.2,
+   "half": 28.7
+  },
+  {
+   "lasts": 0,
+   "days": 35,
+   "each": 1,
+   "draws": 6400000,
+   "spread": 1.03,
+   "half": 26.4
+  },
+  {
+   "lasts": 0,
+   "days": 42,
+   "each": 1,
+   "draws": 128000000,
+   "spread": 0.95,
+   "half": 29
+  },
+  {
+   "lasts": 1,
+   "days": 24,
+   "each": 3,
+   "draws": 70,
+   "spread": 2.18,
+   "half": 29.7
+  },
+  {
+   "lasts": 1,
+   "days": 30,
+   "each": 3,
+   "draws": 252,
+   "spread": 1.61,
+   "half": 29.4
+  },
+  {
+   "lasts": 1,
+   "days": 36,
+   "each": 3,
+   "draws": 924,
+   "spread": 1.39,
+   "half": 30.7
+  },
+  {
+   "lasts": 1,
+   "days": 42,
+   "each": 3,
+   "draws": 3432,
+   "spread": 1.25,
+   "half": 28.8
+  },
+  {
+   "lasts": 2,
+   "days": 32,
+   "each": 4,
+   "draws": 70,
+   "spread": 2.18,
+   "half": 29.7
+  },
+  {
+   "lasts": 2,
+   "days": 40,
+   "each": 4,
+   "draws": 252,
+   "spread": 1.61,
+   "half": 29.4
+  },
+  {
+   "lasts": 3,
+   "days": 40,
+   "each": 5,
+   "draws": 70,
+   "spread": 2.18,
+   "half": 29.7
+  }
+ ]
+}

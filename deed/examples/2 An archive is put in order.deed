@@ -1,0 +1,16 @@
+deed An archive is put in order
+# Everything happens in a folder that this deed makes for itself, beside this file.
+let place be "{here}\an archive"
+
+do "parts\a full desk.deed"
+  let place be "{place}"
+make folder "{place}\letters\2025"
+make folder "{place}\letters\2026"
+move "{place}\letter 2025-11-03.txt" to "{place}\letters\2025\11-03.txt"
+move "{place}\letter 2026-02-17.txt" to "{place}\letters\2026\02-17.txt"
+move "{place}\pics" to "{place}\pictures"
+remove "{place}\letter 2026-02-17 (copy).txt"
+make file "{place}\what is where.txt" with
+  | letters: by year
+  | pictures: as they came
+  | put in order on {today}

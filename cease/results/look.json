@@ -1,0 +1,39 @@
+{
+ "made": "2026-12-24",
+ "looks": [
+  {
+   "seconds": 4.5,
+   "shaping": 50,
+   "busy": 78,
+   "silent": []
+  },
+  {
+   "seconds": 2.9,
+   "shaping": 35,
+   "busy": 26,
+   "silent": []
+  },
+  {
+   "seconds": 3.3,
+   "shaping": 51,
+   "busy": 25,
+   "silent": []
+  },
+  {
+   "seconds": 4.2,
+   "shaping": 59,
+   "busy": 64,
+   "silent": []
+  },
+  {
+   "seconds": 4.1,
+   "shaping": 60,
+   "busy": 52,
+   "silent": []
+  }
+ ],
+ "best": 2.9,
+ "middle": 4.1,
+ "first": 4.5,
+ "note": "seconds for one whole look; busy: how much of the processors other programs used in the second before it. The first look also asks each program file for its maker, the later ones know it."
+}

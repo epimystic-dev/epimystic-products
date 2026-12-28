@@ -1,0 +1,57 @@
+<!doctype html>
+<!-- Copyright 2026 Epimystic. SPDX-License-Identifier: Apache-2.0 -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src data:; base-uri 'none'; form-action 'none'">
+<title>Epimystic Avail</title>
+<link house>
+<link rel="stylesheet" href="page.css">
+</head>
+<body>
+<div class="page">
+  <div class="left">
+    <header>
+      <p class="band"><b>EPIMYSTIC</b></p>
+      <h1>Avail<sup class="tm">&trade;</sup></h1>
+      <p class="deck">Find out whether it really helps you.</p>
+    </header>
+    <aside>
+      <section id="rounds"></section>
+      <p class="row small" id="ways"></p>
+      <p class="small warn" id="keeping" role="status"></p>
+      <p class="row small"><button type="button" class="quiet" id="save">Save to a file</button><button type="button" class="quiet" id="open">Open a file</button><button type="button" class="quiet" id="example">Look at an example</button><button type="button" class="quiet" id="forget">Forget everything</button><input type="file" id="file" accept=".json,application/json" aria-label="A file of Avail" hidden></p>
+      <p class="small soft" id="saved"></p>
+    </aside>
+  </div>
+  <main id="stage" tabindex="-1"></main>
+  <footer class="band"><span>An Epimystic product</span><button type="button" class="quiet" id="openlimits">What it cannot do</button></footer>
+</div>
+
+<dialog id="ask" aria-labelledby="asktitle"><form method="dialog"><h2 id="asktitle"></h2><div id="askbody"></div><p class="warn" role="alert" id="askwarn"></p><p class="row"><button class="go" id="askyes" value="yes"></button><button type="button" class="quiet" id="askno" data-close></button></p></form></dialog>
+
+<dialog id="limits" aria-labelledby="limitstitle">
+  <h2 id="limitstitle" tabindex="-1" autofocus>What it cannot do</h2>
+  <ul class="plain">
+    <li>It is for everyday things that you do yourself. It is not for medicines, illnesses, pregnancy, addiction, fasting, eating disorders, self-harm or a crisis. Those need a doctor or someone you trust. It is not for trying something on children, or on anyone who has not agreed to it. The page knows many English words for all this and a few in German and Hindi, and stops when it meets one. It does not know them all.</li>
+    <li>What comes out is true of you and of these weeks. It says nothing about other people, and not that it will stay so.</li>
+    <li>You know which day is which. Whoever hopes for something sees it more easily, above all in words and in yes or no. A number that you read off somewhere is safer.</li>
+    <li>If a change does nothing, it will still look as if it did in up to 5 of 100 rounds. More often, when someone tries until it works, leaves days empty because of how it looks so far, or leaves out the bad days with it only.</li>
+    <li>A round that is ended early is counted more carefully, and so is one whose last three days or more have no answer. Then only very large differences are noticed.</li>
+    <li>Small effects stay hidden. The page says before the beginning how likely it is that you will notice what you hope for. That takes it that your days have no rare, very bad ones. A few of those hide a lot.</li>
+    <li>It compares days with days. What sinks in slowly over weeks helps the days without it as well, and that part it cannot see.</li>
+    <li>The range takes it that the change does about the same on every day.</li>
+    <li>The rounds are only in this browser, unsealed. If you clear the browser or use a private window, they are lost, and some browsers forget a page after a week without a visit. A file you saved stays.</li>
+    <li>Whoever sets the clock of the device ahead can see days to come. Someone who can program could read them all, find a word that gives the days they like, or make a whole new draw that fits itself; only the code and the word that you wrote down would show that. The answers are not sealed.</li>
+    <li>It does not remind you.</li>
+    <li>No one outside this project has used it yet.</li>
+  </ul>
+  <p><button type="button" class="go" data-close>Close</button></p>
+</dialog>
+
+<script src="avail.js"></script>
+<script src="page.js"></script>
+</body>
+</html>

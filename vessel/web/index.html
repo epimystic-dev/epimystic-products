@@ -1,0 +1,150 @@
+<!doctype html>
+<!--
+  Epimystic Vessel. Copyright 2026 Epimystic. Licensed under the Apache License, Version 2.0: https://www.apache.org/licenses/LICENSE-2.0
+  Source: https://github.com/epimystic-dev/epimystic-products
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Epimystic Vessel&trade;</title>
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+
+<main id="gate" hidden>
+  <header class="brand">
+    <h1>Vessel&trade;</h1>
+    <p class="soft">An Epimystic product</p>
+  </header>
+
+  <form id="begin" hidden autocomplete="off">
+    <p class="lead">This vessel has not begun. The one who begins it holds its origin.</p>
+    <label>Setup code <span class="soft">shown where the server was started</span>
+      <input id="begin-code" required spellcheck="false" autocapitalize="off">
+    </label>
+    <label>Your name
+      <input id="begin-name" required maxlength="60">
+    </label>
+    <button class="primary">Begin</button>
+  </form>
+
+  <form id="enter" hidden autocomplete="off">
+    <p class="lead">Enter with your key.</p>
+    <label>Key
+      <textarea id="enter-key" rows="4" required spellcheck="false" autocapitalize="off" autocomplete="off"></textarea>
+    </label>
+    <label class="check"><input type="checkbox" id="enter-keep"> Keep the key on this device</label>
+    <button class="primary">Enter</button>
+  </form>
+
+  <p id="gate-note" class="note" role="status"></p>
+  <p class="foot"><button type="button" class="link" data-open="limits">What this is, and its limits</button></p>
+</main>
+
+<div id="space" hidden>
+  <nav id="side">
+    <header>
+      <strong>Vessel&trade;</strong>
+      <button type="button" class="link" id="new-conv">New</button>
+    </header>
+    <ul id="convs"></ul>
+    <footer>
+      <span id="me-name"></span>
+      <span class="row">
+        <button type="button" class="link" id="open-people">People</button>
+        <button type="button" class="link" data-open="limits">Limits</button>
+        <button type="button" class="link" id="lock">Lock</button>
+      </span>
+    </footer>
+  </nav>
+
+  <section id="room">
+    <div id="empty" class="soft">Open a conversation, or begin a new one.</div>
+    <header id="room-head" hidden>
+      <button type="button" class="link" id="back">Back</button>
+      <div>
+        <h2 id="room-title"></h2>
+        <p id="room-members" class="soft"></p>
+      </div>
+      <span class="row">
+        <button type="button" class="link" id="room-add">Add people</button>
+        <button type="button" class="link" id="room-leave">Leave</button>
+      </span>
+    </header>
+    <ol id="messages" hidden></ol>
+    <form id="composer" hidden autocomplete="off">
+      <textarea id="text" rows="1" maxlength="16000" placeholder="Write" aria-label="Message"></textarea>
+      <input type="file" id="file" hidden>
+      <button type="button" class="link" id="attach">File</button>
+      <button class="primary">Send</button>
+    </form>
+    <p id="room-note" class="note" role="status"></p>
+  </section>
+</div>
+
+<dialog id="people">
+  <h2>People</h2>
+  <ul id="people-list"></ul>
+  <form id="add-person" hidden autocomplete="off">
+    <label>Add a person, by name
+      <input id="add-name" required maxlength="60">
+    </label>
+    <button class="primary">Make their key</button>
+  </form>
+  <p id="people-note" class="note" role="status"></p>
+  <p class="row spread">
+    <button type="button" class="link danger" id="leave-vessel" hidden>Leave the vessel</button>
+    <button type="button" class="link danger" id="end-vessel" hidden>End the vessel</button>
+    <button type="button" class="link" data-close>Close</button>
+  </p>
+</dialog>
+
+<dialog id="pick">
+  <form id="pick-form" autocomplete="off">
+    <h2 id="pick-title"></h2>
+    <label id="pick-name-row">Title
+      <input id="pick-name" maxlength="80">
+    </label>
+    <ul id="pick-list"></ul>
+    <p class="soft" id="pick-hint"></p>
+    <p class="row spread">
+      <button type="button" class="link" data-close>Cancel</button>
+      <button class="primary" id="pick-go"></button>
+    </p>
+  </form>
+</dialog>
+
+<dialog id="keyshow">
+  <h2 id="keyshow-title"></h2>
+  <p id="keyshow-text"></p>
+  <textarea id="keyshow-key" rows="4" readonly spellcheck="false"></textarea>
+  <p class="row spread">
+    <button type="button" class="link" id="keyshow-copy">Copy</button>
+    <button type="button" class="primary" data-close>I have kept it</button>
+  </p>
+</dialog>
+
+<dialog id="limits">
+  <h2 tabindex="-1" autofocus>What this is, and its limits</h2>
+  <p>Everything written or placed here is sealed on your own device before it leaves, and opened only on the devices of those who hold a key. The server keeps the sealed forms and cannot read them.</p>
+  <ul class="plain">
+    <li>The cipher, Formation, is new. It was written from scratch for Vessel&trade;, and its overall shape is a known one. It has been attacked here and held, but no one outside this project has examined it, so it is unproven.</li>
+    <li>The one who began the vessel holds the origin. Every key can be formed from it or opened with it, so that person can read everything and can write as anyone. If the origin is lost it cannot be recovered.</li>
+    <li>Each conversation has its own key, given only to the people shown in it. When someone leaves or is added, those in it make a new key.</li>
+    <li>Each message carries a mark for every reader that only its author and that reader could have made. Anything from before you were added is shown as &ldquo;author not confirmed&rdquo;.</li>
+    <li>The server can see who is a member, who is in which conversation, when something was sent and how large it is. It cannot see names, titles, words or files, and it cannot make or change any of them.</li>
+    <li>The server can refuse to deliver, it can put someone out of a conversation, and it can hold a device in the past by hiding what is new. It cannot show a message twice. It cannot take a device back to an older key as long as the page is open or the key is kept on the device.</li>
+    <li>If the server leaves a message out, it shows once a later message names it. When two people write at the same moment, only one of the two is named. The other can be left out and nothing shows it.</li>
+    <li>Someone who is not in a conversation, but has or had a key of this vessel, can get into it if whoever controls the server helps. They then read what is written from then on. Their name stands under the title, so look there before you write.</li>
+    <li>Whoever holds your key can enter as you. Whoever controls your device, or the server that hands out this page, can do the same.</li>
+    <li>Nothing here is promised to last. Anything can be removed, anyone can leave, and the vessel can be ended. What is removed is deleted from the store of the server, but its sealed form can stay in the file there until it is written over.</li>
+  </ul>
+  <p class="row spread"><span class="soft">Vessel&trade; is an Epimystic product.</span><button type="button" class="link" data-close>Close</button></p>
+</dialog>
+
+<script src="/formation.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

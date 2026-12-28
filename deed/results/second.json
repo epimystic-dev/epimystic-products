@@ -1,0 +1,21 @@
+{
+ "day": "2026-12-25",
+ "checks": 107983,
+ "seed": 1,
+ "seconds": 150,
+ "deeds": 4154,
+ "acts": 11548,
+ "cutDeeds": 496,
+ "cuts": 6944,
+ "twice": 1002,
+ "hands": 3482,
+ "begin": 1986,
+ "end": 1776,
+ "stopped": 20,
+ "others": 3571,
+ "asked": 977,
+ "refused": 600,
+ "named": 202,
+ "trouble": 6788,
+ "several": 5406
+}

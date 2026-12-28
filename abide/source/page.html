@@ -1,0 +1,92 @@
+<!doctype html>
+<!-- Copyright 2026 Epimystic. SPDX-License-Identifier: Apache-2.0 -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="abide" content="%TOKEN%">
+<title>Epimystic Abide</title>
+<link house>
+<link rel="stylesheet" href="page.css">
+</head>
+<body>
+<div class="page">
+  <aside>
+    <p class="band"><b>EPIMYSTIC</b></p>
+    <h1>Abide<sup class="tm">&trade;</sup></h1>
+    <p class="deck">Every moment of a folder, kept whole.</p>
+    <form id="make">
+      <div class="over"><label for="path">Keep this folder</label><button type="button" class="quiet" id="choose">Choose a folder</button></div><input id="path" autocomplete="off" spellcheck="false" placeholder="C:\my\folder">
+      <label for="word">A word for this moment, if you like</label><input id="word" autocomplete="off" maxlength="200" placeholder="before the big change">
+      <details id="more"><summary>What to leave out, and where the store lies</summary>
+        <label for="leave">Leave out. Names, with commas between</label><input id="leave" autocomplete="off" spellcheck="false" placeholder="node_modules, *.tmp">
+        <label for="store">The store. All moments lie in it</label><input id="store" autocomplete="off" spellcheck="false">
+        <p><button type="button" class="quiet" id="choosestore">Choose another place</button></p>
+      </details>
+      <p><button class="go" id="domake">Keep this moment</button></p>
+      <p id="makenote" class="warn" role="alert"></p>
+      <p id="place" class="small soft"></p>
+    </form>
+    <h2 id="listname" hidden>Folders</h2>
+    <ul id="list"></ul>
+    <details id="another"><summary>Open a store that lies elsewhere</summary><label for="other">Its folder</label><input id="other" autocomplete="off" spellcheck="false" placeholder="E:\Abide"><p><button type="button" class="quiet" id="open">Open it</button></p></details>
+  </aside>
+  <main>
+    <div id="figure"><svg id="rings" viewBox="0 0 640 424" aria-hidden="true"></svg></div>
+    <div id="walk" hidden><label for="stand">Go back in time</label><input type="range" id="stand" min="0" step="1"></div>
+    <p id="busy" class="soft" role="status"></p>
+    <section id="empty">
+      <p>Keep a folder before you change it, or at the end of a day. Its whole state at that moment is kept. Only what is new takes room.</p>
+      <p class="soft">Later you go back in time, look at any moment, find a file as it was, and bring it back. Nothing that you have today is ever written over.</p>
+    </section>
+    <section id="one" hidden>
+      <div><h2 id="name"></h2><p id="where" class="soft small"></p></div>
+      <p id="today"></p>
+      <div id="moment">
+        <h3 id="which" tabindex="-1"></h3><p id="about" class="soft"></p>
+        <p class="row"><button type="button" class="go" id="return">Bring this moment back</button><button type="button" class="quiet" id="letgo">Let it go</button></p>
+        <details id="elsewhere"><summary>Bring back to another place</summary><label for="to">The folder it should go into. If this is empty, it goes to its old place</label><input id="to" autocomplete="off" spellcheck="false" placeholder="E:\back"><p><button type="button" class="quiet" id="chooseto">Choose the folder</button></p></details>
+        <p id="done" role="status"></p><p id="note" class="warn" role="alert"></p>
+      </div>
+      <div class="views" role="group" aria-label="What to look at"><button type="button" id="v-changed" aria-pressed="true">What changed</button><button type="button" id="v-folder" aria-pressed="false">The folder as it was</button><button type="button" id="v-find" aria-pressed="false">Find a file</button></div>
+      <div id="p-changed"><p id="count" class="soft"></p><ul id="changes" class="rows"></ul></div>
+      <div id="p-folder" hidden><p id="crumbs" tabindex="-1"></p><ul id="files" class="rows"></ul></div>
+      <div id="p-find" hidden><label for="words">A part of its name. It is looked for in all moments</label><input id="words" autocomplete="off" spellcheck="false"><p id="found" class="soft small"></p><ul id="hits" class="rows"></ul></div>
+      <div id="p-file" hidden>
+        <p><button type="button" class="quiet" id="back">Back</button></p>
+        <h3 id="file" tabindex="-1"></h3><p id="story" class="soft"></p>
+        <ul id="life" class="rows"></ul>
+        <p class="row"><button type="button" class="go" id="bring">Bring it back</button><button type="button" class="quiet" id="swap"></button></p>
+        <div id="content"></div>
+      </div>
+      <details id="keeper"><summary>The store</summary>
+        <p id="storeis"></p><p id="meaning" class="soft"></p><p id="checked" class="soft"></p>
+        <p class="row"><button type="button" class="quiet" id="check">Read everything and check it</button><button type="button" class="quiet" id="rest">Let the store rest</button><button type="button" class="quiet" id="thin">Propose moments to let go</button></p>
+        <div id="answer" role="status"></div>
+      </details>
+    </section>
+  </main>
+  <footer class="band"><span>An Epimystic product</span><button type="button" class="quiet" id="openlimits">What it cannot do</button></footer>
+</div>
+<dialog id="limits" aria-labelledby="limitsname">
+  <h2 id="limitsname" tabindex="-1" autofocus>What it cannot do</h2>
+  <ul class="plain">
+    <li>A store on the same disk dies with that disk. Two drive letters can be one disk. Copy the store to another disk from time to time.</li>
+    <li>It keeps a moment only when you ask for it. What happened between two moments is not known. If you go on working while it keeps, a change may be in the moment or not.</li>
+    <li>It is a record and not a protection. Whoever can open the store can read everything in it. It is not locked with a password.</li>
+    <li>A file that another program holds shut cannot be read. It is then named and missing in that moment. A file that is being written while it is kept may be a mixture of two states. That is said too, except when a program writes in a way that Windows does not show, as some databases do. Close databases and mailboxes before.</li>
+    <li>Links are kept as links. What they lead to is not kept.</li>
+    <li>Special rights, the hidden sign and hidden extra streams of Windows files are not kept, nor are the times of folders. A date before 1970 comes back wrong.</li>
+    <li>What you let go of is gone. Copies of the store that you made elsewhere still have it.</li>
+    <li>What was written just now is read again, but Windows may answer from its memory. Only a check on another day shows what the disk really holds.</li>
+    <li>Two computers that share a store through a cloud do not see each other. Let only one of them work at a time.</li>
+    <li>If a return is cut off, something stays behind whose name ends in .unfinished. Nothing needs it. You can delete it.</li>
+    <li>If you rename or move the folder itself, it begins a new row of moments. What is the same is still not stored twice.</li>
+  </ul>
+  <p><button type="button" class="go" data-close>Close</button></p>
+</dialog>
+<script src="page.js"></script>
+</body>
+</html>

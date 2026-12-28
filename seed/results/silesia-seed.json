@@ -1,0 +1,116 @@
+{
+ "level": 7,
+ "when": "2026-11-25T11:26:19.417Z",
+ "node": "v26.13.1",
+ "rows": [
+  {
+   "file": "dickens",
+   "size": 10192446,
+   "seed": 2163315,
+   "held": false,
+   "ok": true,
+   "tc": 74.912,
+   "tu": 109.552
+  },
+  {
+   "file": "mozilla",
+   "size": 51220480,
+   "seed": 11576343,
+   "held": false,
+   "ok": true,
+   "tc": 393.01,
+   "tu": 552.58
+  },
+  {
+   "file": "mr",
+   "size": 9970564,
+   "seed": 2200725,
+   "held": false,
+   "ok": true,
+   "tc": 71.538,
+   "tu": 99.892
+  },
+  {
+   "file": "nci",
+   "size": 33553445,
+   "seed": 1032299,
+   "held": false,
+   "ok": true,
+   "tc": 195.794,
+   "tu": 292.747
+  },
+  {
+   "file": "ooffice",
+   "size": 6152192,
+   "seed": 1922388,
+   "held": false,
+   "ok": true,
+   "tc": 50.524,
+   "tu": 70.659
+  },
+  {
+   "file": "osdb",
+   "size": 10085684,
+   "seed": 2233916,
+   "held": false,
+   "ok": true,
+   "tc": 81.706,
+   "tu": 112.003
+  },
+  {
+   "file": "reymont",
+   "size": 6627202,
+   "seed": 916582,
+   "held": false,
+   "ok": true,
+   "tc": 45.7,
+   "tu": 66.626
+  },
+  {
+   "file": "samba",
+   "size": 21606400,
+   "seed": 2957742,
+   "held": false,
+   "ok": true,
+   "tc": 159.593,
+   "tu": 214.202
+  },
+  {
+   "file": "sao",
+   "size": 7251944,
+   "seed": 3925765,
+   "held": false,
+   "ok": true,
+   "tc": 73.22,
+   "tu": 92.226
+  },
+  {
+   "file": "webster",
+   "size": 41458703,
+   "seed": 5795087,
+   "held": false,
+   "ok": true,
+   "tc": 267.743,
+   "tu": 357.333
+  },
+  {
+   "file": "x-ray",
+   "size": 8474240,
+   "seed": 3671875,
+   "held": false,
+   "ok": true,
+   "tc": 69.413,
+   "tu": 94.528
+  },
+  {
+   "file": "xml",
+   "size": 5345280,
+   "seed": 304430,
+   "held": false,
+   "ok": true,
+   "tc": 30.939,
+   "tu": 45.237
+  }
+ ],
+ "note": "Seed only: condensed, unfolded and compared with the original on one computer."
+}

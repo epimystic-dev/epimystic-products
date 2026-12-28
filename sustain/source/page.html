@@ -1,0 +1,71 @@
+<!doctype html>
+<!-- Copyright 2026 Epimystic. SPDX-License-Identifier: Apache-2.0 -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src data:; base-uri 'none'; form-action 'none'">
+<title>Epimystic Sustain</title>
+<link house>
+<link rel="stylesheet" href="page.css">
+</head>
+<body>
+<div class="page">
+  <aside>
+    <p class="band"><b>EPIMYSTIC</b></p>
+    <h1>Sustain<sup class="tm">&trade;</sup></h1>
+    <p class="deck">What holds itself, what has to be fed, and what must be lit once.</p>
+    <label for="text">Say what needs what, one thing on each line</label>
+    <textarea id="text" rows="15" spellcheck="false" autocomplete="off"></textarea>
+    <ul id="faults" class="warn small" role="status"></ul>
+    <p class="row small"><label class="inline" for="examples">Look at</label><select id="examples"></select></p>
+    <p class="row small"><button type="button" class="quiet" id="open">Open a file</button><button type="button" class="quiet" id="save">Save it</button><button type="button" class="quiet" id="empty">Begin empty</button><input type="file" id="file" accept=".txt,text/plain" hidden></p>
+    <details>
+      <summary>How to say it</summary>
+      <dl>
+        <dt>bread needs flour, oven, baker</dt><dd>all three</dd>
+        <dt>baker needs wage, bread or rice</dt><dd>the wage, and one of the two</dd>
+        <dt>lunch needs (bread and butter) or cake</dt><dd>brackets, where it could be read in two ways</dd>
+        <dt>flour comes from outside</dt><dd>someone else sees to it</dd>
+        <dt>customers last 2 weeks</dt><dd>so long they stay when something they need has ended</dd>
+        <dt>shop is made of bread, oven, baker</dt><dd>a whole within the whole</dd>
+        <dt>when the oven stopped: bread ended, customers stayed</dt><dd>what you have really seen; it is held against what you wrote</dd>
+        <dt>keys need me</dt><dd>your own work; the page then says what still needs you</dd>
+        <dt>keys need me or Anna</dt><dd>someone can take your place</dd>
+        <dt>&ldquo;research and care&rdquo; needs money</dt><dd>a name with <i>and</i>, <i>or</i> or <i>needs</i> in it stands in quotation marks</dd>
+      </dl>
+    </details>
+  </aside>
+
+  <main>
+    <figure>
+      <svg id="picture" viewBox="0 0 680 680" role="group" aria-label="The parts and what carries them"></svg>
+      <figcaption class="soft small" id="legend"></figcaption>
+    </figure>
+    <section id="if" aria-live="polite"></section>
+    <section id="says"></section>
+    <section id="paper"><h3>The lines</h3><pre id="lines"></pre></section>
+  </main>
+  <footer class="band"><span>An Epimystic product</span><button type="button" class="quiet" id="openlimits">What it cannot do</button></footer>
+</div>
+
+<dialog id="limits">
+  <h2>What it cannot do</h2>
+  <ul class="plain">
+    <li>It knows only what you wrote. A support you did not think of is missing here too, and those are often the ones that matter.</li>
+    <li>It counts whether something is there, not how much of it. Half a wage counts as a wage. Of several supports it can say that one is enough or that all are needed, but not two out of three.</li>
+    <li>Everything it says follows from your lines and from nothing else. If the lines are wrong, so is what follows.</li>
+    <li>The days are the ones you gave. Real things end earlier and later.</li>
+    <li>What can come back comes back at once here. In the world that takes its time, and some things do not come back at all.</li>
+    <li>That a part carries much does not say what it is worth. It says what would end with it, here.</li>
+    <li>People are not parts. A line about a person speaks of what they do in this thing, and never of them.</li>
+  </ul>
+  <p><button type="button" class="go" data-close>Close</button></p>
+</dialog>
+
+<script src="sustain.js"></script>
+<script src="words.js"></script>
+<script src="page.js"></script>
+</body>
+</html>

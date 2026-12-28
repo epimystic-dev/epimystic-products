@@ -1,0 +1,78 @@
+{
+ "name": "translations",
+ "time": "2026-12-24",
+ "runs": "the best of one to nine runs of each way; numbers of files and their sizes in two or three figures",
+ "ways": {
+  "plain copies": {
+   "bytes": 3240000,
+   "seconds": {
+    "keep": 2.72
+   }
+  },
+  "Abide, as kept": {
+   "bytes": 821000,
+   "seconds": {
+    "keep": 2.4,
+    "first": 1.16
+   }
+  },
+  "Abide, rested": {
+   "bytes": 436000,
+   "seconds": {
+    "rest": 1.62,
+    "check": 0.06,
+    "back": 2.13
+   }
+  },
+  "git, as committed": {
+   "bytes": 1400000,
+   "seconds": {
+    "keep": 6.08
+   }
+  },
+  "git gc": {
+   "bytes": 1130000,
+   "seconds": {
+    "rest": 3.9,
+    "back": 1.64
+   }
+  },
+  "git gc --aggressive": {
+   "bytes": 953000,
+   "seconds": {
+    "rest": 6.69
+   }
+  },
+  "a zip of each moment": {
+   "bytes": 1330000,
+   "seconds": {
+    "keep": 3.47,
+    "back": 0.9
+   }
+  },
+  "a zip of each moment, strongest": {
+   "bytes": 1320000,
+   "seconds": {
+    "keep": 9.82
+   }
+  },
+  "one solid 7-Zip archive of all": {
+   "bytes": 310000,
+   "seconds": {
+    "keep": 6.63,
+    "back": 1.3
+   }
+  }
+ },
+ "moments": 2,
+ "files": [
+  490,
+  490
+ ],
+ "bytes": [
+  1650000,
+  1590000
+ ],
+ "zipBack": 1.1,
+ "best7": 0
+}

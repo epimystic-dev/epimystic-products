@@ -1,0 +1,98 @@
+<!doctype html>
+<!-- Copyright 2026 Epimystic. SPDX-License-Identifier: Apache-2.0 -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src data:; base-uri 'none'; form-action 'none'">
+<title>Epimystic Innate</title>
+<link house>
+<link rel="stylesheet" href="page.css">
+</head>
+<body>
+<div class="page">
+  <header class="head">
+    <p class="band"><b>EPIMYSTIC</b></p>
+    <h1>Innate<sup class="tm">&trade;</sup></h1>
+    <p class="where"><button type="button" id="worldname" aria-haspopup="dialog"></button></p>
+  </header>
+
+  <main id="stage" tabindex="-1">
+    <div class="dust"><canvas id="dust" aria-hidden="true"></canvas></div>
+    <p id="fits" class="soft small"></p>
+
+    <div id="play">
+      <p id="says" role="status"></p>
+      <div id="row" role="group" aria-label="Your row"></div>
+      <p class="try"><button type="button" class="go" id="yes">It will hold</button><button type="button" class="go other" id="no">It will fall</button></p>
+      <div id="tray" role="group" aria-label="Stones"></div>
+      <div id="edge" aria-live="polite"></div>
+      <p class="row quiets"><button type="button" class="quiet" id="clear">Clear the row</button><button type="button" class="quiet" id="tell">Lay a telling row for me</button><button type="button" class="quiet" id="ask"></button></p>
+    </div>
+
+    <div id="asked" hidden>
+      <h2 tabindex="-1">The world asks you</h2>
+      <p>Six rows you have not seen. Which of them hold?</p>
+      <ul id="questions"></ul>
+      <p class="row"><button type="button" class="go" id="answer">Answer</button><button type="button" class="quiet" id="notyet">Not yet</button></p>
+    </div>
+
+    <div id="open" hidden>
+      <p class="soft" id="opensays"></p>
+      <div id="law" tabindex="-1"></div>
+      <p class="soft small" id="same"></p>
+      <div id="path"></div>
+      <p class="row"><button type="button" class="go" id="next"></button><button type="button" class="quiet" id="stay">Stay here a while</button></p>
+    </div>
+  </main>
+
+  <section class="side" id="holds" aria-labelledby="hh"><h2 id="hh">Holds</h2><ul></ul></section>
+  <section class="side" id="falls" aria-labelledby="hf"><h2 id="hf">Falls</h2><ul></ul></section>
+
+  <footer class="band"><span>An Epimystic product</span><span class="row"><button type="button" class="quiet" id="openabout">What this is</button><button type="button" class="quiet" id="openlimits">What it cannot do</button></span></footer>
+</div>
+
+<dialog id="worlds" aria-labelledby="wh">
+  <h2 id="wh">Every number is a world</h2>
+  <form id="bynumber" class="line"><label>Its number <input id="number" type="number" min="1" max="999999999999" inputmode="numeric" required></label><button class="go">Go there</button></form>
+  <p class="soft small">World 7 is the same world for everyone. The higher the number, the deeper the law. This page counts as far as 999,999,999,999. A world that you leave keeps its rows.</p>
+  <form id="byword" class="line"><label class="long">Or a word, a name <input id="word" maxlength="40" autocomplete="off" required></label><label class="short">Depth <input id="depth" type="number" min="1" max="12" value="2" required></label><button class="go">Go there</button></form>
+  <form id="bycode" class="line"><label>Or the code of a world someone made for you <input id="code" maxlength="60" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="innate-…" required></label><button class="go">Go there</button></form>
+  <p class="warn" id="worldnote" role="alert"></p>
+  <details id="been"><summary>Where you have been</summary><ul></ul></details>
+  <details><summary>Make a world for someone</summary>
+    <p class="soft small">Choose a law. You get a code, and they do not see the law.</p>
+    <label>Its law <select id="one"></select></label>
+    <label>Joined with another? <select id="how"><option value="">No, this one alone</option><option value="and">Both are true</option><option value="or">At least one of the two is true</option><option value="if">If the first is true, then the second</option></select></label>
+    <label id="twolabel" hidden>The second <select id="two"></select></label>
+    <p class="row"><button type="button" class="go" id="makeit">Make it</button><output id="made"></output></p>
+    <p class="soft small" id="madenote" role="status"></p>
+  </details>
+  <p><button type="button" class="quiet" data-close>Close</button></p>
+</dialog>
+
+<dialog id="about" aria-labelledby="ah">
+  <h2 id="ah" tabindex="-1" autofocus>What this is</h2>
+  <p>A world is a law about rows of stones. A row that keeps the law holds, any other falls. You find the law by laying rows and seeing which hold and which fall. No one keeps score, nothing runs out, and you may leave at any time.</p>
+  <p>A law can speak of how many stones of a kind there are, of the first, the last and the two ends, of neighbours, or of what stands beside or after what. Deeper laws are put together from such small ones.</p>
+  <p>The dust above your row is every law that a world like this could have. Most answers take some of it away. When you know the law, one is left.</p>
+  <p class="soft small">With a keyboard: arrows move the mark, Backspace takes a stone away, Delete takes all away, H and F say whether the row will hold or fall.</p>
+  <p><button type="button" class="go" data-close>Close</button></p>
+</dialog>
+
+<dialog id="limits" aria-labelledby="lh">
+  <h2 id="lh" tabindex="-1" autofocus>What it cannot do</h2>
+  <ul class="plain">
+    <li>Six right answers are good evidence that you found the law. They are not proof. Another law may agree on all six.</li>
+    <li>From depth six on, which begins with world 101, there are too many possible laws to count. The dust then shows all simpler ones and many deep ones.</li>
+    <li>Whoever reads the program can find the law of any world. The code of a world that someone made hides its law from the eye only.</li>
+    <li>Epimystic's own principles speak of an order that nobody has laid on a thing from above. Here a program gives each world its law. This is a game about that thought, and no evidence for it.</li>
+  </ul>
+  <p><button type="button" class="go" data-close>Close</button></p>
+</dialog>
+
+<script src="innate.js"></script>
+<script src="page.js"></script>
+</body>
+</html>

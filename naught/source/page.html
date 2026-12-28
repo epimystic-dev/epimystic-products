@@ -1,0 +1,105 @@
+<!doctype html>
+<!-- Copyright 2026 Epimystic. SPDX-License-Identifier: Apache-2.0 -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src data:; base-uri 'none'; form-action 'none'">
+<title>Epimystic Naught</title>
+<link house>
+<link rel="stylesheet" href="page.css">
+</head>
+<body>
+<div class="page">
+  <aside>
+    <header>
+      <p class="band"><b>EPIMYSTIC</b></p>
+      <h1>Naught<sup class="tm">&trade;</sup></h1>
+      <p class="deck">An empty cell is not always nothing.</p>
+    </header>
+
+    <section id="take">
+      <button type="button" id="open"><b>Drop a table here</b><span>or press to open one. CSV, TSV or .xlsx</span></button>
+      <input type="file" id="file" accept=".csv,.tsv,.tab,.txt,.xlsx,.xlsm,text/csv,text/plain" hidden>
+      <p class="small soft">You can also copy cells in a spreadsheet and paste them here. Nothing leaves this page, and nothing is kept in it.</p>
+      <p class="row small"><label class="inline" for="examples">Look at</label><select id="examples"></select></p>
+    </section>
+    <p class="warn" id="fault" role="alert"></p>
+
+    <section id="table" hidden>
+      <div class="titleline"><h2 id="tablename" tabindex="-1"></h2><button type="button" class="quiet small" id="other">Another table</button></div>
+      <p class="small soft" id="tablesays"></p>
+      <p class="small choose" id="sheetline" hidden><label class="inline" for="sheet">Sheet</label> <select id="sheet"></select></p>
+      <ul class="small" id="notes"></ul>
+      <details class="small">
+        <summary>How it was read</summary>
+        <p><label class="inline" for="head">The names of the columns stand in row</label> <input id="head" inputmode="numeric" autocomplete="off"></p>
+        <p id="sepline" hidden><label class="inline" for="sep">Between the cells stands</label> <select id="sep"><option value=",">a comma</option><option value=";">a semicolon</option><option value="&#9;">a tab</option><option value="|">an upright line</option><option value="&#1;">nothing, it is one column</option></select></p>
+        <p><label class="inline" for="mark">Decimal mark</label> <select id="mark"><option value=".">a point, 1.5</option><option value=",">a comma, 1,5</option></select></p>
+        <p id="letterline" hidden><label class="inline" for="letters">The letters are</label> <select id="letters"></select></p>
+      </details>
+    </section>
+
+    <section id="questions" hidden>
+      <div class="titleline"><h2>What is it?</h2><span class="small soft" id="progress" role="status"></span></div>
+      <ul id="ask"></ul>
+      <button type="button" class="quiet small" id="moreask" hidden></button>
+      <details id="said" hidden><summary></summary><ul></ul></details>
+    </section>
+  </aside>
+
+  <main>
+    <section id="kinds">
+      <h2>An empty cell can mean six things</h2>
+      <p>In every table there are places where no value stands: empty cells, zeros, dashes, 999. They look alike and mean different things. Programs count them as the same, and then totals and averages are wrong and nobody sees it.</p>
+      <svg id="idle" viewBox="0 0 720 200" role="img" aria-label="A field of full dots. In seven places stands a hollow sign."></svg>
+      <dl id="six"></dl>
+      <p class="soft">Drop a table, and this page asks a few questions about its nothings. Then it shows what each figure really is.</p>
+    </section>
+
+    <section id="answer" aria-live="polite" hidden></section>
+    <figure id="picture" hidden>
+      <div id="lines"><div id="names"></div><canvas id="field" tabindex="0" role="application" aria-label="The table as a field. The arrow keys move through it, Enter opens the question of a place."></canvas></div>
+      <p id="note" class="small" role="status"></p>
+      <figcaption>
+        <ul id="legend" class="small"></ul>
+        <p class="row small"><span class="soft" id="scale"></span><span class="switch" role="group" aria-label="Order of the rows"><button type="button" class="quiet" data-order="holes">Ordered by what is missing</button><button type="button" class="quiet" data-order="rows">In the order of the table</button></span></p>
+      </figcaption>
+    </figure>
+    <section id="figures" hidden></section>
+    <section id="back" hidden>
+      <div class="titleline"><h2>Take it with you</h2></div>
+      <p id="backsays"></p>
+      <p class="small soft" id="formulas"></p>
+      <p class="row"><button type="button" class="go" id="savexlsx">Save as .xlsx</button><button type="button" class="quiet" id="savecsv">Save as CSV</button><button type="button" class="quiet" id="copytable">Copy it for pasting</button><span class="small soft" id="saved" role="status"></span></p>
+      <h3>To put under a report</h3>
+      <p class="small soft" id="openyet"></p>
+      <div id="report"></div>
+      <p class="row"><button type="button" class="quiet" id="copytext">Copy the text</button><span class="small soft" id="copied" role="status"></span></p>
+    </section>
+  </main>
+  <footer class="band"><span>An Epimystic product</span><button type="button" class="quiet" id="openlimits">What it cannot do</button></footer>
+</div>
+
+<dialog id="limits">
+  <h2>What it cannot do</h2>
+  <ul class="plain">
+    <li>It cannot know why a place is empty. It shows where the empty ones lie together and asks you. If you say the wrong thing, the figures follow you.</li>
+    <li>The limits hold only if the unknown values really lie between the two bounds. By default these are the smallest and the largest value in the column. A value that was left out because it was very high or very low may lie outside. Then change the bounds.</li>
+    <li>A zero among 1, 2 and 3, or a single 99 among ages, can be real or not. No counting can tell. It asks only where something stands out.</li>
+    <li>It finds rules in which one column explains another. It does not find rules that need two columns at once.</li>
+    <li>It sees a line of totals only at the end of a table. Part totals between the rows are counted like rows.</li>
+    <li>Rules are counted, not understood. That two things go together does not say that one is the reason for the other.</li>
+    <li>It gives no likely value for a missing one, no test and no forecast. It is no statistics program.</li>
+    <li>It gives no advice about people. That something was not recorded says nothing about the person in that row.</li>
+    <li>A number with a unit in the same cell, such as 12 kg, is a word for it. No figures are made of such a column.</li>
+  </ul>
+  <p><button type="button" class="go" data-close>Close</button></p>
+</dialog>
+
+<script src="naught.js"></script>
+<script src="examples.js"></script>
+<script src="page.js"></script>
+</body>
+</html>

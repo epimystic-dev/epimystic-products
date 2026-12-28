@@ -1,0 +1,15 @@
+deed A website moves
+# Everything happens in a folder that this deed makes for itself, beside this file.
+let place be "{here}\a website"
+
+do "parts\a small website.deed"
+  let place be "{place}"
+copy "{place}\public" to "{place}\next"
+change in "{place}\next\index.html" "old-bakery.example" to "new-bakery.example"
+run node list.js in "{place}"
+  expect it ends well
+  expect "index.html" in "{place}\next\sitemap.xml"
+  to undo it put back "{place}\next"
+ask "Look at {place}\next\index.html. Is the new address right?"
+move "{place}\public" to "{place}\public until {today}"
+move "{place}\next" to "{place}\public"

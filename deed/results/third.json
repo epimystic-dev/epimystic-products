@@ -1,0 +1,21 @@
+{
+ "day": "2026-12-25",
+ "checks": 304479,
+ "seed": 1,
+ "seconds": 396,
+ "thirdCases": 35,
+ "alone": 14764,
+ "aloneActs": 47042,
+ "momentDeeds": 2122,
+ "moments": 25464,
+ "momentCuts": 7958,
+ "momentsAway": 3755,
+ "person": 43858,
+ "named": 2699,
+ "limits": 309,
+ "nested": 14064,
+ "nestedCuts": 1925,
+ "nestedBack": 5594,
+ "nestedClosed": 6013,
+ "nestedRefused": 2719
+}

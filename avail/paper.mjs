@@ -1,0 +1,78 @@
+/* Copyright 2026 Epimystic. SPDX-License-Identifier: Apache-2.0 */
+/* The paper of Avail: only the words and the figure. Every number comes from results/ or is counted here with the program itself.
+   The picture for the README is taken here as well.   node avail/paper.mjs */
+import fs from 'node:fs'; import path from 'node:path'; import { createRequire } from 'node:module'; import { fileURLToPath } from 'node:url';
+import { paper } from '../studio/paper.mjs'; import { open } from '../studio/browser.mjs';
+const HERE = path.dirname(fileURLToPath(import.meta.url)), V = createRequire(import.meta.url)('./source/avail.js'), read = (n) => JSON.parse(fs.readFileSync(path.join(HERE, 'results', n + '.json'), 'utf8'));
+const T = read('tested'), P = read('page').checks, D = read('draw').found, days = read('days').plans, L = read('looking'), ways = read('ways').found, n = (x) => x.toLocaleString('en'), of = (x) => Math.round(x), low = (o) => Math.min(...Object.values(o)), high = (o) => Math.max(...Object.values(o));
+
+/* the picture for the README: the made-up example, opened. What the page says first, and its dots */
+{ const web = await open(); try {
+  const p = await web.page('avail/avail.html', { width: 1100, height: 1000, still: true, scale: 2 }); await p.run(() => { document.getElementById('example').click(); const s = document.createElement('style'); s.textContent = 'body::before, .left, footer, #stage button, #stage figure + p ~ * { display: none !important; } .page { display: block; max-width: none; min-height: 0; padding: 0; } main { max-width: 50rem; padding: 1.7rem 2.2rem; }'; document.head.append(s); dispatchEvent(new Event('resize')); return document.fonts.ready.then(() => true); }); await p.wait(1200);
+  const box = await p.run(() => { const m = document.getElementById('stage').getBoundingClientRect(), z = document.querySelector('#stage figure').nextElementSibling.getBoundingClientRect(); return { x: m.left, y: m.top, width: m.width, height: z.bottom - m.top + 30 }; }), { data } = await p.send('Page.captureScreenshot', { format: 'png', clip: { ...box, scale: 1 } });
+  fs.mkdirSync(path.join(HERE, 'paper'), { recursive: true }); fs.writeFileSync(path.join(HERE, 'paper', 'shot.png'), Buffer.from(data, 'base64')); if (p.faults.length) throw new Error(p.faults.join('; '));
+} finally { await web.close(); } }
+
+/* the figure of the page, drawn from the made-up example: every dot is a day, the thick line is the distance between the two middles */
+const walk = V.example(V.dayOf('2026-12-23'))[0], said = V.answer(walk), x = said.x, given = V.span(walk.days).filter((i) => x.values[i] !== null).map((i) => ({ v: x.values[i], on: x.of(i) })), lo = Math.min(...given.map((d) => d.v)), hi = Math.max(...given.map((d) => d.v)), W = 500, X = (v) => 14 + (W - 28) * (v - lo) / (hi - lo), mid = 62, R = 3.9, high1 = 9.4; let pic = `<line x1="0" x2="${W}" y1="${mid}" y2="${mid}" stroke="black" stroke-width=".8"/>`;
+for (const on of [1, 0]) { const last = []; for (const d of given.filter((g) => g.on === on).sort((a, b) => a.v - b.v)) { let k = 0; while (last[k] !== undefined && X(d.v) - last[k] < high1) k++; last[k] = X(d.v); pic += `<circle cx="${X(d.v).toFixed(1)}" cy="${(mid + (on ? -1 : 1) * (10 + k * high1)).toFixed(1)}" r="${R}" fill="${on ? 'black' : 'none'}" stroke="black" stroke-width="1"/>`; } }
+const a = X(x.count.on.mean), b = X(x.count.off.mean), when = (m) => V.average(walk, m, x.wide); pic += `<line x1="${b}" x2="${a}" y1="${mid}" y2="${mid}" stroke="black" stroke-width="3.6"/><line x1="${a}" x2="${a}" y1="${mid}" y2="14" stroke="black" stroke-width=".9"/><line x1="${b}" x2="${b}" y1="${mid}" y2="110" stroke="black" stroke-width=".9"/><text x="${a}" y="9" text-anchor="middle">with it: ${when(x.count.on.mean)}</text><text x="${b}" y="121" text-anchor="middle">without it: ${when(x.count.off.mean)}</text><text x="0" y="121">${when(lo)}</text><text x="${W}" y="121" text-anchor="end">${when(hi)}</text>`;
+const figure = `<svg viewBox="0 0 ${W} 124" role="img">${pic}</svg>`, six = days.find((d) => d.days === 42 && !d.lasts), plan = V.planOf(walk), free = D['all three together'], alone = D['every day by itself'], own = 'week by week, free days apart', used = 'the same draw, usual formula', three = L.nothing.find((q) => q.days === 21);
+
+await paper({
+  name: 'Avail', deck: 'Find out whether it really helps you.',
+  says: ['one small change, two to six weeks, one answer a day', 'chance draws the days, and the draw is sealed', 'the result stays covered until the end', 'only your own days are counted', '"nothing can be said yet" is an answer too'],
+  pages: [
+    [{ tight: true },
+      { label: 'What it is', big: 'A page on which one person finds out whether one small change really does something for them.' },
+      { text: ['A walk before work. Half the coffee. The phone left in the hall. People try such things and hardly ever know whether they helped. They remember the good days, do it more on good days anyway, and stop when it looks good or becomes boring. Advice is about averages of others.', 'With Avail you name one change and one question that you answer every day: with a number, a time of day, a word of your own, or yes or no. Chance draws the days on which you do it. At the end the days with it are held against the days without it.'] },
+      { label: 'What comes out', figure, note: `Made up as an example: ${walk.days} days, ${walk.change}, and the question "${walk.ask}" Each dot is a day. Full: with it. Open: without it. The thick line is the distance between the two middles.` },
+      { text: [`*${said.head} ${said.chance}* ${said.range}`] },
+      { label: 'How it goes', steps: ['You say what you want to try, what you will ask yourself every day, and whether it is still at work on the next day.', 'You say what ordinary days are like and which difference would be worth it. The page plays every plan through 2,000 times and tells how often you would notice it, and when a plan can show nothing.', 'You say what you expect. At the end it stands beside what came.', 'The page seals its half of the draw. You write any word. The days follow from both.', 'Every day: the answer, then whether the day was as drawn. Only then is the next day told.', 'At the end you open the result. You may also end earlier.'] },
+    ],
+    [{ tight: true },
+      { label: 'Where it comes from', big: 'Worked out from Epimystic’s own principles, all of them as one whole.' },
+      { text: ['They ask how a thing begins and ends, what comes back from what was done, and what a number rests on. They know nothing of trials, and they hold no statistics. What they become here is our own choice. That the count is right was shown in another way: by counting it again.', 'The name is an old word. *To no avail* means: it did not help. Whether something avails is the only question here.'] },
+      { pairs: [
+        ['Nothing outside is needed.', 'No account, no network, no average of others. Only your own days count.'],
+        ['Each side needs the other to say anything.', 'Days with it say nothing alone, and days without it say nothing alone. Every week has three or four of each, and of blocks of days half are with it.'],
+        ['A whole can be a part of a larger one.', 'Days lie in weeks and weeks in rounds. Every week is drawn by itself, and in it the free days apart. Where free days are different, that finds clearly more.'],
+        ['First shelter, then the world.', 'The change is small and safe and can be ended at any time. The result stays covered until it is ready.'],
+        ['The result teaches.', 'What you expect is written down first, and set beside the result.'],
+        ['Nothing is undone.', 'A second round is counted by itself. What you correct stays to be seen.'],
+        ['A word is not the fact.', 'The number belongs to one change in these weeks. The page never adds rounds up to a person.'],
+      ] },
+      { label: 'What is known', text: ['Letting chance decide, and counting all draws that could have been made, goes back to R. A. Fisher (1935). With one single person it has been done since the middle of the last century; in medicine it is called an n of 1 trial. That looking every day deceives was counted in 1969. Apps for trials with oneself exist.'] },
+    ],
+    [
+      { label: 'How it stays honest', big: 'Three things deceive people who try something on themselves. Each has its answer here.' },
+      { label: 'Choosing the days', text: ['Whoever chooses the days chooses the good ones. So the draw has two halves. The page makes its half first and shows the seal of it, a code of twenty signs. Then you write any word. The days follow from both. The page was bound before it knew your word, and you did not know its half. At the end it opens its half. If the parts do not fit each other any more, the round is not counted. If you wrote down the code and the word, you can compare them yourself.'] },
+      { label: 'Moving a day', text: ['Sometimes one does otherwise than drawn. Avail asks, and tells it at the end. But every day stays on the side on which it was drawn. If days could change sides, the good days would choose theirs.'] },
+      { label: 'Looking every day', bars: [['looking every day', three.lookingEveryDay, `${three.lookingEveryDay} of 100`], ['covered until the end', three.onlyAtTheEnd, `${three.onlyAtTheEnd} of 100`, true], ['ended early', three.careful, `${three.careful} of 100`, true]], note: `False alarms in ${n(three.rounds)} made-up rounds of three weeks in which the change does nothing. The black ones are Avail.` },
+      { text: ['Whoever looks every day and stops when it looks good is deceived nearly four times as often as they think. So the result stays covered until the planned end. When a round is ended before that, or simply not answered any more, a more careful count is used. It stays right whenever one stops, and it has a price: it notices only very large differences.'] },
+      { label: 'What is its own', text: ['One page without any service. A draw in two sealed halves. Free days drawn apart. The exact count in place of a formula, and an honest one for a round that was ended early. The chance of an empty answer, said before the beginning. We did not search exhaustively for others who do the same.'] },
+      { one: 'first the answer, then the next day' },
+    ],
+    [{ tight: true },
+      { label: 'Measured', big: `If a change does nothing, Avail says otherwise in at most 5 of 100 rounds.` },
+      { text: [`For ${T.everyDraw.sets} sets of answers every draw that could have been made was taken as the real one: never more than 5 of 100 false alarms, and no chance is in that number. In ${n(T.nothing.lives)} made-up lives in which the change does nothing it was ${T.nothing.all} of 100, by kind of answer between ${low(T.alarms)} and ${high(T.alarms)} (each exact to about 1.1).`, `This holds for whoever goes on to the end, and for whoever ends when it looks good to them. There are ways round it, for example leaving empty only the bad days with it (${of(ways['leaves bad days empty, but only those with it'])} of 100), stopping when it looks good and answering only the last day again (${of(ways['stops when it looks good, and answers only the last day again'])}), or taking the best of three rounds (${of(ways['takes the best of three rounds'])}).`] },
+      { label: 'How large it is', text: [`Avail also gives a range for what the change really does. In ${n(T.something.lives)} made-up lives it held the truth in ${low(T.held)} to ${high(T.held)} of 100, by kind of answer (each exact to about 1.8). For numbers this can be shown to hold when the change does the same every day. For words and for yes or no it was only tried.`] },
+      { label: 'Finding it', table: [['Noticed, of 100 rounds of four weeks', 'All days at once', 'Avail', 'Usual formula'], ...Object.entries({ 'every day by itself': 'every day by itself', 'free days higher by 1.5': 'free days are different', 'days like the day before': 'days like the day before', 'rising by 2 over the weeks': 'slowly rising', 'all three together': 'all three together' }).map(([k, name]) => [name, ...[D[k]['all days at once'], D[k][own], D[k][used]].map((v) => String(of(v)))])], note: 'Made-up lives in which the change really makes a difference of one usual spread of the days. Each number is exact to about 2. The usual formula (Student’s t) was given the draw of Avail.' },
+      { label: 'What it promises before', text: [`How often you would notice what you hope for, played through again with other lives: said ${T.promised[0][2]} of 100, came ${of(T.promised[0][3])}; said ${T.promised[1][2]}, came ${of(T.promised[1][3])}; for blocks of days said ${T.promised.at(-1)[2]}, came ${of(T.promised.at(-1)[3])}; and for a difference that is too small said ${T.promised.at(-2)[2]}, came ${of(T.promised.at(-2)[3])}.`] },
+      { label: 'The same again', text: [`${T.oneByOne} rounds were counted again by going through all possible draws one by one, and ${T.second.rounds} by a second program in another language and by another method, with up to ${n(T.second.most)} possible draws. Both found the same in all. That program also read ${n(T.read.sentences)} sentences of the page back and held them against the days. ${n(T.shifted)} times something was changed after the draw. It was noticed every time.`] },
+    ],
+    [{ tight: true },
+      { label: 'Where it fits', pairs: [['Everyday things', 'a walk, light, coffee, the phone, another way of practising, a tidy desk'], ['A question for every day', 'how long, how many, when, how good, or whether'], ['Something that does not happen', 'five short questions find the first gap: a rule, a skill, something missing, no way chosen, no answer. Unless it is a rule, that gap is then the change to be tried']], left: 34 },
+      { label: 'What it asks', text: [`Patience, and a difference that is large enough. Six weeks notice a difference of ${six.spread} usual spreads in 80 of 100 rounds, and half of it in only ${of(six.half)}. The usual spread is about a third of the distance between the two numbers between which nine of ten ordinary days lie.`] },
+      { label: 'What it cannot do', list: [
+        'It is for what you do yourself. It is not for medicines, illnesses, pregnancy, addiction, fasting, eating disorders, self-harm or a crisis, and not for children or anyone who has not agreed to it. The page knows many words for this, though not all, and stops at them.',
+        'The answer is true of you in these weeks, not of others and not for ever.',
+        'You know which day is which. Whoever hopes for something sees it more easily, above all in words and in yes or no.',
+        'A few very bad days hide a lot. Then the page notices less than it promised before the beginning. And what sinks in slowly over weeks helps the days without it as well. That part it cannot see.',
+        'The rounds are only in the browser, unsealed, and it does not remind you. If the browser is cleared, they are lost, unless you saved a file.',
+        'Whoever sets the clock ahead can see days to come. Whoever can program could make a new draw; only the code and the word that you wrote down would show it.',
+        'It was tried in one browser on one computer, and not on a real phone. No one outside this project has examined or used it yet.'] },
+      { label: 'Use', text: [`Open \`avail.html\` with a double click. It is one file and needs no network and no account. *Look at an example* shows three made-up rounds. The checks are part of it: ${n(T.checks)} of the count and the draw, and ${P} in a real browser.`] },
+    ],
+  ],
+}, import.meta.url);

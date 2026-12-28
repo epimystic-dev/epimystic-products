@@ -1,0 +1,73 @@
+{
+ "when": "2026-11-25T11:51:17.172Z",
+ "node": "v26.13.1",
+ "rows": [
+  {
+   "file": "noise4m_four_times.bin",
+   "size": 16777216,
+   "others": {
+    "gzip -9": 16782359,
+    "bzip2 -9": 16852530,
+    "zstd 22": 4195469,
+    "brotli 11": 4194353,
+    "xz -9e": 4196652,
+    "7z lzma2": 4196967,
+    "7z ppmd": 4273712
+   },
+   "how": {
+    "gzip -9": "level 9",
+    "bzip2 -9": "-9",
+    "zstd 22": "level 22",
+    "brotli 11": "quality 11, 16 MB window",
+    "xz -9e": "-9e",
+    "7z lzma2": "ultra, 256 MB dictionary",
+    "7z ppmd": "order 6, 1 GB"
+   }
+  },
+  {
+   "file": "text_four_times.txt",
+   "size": 6221312,
+   "others": {
+    "gzip -9": 1535571,
+    "bzip2 -9": 1023875,
+    "zstd 22": 300331,
+    "brotli 11": 294090,
+    "xz -9e": 296764,
+    "7z lzma2": 296610,
+    "7z ppmd": 365432
+   },
+   "how": {
+    "gzip -9": "level 9",
+    "bzip2 -9": "-9",
+    "zstd 22": "level 22",
+    "brotli 11": "quality 11, 16 MB window",
+    "xz -9e": "-9e",
+    "7z lzma2": "ultra, 256 MB dictionary",
+    "7z ppmd": "order 16, 1 GB"
+   }
+  },
+  {
+   "file": "zeros_16m.bin",
+   "size": 16777216,
+   "others": {
+    "gzip -9": 16328,
+    "bzip2 -9": 45,
+    "zstd 22": 529,
+    "brotli 11": 14,
+    "xz -9e": 2576,
+    "7z lzma2": 2648,
+    "7z ppmd": 6305
+   },
+   "how": {
+    "gzip -9": "level 9",
+    "bzip2 -9": "-9",
+    "zstd 22": "level 22",
+    "brotli 11": "quality 11, 16 MB window",
+    "xz -9e": "-9e",
+    "7z lzma2": "ultra, 256 MB dictionary",
+    "7z ppmd": "order 6, 1 GB"
+   }
+  }
+ ],
+ "note": "The other compressors only. Each was given several of its strongest ordinary settings; \"others\" holds the smallest size for the file and \"how\" names the setting that gave it."
+}

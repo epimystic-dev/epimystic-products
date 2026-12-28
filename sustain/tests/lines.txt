@@ -1,0 +1,707 @@
+// Lines as people write and paste them, and what must be understood. One line, below it:
+// =  what was understood      ~  what is said back to the person      ?  two names that may be one      !  a complaint
+// \n is a new line, \t a tab, \uXXXX a sign that cannot be seen here. tests/test.js reads this file.
+// and, or, commas, brackets
+bread needs flour, oven, baker
+    = bread needs flour, oven and baker
+Bread needs flour, the oven and a baker.
+    = Bread needs flour, oven and baker
+lunch needs bread, rice or pasta
+    = lunch needs bread and (rice or pasta)
+    ~ Read as bread and (rice or pasta). If any one of them is enough, write “or” between all.
+lunch needs bread, rice, or pasta
+    = lunch needs bread and (rice or pasta)
+    ~ Read as bread and (rice or pasta). If any one of them is enough, write “or” between all.
+lunch needs bread or rice or pasta
+    = lunch needs (bread or rice or pasta)
+lunch needs bread or rice, or pasta
+    = lunch needs (bread or rice or pasta)
+lunch needs either bread or rice
+    = lunch needs (bread or rice)
+lunch needs either bread, rice or pasta
+    = lunch needs (bread or rice or pasta)
+lunch needs either bread or rice, and water
+    = lunch needs (bread or rice) and water
+    ~ Read as (bread or rice) and water. If any one of them is enough, write “or” between all.
+lunch needs both bread and rice
+    = lunch needs bread and rice
+lunch needs both bread and rice, or pasta
+    = lunch needs bread and (rice or pasta)
+    ~ Read as bread and (rice or pasta). If any one of them is enough, write “or” between all.
+lunch needs bread and butter or cake
+    = lunch needs bread and (butter or cake)
+    ~ Read as bread and (butter or cake). If any one of them is enough, write “or” between all.
+lunch needs (bread and butter) or cake
+    = lunch needs (bread or cake) and (butter or cake)
+lunch needs bread and (butter or cake)
+    = lunch needs bread and (butter or cake)
+lunch needs (bread and butter) or (rice and curry)
+    = lunch needs (bread or rice), (bread or curry), (butter or rice) and (butter or curry)
+lunch needs (bread, (butter or jam)) or cake
+    = lunch needs (bread or cake) and (butter or jam or cake)
+lunch needs bread or rice and water
+    = lunch needs (bread or rice) and water
+    ~ Read as (bread or rice) and water. If any one of them is enough, write “or” between all.
+lunch needs bread & rice
+    = lunch needs bread and rice
+lunch needs bread + rice
+    = lunch needs bread and rice
+lunch needs bread plus rice
+    = lunch needs bread and rice
+lunch needs bread as well as rice
+    = lunch needs bread and rice
+lunch needs bread, as well as rice
+    = lunch needs bread and rice
+lunch needs bread, but also rice
+    = lunch needs bread and rice
+lunch needs bread and/or rice
+    = lunch needs (bread or rice)
+lunch needs bread / rice
+    = lunch needs bread / rice
+    ~ “bread / rice” is taken as one name. Put behind a # what does not belong to it.
+lunch needs bread/rice
+    = lunch needs bread/rice
+    ~ “bread/rice” is taken as one name. Put behind a # what does not belong to it.
+lunch needs one of bread, rice, pasta
+    = lunch needs (bread or rice or pasta)
+lunch needs any of bread, rice, pasta
+    = lunch needs (bread or rice or pasta)
+lunch needs at least one of bread, rice
+    = lunch needs (bread or rice)
+lunch needs at least two of bread, rice, pasta
+    ! How many of them are enough cannot be said here. If one is enough, write “or” between them. If all are needed, write “and”.
+lunch needs bread; rice; pasta
+    = lunch needs bread, rice and pasta
+lunch needs bread,, rice , ,pasta
+    = lunch needs bread, rice and pasta
+lunch needs bread and and rice
+    = lunch needs bread and rice
+lunch needs bread and
+    = lunch needs bread
+lunch needs bread or
+    = lunch needs bread
+lunch needs or bread
+    = lunch needs bread
+lunch needs (bread
+    ! A bracket is missing.
+lunch needs bread)
+    ! A bracket is missing.
+lunch needs ()
+    ! What does it need? Nothing stands after it.
+(cook and waiter) need wage
+    = cook needs wage
+    = waiter needs wage
+cook, waiter and driver need wage
+    = cook needs wage
+    = waiter needs wage
+    = driver needs wage
+cook or waiter needs wage
+    ! Say it of each one on a line of its own.
+clinic needs staff (nurses, doctors), power
+    = clinic needs staff (nurses, doctors) and power
+    ~ “staff (nurses, doctors)” is taken as one name. Put behind a # what does not belong to it.
+lunch needs bread (white or brown) and butter
+    = lunch needs bread (white or brown) and butter
+    ~ “bread (white or brown)” is taken as one name. Put behind a # what does not belong to it.
+bread needs flour (comes from outside)
+    ! What stands in brackets is not read here. Write it on a line of its own.
+bread needs flour (from the mill)
+    = bread needs flour (from the mill)
+x needs (a and b and c and d) or (e and f and g and h) or (i and j and k and l)
+    ! This line is too tangled. Write it as several lines.
+
+// what is not needed
+shop doesn't need founder
+    ! Here you write only what is so. This line does not count.
+shop doesn’t need founder
+    ! Here you write only what is so. This line does not count.
+shops don't need founder
+    ! Here you write only what is so. This line does not count.
+shop does not need founder
+    ! Here you write only what is so. This line does not count.
+shop no longer needs founder
+    ! Here you write only what is so. This line does not count.
+shop never needs founder
+    ! Here you write only what is so. This line does not count.
+shop needs no founder
+    ! Here you write only what is so. This line does not count.
+shop needs founder no more
+    ! Here you write only what is so. This line does not count.
+shop needs bread but not rice
+    ! Here you write only what is so. This line does not count.
+shop needs neither bread nor rice
+    ! Here you write only what is so. This line does not count.
+shop needs nothing
+    = shop needs nothing
+shop needs nothing else
+    = shop needs nothing
+shop needs nobody
+    ! Who or what is “nobody”? Write the name itself.
+flour doesn't come from outside
+    ! Here you write only what is so. This line does not count.
+flour no longer comes from outside
+    ! Here you write only what is so. This line does not count.
+
+// small words around it
+shop also needs founder
+    = shop needs founder
+shop still needs founder
+    = shop needs founder
+shop always needs founder
+    = shop needs founder
+shop only needs founder
+    = shop needs founder
+shop needs only founder
+    = shop needs founder
+shop will need founder
+    = shop needs founder
+shop does need founder
+    = shop needs founder
+shop may need founder
+    ! Here a thing is needed or it is not. Write “needs”, or leave the line out.
+shop could need founder
+    ! Here a thing is needed or it is not. Write “needs”, or leave the line out.
+shop sometimes needs founder
+    ! Here a thing is needed or it is not. Write “needs”, or leave the line out.
+trash can needs emptying
+    = trash can needs emptying
+free will needs courage
+    = free will needs courage
+shop needs founder too
+    = shop needs founder
+shop needs founder as well
+    = shop needs founder
+shop needs founder badly
+    = shop needs founder
+shop needs founder, etc.
+    = shop needs founder
+shop needs founder ...
+    = shop needs founder
+shop needs founder…
+    = shop needs founder
+shop needs founder!
+    = shop needs founder
+shop needs: founder, oven
+    = shop needs founder and oven
+shop: needs founder, oven
+    = shop needs founder and oven
+shop -> needs founder
+    = shop needs founder
+shop urgently needs founder
+    = shop needs founder
+shop desperately needs founder
+    = shop needs founder
+my family needs house
+    = my family needs house
+fire needs itself, wood
+    = fire needs fire and wood
+shop needs founder because he knows everything
+    = shop needs founder because he knows everything
+    ~ “founder because he knows everything” is taken as one name. Put behind a # what does not belong to it.
+shop needs founder when it is open
+    = shop needs founder when it is open
+    ~ “founder when it is open” is taken as one name. Put behind a # what does not belong to it.
+shop needs founder who can bake
+    = shop needs founder who can bake
+    ~ “founder who can bake” is taken as one name. Put behind a # what does not belong to it.
+in winter the shop needs founder
+    = in winter the shop needs founder
+    ~ “in winter the shop” is taken as one name. Put behind a # what does not belong to it.
+shop needs founder – every day
+    = shop needs founder – every day
+    ~ “founder – every day” is taken as one name. Put behind a # what does not belong to it.
+Step 1: shop needs founder
+    = Step 1: shop needs founder
+    ~ “Step 1: shop” is taken as one name. Put behind a # what does not belong to it.
+
+// questions, and what is no name
+does shop need founder?
+    ! This is a question. Write what you know, or put a # before it.
+what does shop need?
+    ! This is a question. Write what you know, or put a # before it.
+who needs founder?
+    ! This is a question. Write what you know, or put a # before it.
+shop needs founder?
+    ! This is a question. Write what you know, or put a # before it.
+everybody needs love
+    ! Who or what is “everybody”? Write the name itself.
+it needs power
+    ! Who or what is “it”? Write the name itself.
+they need power
+    ! Who or what is “they”? Write the name itself.
+nobody needs founder
+    ! Who or what is “nobody”? Write the name itself.
+there needs to be water
+    ! Who or what is “there”? Write the name itself.
+
+// how many
+clinic needs 3 nurses\nnurses need salary
+    = clinic needs 3 nurses
+    = nurses needs salary
+    ? 3 nurses and nurses
+clinic needs three nurses\nnurses need salary
+    = clinic needs three nurses
+    = nurses needs salary
+    ? three nurses and nurses
+clinic needs enough nurses\nnurses need salary
+    = clinic needs nurses
+    = nurses needs salary
+clinic needs a lot of water\nwater comes from outside
+    = clinic needs water
+    = water comes from outside
+clinic needs all the nurses\nnurses need salary
+    = clinic needs nurses
+    = nurses needs salary
+clinic needs every nurse\nnurse needs salary
+    = clinic needs nurse
+    = nurse needs salary
+clinic needs its own nurses\nnurses need salary
+    = clinic needs nurses
+    = nurses needs salary
+clinic needs more nurses\nnurses need salary
+    = clinic needs nurses
+    = nurses needs salary
+clinic needs 24/7 power\npower comes from outside
+    = clinic needs 24/7 power
+    = power comes from outside
+    ? 24/7 power and power
+bread needs flour 500g\nflour needs mill
+    = bread needs flour 500g
+    = flour needs mill
+    ? flour 500g and flour
+singers (30) need hall\nchoir needs singers
+    = singers (30) needs hall
+    = choir needs singers
+    ? singers (30) and singers
+All Saints needs vicar
+    = All Saints needs vicar
+
+// two names for one thing, and two things with nearly one name
+customer needs bread\ncustomers need bread
+    = customer needs bread
+    = customers needs bread
+    ? customer and customers
+company needs boss\nbosses need company
+    = company needs boss
+    = bosses needs company
+    ? boss and bosses
+companies need boss\ncompany needs boss
+    = companies needs boss
+    = company needs boss
+    ? companies and company
+volunteers need tea\nvoluntears need cake
+    = volunteers needs tea
+    = voluntears needs cake
+    ? volunteers and voluntears
+choir needs hall for rehearsals\nhall comes from outside
+    = choir needs hall for rehearsals
+    = hall comes from outside
+    ? hall for rehearsals and hall
+my choir needs hall\nchoir needs singers
+    = my choir needs hall
+    = choir needs singers
+    ? my choir and choir
+shop needs founder every day\nfounder needs sleep
+    = shop needs founder every day
+    = founder needs sleep
+    ~ “founder every day” is taken as one name. Put behind a # what does not belong to it.
+    ? founder every day and founder
+pump 1 needs power\npump 2 needs power\npump 12 needs power
+    = pump 1 needs power
+    = pump 2 needs power
+    = pump 12 needs power
+team A needs coach\nteam B needs coach
+    = team A needs coach
+    = team B needs coach
+oven needs power\noven door needs oven
+    = oven needs power
+    = oven door needs oven
+coal needs a mine\nmine needs miners
+    = coal needs mine
+    = mine needs miners
+caf\u00e9 needs milk\nowner needs cafe\u0301
+    = café needs milk
+    = owner needs café
+BREAD needs flour\nbread needs oven
+    = bread needs flour and oven
+Bread needs flour\ncustomers need bread
+    = bread needs flour
+    = customers needs bread
+
+// how long
+customers last 2 weeks
+    = customers lasts two weeks
+customers last two weeks
+    = customers lasts two weeks
+customers last a couple of weeks
+    = customers lasts two weeks
+customers last a week
+    = customers lasts one week
+customers last half a year
+    = customers lasts six months
+customers last 1.5 years
+    = customers lasts one year and six months
+customers last 2,5 days
+    = customers lasts two days and twelve hours
+bulb lasts 1,000 hours
+    = bulb lasts 41 days and 16 hours
+bulb lasts 1.000 hours
+    = bulb lasts 41 days and 16 hours
+UPS lasts 15 minutes
+    = UPS lasts 15 minutes
+battery lasts 8h
+    = battery lasts eight hours
+battery lasts about 8 hours
+    = battery lasts eight hours
+battery lasts for up to 8 hours
+    = battery lasts eight hours
+battery lasts at least 8 hours
+    = battery lasts eight hours
+battery lasts 8-10 hours
+    ! Say how long, with one number: customers last 2 weeks.
+battery lasts 8 to 10 hours
+    ! Say how long, with one number: customers last 2 weeks.
+battery lasts less than 8 hours
+    ! Say how long, with one number: customers last 2 weeks.
+battery lasts 2 days and 3 hours
+    ! Say how long, with one number: customers last 2 weeks.
+battery lasts for ever
+    ! Say how long, with one number: customers last 2 weeks.
+battery lasts
+    ! Say how long, with one number: customers last 2 weeks.
+battery lasts 2
+    ! Say how long, with one number: customers last 2 weeks.
+battery lasts 0 days
+battery lasts -3 days
+    ! Say how long, with one number: customers last 2 weeks.
+battery keeps going for 3 days
+    = battery lasts three days
+customers last 2 weeks without bread
+    = customers lasts two weeks
+    ~ Read as 2 weeks, whatever is missing.
+the last bus needs driver
+    = last bus needs driver
+eggs come from outside\neggs last 3 weeks
+    = eggs comes from outside
+    ~ That eggs last a while does not count, because no line says what they need. A store is written so: eggs need delivery, delivery comes from outside.
+
+// from outside
+flour comes from outside
+    = flour comes from outside
+flour comes from the outside
+    = flour comes from outside
+flour comes in from outside
+    = flour comes from outside
+flour is from outside
+    = flour comes from outside
+flour and water come from outside
+    = flour comes from outside
+    = water comes from outside
+flour, water and salt from outside
+    = flour comes from outside
+    = water comes from outside
+    = salt comes from outside
+outside: flour, water
+    = flour comes from outside
+    = water comes from outside
+from outside: flour, water
+    = flour comes from outside
+    = water comes from outside
+hall, organ: from outside
+    = hall comes from outside
+    = organ comes from outside
+flour comes from outside the shop
+    = flour comes from outside
+flour is given
+    = flour comes from outside
+flour is given by the mill
+    ! Write it so: flour and water come from outside.
+flour comes from the mill
+    ! If mill is a part here, write: flour needs mill. If not: flour comes from outside.
+flour comes from
+    ! Where from? For example: flour comes from outside.
+flour comes from outside or mill
+    ! Write it so: flour and water come from outside.
+bread needs flour from outside
+    ! This line says more than one thing. Write each on a line of its own. A name with a word like “needs” in it stands in quotation marks.
+bread needs flour, outside
+    ! Write this on a line of its own: flour comes from outside.
+flour needs outside
+    ! Write this on a line of its own: flour comes from outside.
+oven comes from outside\noven needs power
+    = oven comes from outside
+    ~ As oven comes from outside, what it needs does not count. If it should count, take away that it comes from outside.
+
+// several things in one line
+bread needs flour. Flour needs a mill. The mill needs water.
+    = bread needs flour
+    = flour needs mill
+    = mill needs water
+Baker needs wage.  Wage needs customers.   Customers need bread.
+    = Baker needs wage
+    = wage needs customers
+    = customers needs bread
+bread needs flour, flour needs mill, mill needs water
+    = bread needs flour
+    = flour needs mill
+    = mill needs water
+bread needs flour and flour needs mill
+    = bread needs flour
+    = flour needs mill
+bread needs flour; flour needs mill
+    = bread needs flour
+    = flour needs mill
+bread needs flour and lasts 3 days
+    = bread needs flour
+    = bread lasts three days
+batteries need power, last 8 hours
+    = batteries needs power
+    = batteries lasts eight hours
+batteries need power and light and last 8 hours
+    = batteries needs power and light
+    = batteries lasts eight hours
+flour and water come from outside, oven needs power
+    = flour comes from outside
+    = water comes from outside
+    = oven needs power
+bread needs flour, needs water
+    = bread needs flour and water
+bread needs flour, oven and baker needs wage
+    ! This line says more than one thing. Write each on a line of its own. A name with a word like “needs” in it stands in quotation marks.
+bread needs flour which needs mill
+    ! This line says more than one thing. Write each on a line of its own. A name with a word like “needs” in it stands in quotation marks.
+bread needs flour, which comes from outside
+    = bread needs flour
+    ! Who or what is “which”? Write the name itself.
+the bread, which needs flour, needs an oven
+    ! Who or what is “which”? Write the name itself.
+bread needs flour. Very important!
+    = bread needs flour
+    ! I do not understand this line. For example: bread needs flour, oven, baker.
+Bread needs flour. It also needs water.
+    = Bread needs flour
+    ! Who or what is “It”? Write the name itself.
+special needs school needs money
+    ! This line says more than one thing. Write each on a line of its own. A name with a word like “needs” in it stands in quotation marks.
+"special needs school" needs money
+    = special needs school needs money
+Dr. Smith needs rest
+    = Dr. Smith needs rest
+St. Mary's choir needs Dr. Smith, J. Brown and No. 5
+    = St. Mary's choir needs Dr. Smith, J. Brown and No. 5
+
+// lists from elsewhere
+- bread needs flour\n- flour needs mill
+    = bread needs flour
+    = flour needs mill
+\u2022 bread needs flour
+    = bread needs flour
+\u2022\tbread needs flour
+    = bread needs flour
+\u00b7\tbread needs flour
+    = bread needs flour
+\uf0b7\tbread needs flour
+    = bread needs flour
+o\tbread needs flour
+    = bread needs flour
+\u2013 bread needs flour
+    = bread needs flour
+\u25cf bread needs flour
+    = bread needs flour
+\u2610 bread needs flour
+    = bread needs flour
+- [ ] bread needs flour
+    = bread needs flour
+[x] bread needs flour
+    = bread needs flour
+1. bread needs flour\n2. flour needs mill
+    = bread needs flour
+    = flour needs mill
+1) bread needs flour
+    = bread needs flour
+(1) bread needs flour
+    = bread needs flour
+1.1 bread needs flour
+    = bread needs flour
+12\tbread needs flour
+    = bread needs flour
+a) bread needs flour
+    = bread needs flour
+iv) bread needs flour
+    = bread needs flour
+(old) oven needs coal
+    = (old) oven needs coal
+bread\tneeds\tflour\toven\tbaker
+    = bread needs flour, oven and baker
+bread\tneeds\tflour, oven, baker
+    = bread needs flour, oven and baker
+bread\tneeds\tflour\t\t
+    = bread needs flour
+monks\tlast\t2 months
+    = monks lasts two months
+flour\tcomes from outside
+    = flour comes from outside
+shop\tis made of\tbread\toven
+    = shop is made of bread and oven
+bread\tflour\toven
+    ! I do not understand this line. For example: bread needs flour, oven, baker.
+bread needs flour\voven needs power
+    = bread needs flour
+    = oven needs power
+bread needs flour\u2028oven needs power
+    = bread needs flour
+    = oven needs power
+\ufeffbread needs flour
+    = bread needs flour
+bread\u00a0needs\u00a0flour
+    = bread needs flour
+"bread needs flour, oven"
+    = bread needs flour and oven
+
+// other writings and other signs
+रोटी needs आटा, पानी।
+    = रोटी needs आटा and पानी
+रोटी needs आटा, पानी और आग
+    = रोटी needs आटा and पानी और आग
+    ~ “पानी और आग” is taken as one name. Between two names stands “and” or “or”.
+Brot needs Mehl und Wasser
+    = Brot needs Mehl und Wasser
+    ~ “Mehl und Wasser” is taken as one name. Between two names stands “and” or “or”.
+le pain needs farine ou riz
+    = le pain needs farine ou riz
+    ~ “farine ou riz” is taken as one name. Between two names stands “and” or “or”.
+хлеб needs мука и вода
+    = хлеб needs мука и вода
+    ~ “мука и вода” is taken as one name. Between two names stands “and” or “or”.
+面包 needs 面粉、水，烤箱
+    = 面包 needs 面粉, 水 and 烤箱
+الخبز needs الدقيق، الماء
+    = الخبز needs الدقيق and الماء
+хлеб needs мука, вода
+    = хлеб needs мука and вода
+🍞 needs 🌾, 🔥
+    = 🍞 needs 🌾 and 🔥
+“research and care” needs money
+    = research and care needs money
+„research and care“ needs money
+    = research and care needs money
+«research and care» needs money
+    = research and care needs money
+'research and care' needs money
+    = research and care needs money
+"research and care needs money
+    ! A quotation mark is missing.
+the girls' choir and the boys' choir need hall
+    = girls' choir needs hall
+    = boys' choir needs hall
+R&D needs budget
+    = R&D needs budget
+
+// whoever writes
+shop needs me\nI need sleep
+    = shop needs me
+    = me needs sleep
+shop needs us\nwe need sleep
+    = shop needs us
+    = us needs sleep
+shop needs my work\nI need sleep
+    = shop needs my work
+    = my work needs sleep
+shop needs our work
+    = shop needs our work
+    = our work is always there
+shop needs myself
+    = shop needs myself
+    = myself is always there
+shop needs me
+    = shop needs me
+    = me is always there
+I last 2 weeks\nshop needs me
+    = I is always there
+    = shop needs I
+    ~ How long you last does not count, because no line says what you need.
+she needs him\nhe needs her
+    = she needs him
+    = him needs she
+
+// a whole
+shop is made of bread, oven
+    = shop is made of bread and oven
+shop is made up of bread and oven
+    = shop is made of bread and oven
+shops consist of bread, oven
+    = shops is made of bread and oven
+shop is made of bread or oven
+    ! A whole is made of all its parts. Write “and” instead of “or”.
+shop is made of
+    ! What is it made of? Nothing stands after it.
+shop has bread, oven
+    ! I do not understand this line. For example: bread needs flour, oven, baker.
+shop is made of bread\nshop is made of oven
+    = shop is made of bread and oven
+shop is made of bread, oven\ntown needs shop
+    = town needs shop
+    = shop needs bread and oven
+    = shop is made of bread and oven
+shop is made of bread, oven\nshop needs licence
+    = shop needs licence, bread and oven
+    = shop is made of bread and oven
+town is made of shop, school\nshop is made of bread
+    = shop needs bread
+    = town is made of shop and school
+    = shop is made of bread
+
+// what was seen
+when the oven stopped: bread ended, customers stayed
+    = when oven ended: bread ended, customers stayed
+When the oven stopped, bread ended and customers stayed.
+    = when oven ended: bread ended, customers stayed
+seen: oven stopped: bread ended
+    = when oven ended: bread ended
+when the oven broke down: bread ended
+    = when oven ended: bread ended
+when the baker was ill: bread ended
+    = when baker ended: bread ended
+when oven and street ended: bread ended
+    = when oven and street ended: bread ended
+when the oven stopped: bread and wage ended, customers stayed
+    = when oven ended: bread ended, wage ended, customers stayed
+when the oven stopped: bread ended, but the customers stayed
+    = when oven ended: bread ended, customers stayed
+when the oven stopped: bread ended after 3 days
+    ! Say of each part whether it ended or stayed.
+when the oven stopped: everything ended
+    ! Who or what is “everything”? Write the name itself.
+when the oven stopped: bread did not end
+    ! Here you write only what is so. This line does not count.
+when the oven stopped the bread ended
+    ! Write it so: when the oven stopped: bread ended, customers stayed.
+when oven or street ended: bread ended
+    ! Write one line for each of them.
+when we lost the oven: bread ended
+    ! Write it so: when the oven stopped: bread ended, customers stayed.
+
+// remarks, and what is no line at all
+bread needs flour # from the mill
+    = bread needs flour
+bread needs flour // from the mill
+    = bread needs flour
+bread needs flour#mill
+    = bread needs flour#mill
+tenant needs flat #3
+    = tenant needs flat #3
+# bread needs flour
+this is no line
+    ! I do not understand this line. For example: bread needs flour, oven, baker.
+bread
+    ! I do not understand this line. For example: bread needs flour, oven, baker.
+bread needs
+    ! What does it need? Nothing stands after it.
+needs flour
+    ! I do not understand this line. For example: bread needs flour, oven, baker.
+shop must have founder
+    ! I do not understand this line. For example: bread needs flour, oven, baker.
+bread = flour, oven
+    ! I do not understand this line. For example: bread needs flour, oven, baker.
+bread needs R&D, Q&A
+    = bread needs R&D and Q&A

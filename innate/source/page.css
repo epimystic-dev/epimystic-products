@@ -1,0 +1,131 @@
+/* Copyright 2026 Epimystic. SPDX-License-Identifier: Apache-2.0 */
+/* the dust gives way when the window is low: the stones must be in sight from the beginning */
+:root { --dust: clamp(6rem, 27vh, 15rem); }
+.page { max-width: 78rem; margin: 0 auto; padding: 2rem 1.5rem 1.2rem; min-height: 100vh; display: grid; grid-template-columns: minmax(11rem, 1fr) minmax(0, 33rem) minmax(11rem, 1fr); grid-template-rows: auto 1fr auto; column-gap: 3rem; }
+.head { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr auto 1fr; align-items: baseline; }
+.head h1 { font-size: 2rem; }
+.where { text-align: right; min-width: 0; }
+.where button { background: none; border: 0; padding: .2rem 0; font-size: 1.05rem; text-align: right; overflow-wrap: anywhere; text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: .25em; }
+.where button:hover { text-decoration-color: currentColor; }
+
+#stage { grid-column: 2; grid-row: 2; text-align: center; padding-top: 1.2rem; min-width: 0; }
+#stage:focus, #law:focus, h2:focus { outline: none; }
+#holds { grid-column: 1; grid-row: 2; }
+#falls { grid-column: 3; grid-row: 2; }
+.side { padding-top: 3.2rem; min-width: 0; }
+.side h2 { font-size: 1.05rem; font-weight: 400; color: var(--soft); margin-bottom: .5rem; }
+#holds { text-align: right; }
+.side li { border-top: 1px solid var(--rule); }
+.side li button { display: flex; flex-wrap: wrap; align-items: center; gap: 0 4px; width: 100%; min-height: 2.35rem; background: none; border: 0; padding: .35rem 0; }
+#holds li button { flex-direction: row-reverse; }
+#holds li button .mini { flex-direction: row; }
+.side li button:hover { background: var(--wash); }
+.side li.new { animation: come .7s ease both; }
+@keyframes come { from { opacity: 0; } }
+.mini { display: inline-flex; align-items: center; gap: 4px; }
+.mini svg { width: 17px; height: 17px; display: block; }
+.mini .is svg { outline: 1.4px solid var(--ink); outline-offset: 2px; border-radius: 2px; }
+.side small { color: var(--soft); font-size: .78rem; padding: 0 .5rem; }
+
+.dust { position: relative; height: var(--dust); }
+#dust { position: absolute; left: 50%; top: 0; transform: translateX(-50%); width: var(--dust); height: var(--dust); }
+#fits { min-height: 1.5em; margin-top: .3rem; }
+
+/* everything the world says stands in one place that keeps its height, so that nothing jumps under the hand */
+#says { min-height: 4.65em; max-width: 32rem; margin: .8rem auto 0; text-wrap: balance; }
+#says b { font-weight: 600; }
+
+/* a dark stone is dark and a light one light, by day and by night */
+.stone { fill: #f8f8f6; stroke: var(--ink); stroke-width: 2; stroke-linejoin: round; }
+.stone.dark { fill: #141412; }
+@media (prefers-color-scheme: dark) { .stone.light { fill: #ecebe6; } }
+#row { display: flex; justify-content: center; align-items: center; min-height: 5rem; }
+#row .s { background: none; border: 0; padding: 0; width: 3.1rem; height: 3.6rem; display: grid; place-items: center; transition: transform .45s ease, opacity .45s ease, margin .45s ease; position: relative; }
+#row .s svg { width: 2.5rem; height: 2.5rem; }
+#row .s:hover svg { opacity: .55; }
+#row .gap { width: .9rem; height: 3.6rem; background: none; border: 0; padding: 0; position: relative; flex: none; transition: width .45s ease; z-index: 1; }
+#row .gap::before { content: ""; position: absolute; left: 50%; top: 18%; bottom: 18%; width: 1px; background: transparent; }
+#row .gap:hover::before { background: var(--rule); }
+#row .gap.here::before { background: var(--ink); animation: blink 1.2s steps(2, jump-none) infinite; }
+@keyframes blink { 50% { opacity: .15; } }
+#row .empty { color: var(--soft); }
+/* what holds draws together; what falls comes apart */
+#row.held .gap { width: 0; } #row.held .s { margin: 0 -.18rem; }
+#row.fell .s { opacity: .3; transform: translateY(1.1rem) rotate(var(--lean, 9deg)); }
+.try { display: flex; justify-content: center; gap: .8rem; margin-top: .4rem; }
+.go.other { background: transparent; color: var(--ink); }
+.go.other:hover:not(:disabled) { background: var(--wash); }
+#tray { display: flex; flex-wrap: wrap; justify-content: center; gap: .15rem; max-width: 24rem; margin: 1.2rem auto 0; }
+#tray button { width: 3.4rem; height: 3.4rem; display: grid; place-items: center; background: none; border: 1px solid transparent; border-radius: 10px; }
+#tray button:hover:not(:disabled) { background: var(--wash); }
+#tray svg { width: 2.1rem; height: 2.1rem; }
+#edge { min-height: 4rem; margin-top: .9rem; }
+#edge p { color: var(--soft); font-size: .92rem; }
+#edge .two { display: inline-flex; flex-wrap: wrap; justify-content: center; gap: .5rem 1.6rem; align-items: center; margin-top: .45rem; }
+#edge .two > span { display: inline-flex; align-items: center; gap: .6rem; font-size: .92rem; }
+.quiets { justify-content: center; margin-top: .4rem; }
+
+#asked { text-align: left; max-width: 27rem; margin: 1.5rem auto 0; }
+#asked > * + * { margin-top: .9rem; }
+#questions li { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .6rem 0; border-top: 1px solid var(--rule); }
+#questions .mini svg { width: 25px; height: 25px; }
+.either { display: inline-flex; border: 1px solid var(--rule); border-radius: 999px; overflow: hidden; background: var(--paper); flex: none; }
+.either label { color: var(--ink); font-size: .92rem; cursor: pointer; position: relative; }
+.either input { position: absolute; opacity: 0; width: 1px; height: 1px; margin: 0; padding: 0; }
+.either span { display: block; padding: .35rem .85rem; }
+.either input:checked + span { background: var(--ink); color: var(--field); }
+.either input:focus-visible + span { outline: 2px solid var(--ink); outline-offset: -4px; }
+.either input:checked:focus-visible + span { outline-color: var(--field); }
+
+#open { margin-top: 1rem; }
+#open > * + * { margin-top: 1rem; }
+#law { font-size: 1.75rem; line-height: 1.28; letter-spacing: -.018em; text-wrap: balance; }
+#law.deep { text-align: left; font-size: 1.08rem; line-height: 1.6; letter-spacing: 0; max-width: 27rem; margin-left: auto; margin-right: auto; }
+#same { max-width: 30rem; margin-left: auto; margin-right: auto; text-wrap: balance; }
+#open .row { justify-content: center; }
+#path > svg { width: 100%; max-width: 27rem; height: auto; overflow: visible; }
+#path text { font-size: 11.5px; fill: var(--soft); }
+#path p { font-size: .92rem; color: var(--soft); text-wrap: balance; }
+#path .told { margin-top: .3rem; display: flex; gap: .1rem .7rem; align-items: center; flex-wrap: wrap; justify-content: center; }
+
+footer.band { grid-column: 1 / -1; align-items: center; border-top: 1px solid var(--rule); padding-top: .7rem; margin-top: 2rem; }
+dialog { background: var(--paper); color: var(--ink); border: 1px solid var(--rule); border-radius: 6px; padding: 1.8rem; width: min(36rem, calc(100vw - 2rem)); max-height: calc(100vh - 2rem); overflow: auto; }
+dialog::backdrop { background: rgba(20, 20, 18, .4); }
+dialog > * + *, dialog details > * + * { margin-top: 1rem; }
+.line { display: flex; gap: .8rem; align-items: end; }
+.line label { flex: 1; } .line .short { flex: 0 0 5rem; }
+summary { cursor: pointer; color: var(--soft); }
+#been li { border-top: 1px solid var(--rule); }
+#been li button { display: block; width: 100%; text-align: left; background: none; border: 0; padding: .5rem 0; }
+#been li button:hover { background: var(--wash); }
+.l { display: block; } #been .l { color: var(--soft); font-size: .92rem; overflow-wrap: anywhere; }
+#made { font-size: 1.2rem; user-select: all; }
+.warn:empty, #madenote:empty { display: none; }
+ul.plain { display: grid; gap: .6rem; }
+
+@media (max-width: 1000px) {
+  :root { --dust: clamp(6rem, 24vh, 11rem); }
+  .page { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 1.2rem; padding: 1.1rem 1rem; grid-template-rows: auto auto 1fr auto; }
+  .head { display: flex; flex-wrap: wrap; justify-content: space-between; column-gap: .8rem; }
+  .where { margin-left: auto; max-width: 100%; }
+  #stage { grid-column: 1 / -1; grid-row: 2; padding-top: .6rem; }
+  #holds { grid-column: 1; grid-row: 3; text-align: left; padding-top: 1.6rem; } #falls { grid-column: 2; grid-row: 3; padding-top: 1.6rem; }
+  #holds li button { flex-direction: row; }
+  .side small { padding: 0; }
+  .head h1 { font-size: 1.5rem; }
+  #row .s { width: 2.6rem; } #row .s svg { width: 2.15rem; height: 2.15rem; } #row .gap { width: .45rem; }
+  /* a finger needs more than the line it aims at: the place between two stones reaches over them on both sides */
+  #row .gap::after { content: ""; position: absolute; inset: 0 -.55rem; }
+  .mini svg { width: 15px; height: 15px; }
+}
+@media (max-width: 480px) { #says { min-height: 6.2em; margin-top: .5rem; } .line { flex-wrap: wrap; } .line .long { flex: 1 0 100%; } dialog { padding: 1.3rem; } }
+@media (max-height: 610px) { :root { --dust: clamp(5.5rem, 20vh, 9rem); } .page { padding-top: 1rem; } #stage { padding-top: .4rem; } }
+/* a phone held sideways: what the world shows and says on the left, what the hand does on the right */
+@media (max-height: 480px) and (min-width: 600px) {
+  :root { --dust: 7rem; }
+  #stage { display: grid; grid-template-columns: minmax(0, 17rem) minmax(0, 1fr); grid-template-rows: auto auto auto 1fr; column-gap: 1.4rem; align-content: start; }
+  #play:not([hidden]) { display: contents; }
+  .dust, #fits, #says { grid-column: 1; } .dust { grid-row: 1 / 3; } #fits { grid-row: 3; } #says { grid-row: 4 / 8; margin-top: .3rem; font-size: .95rem; }
+  #row { grid-area: 1 / 2; min-height: 4.2rem; } .try { grid-area: 2 / 2; align-self: start; margin: 0; } #tray { grid-area: 3 / 2 / 5 / 3; margin-top: .5rem; } #edge { grid-area: 6 / 2; } .quiets { grid-area: 5 / 2; }
+  #asked, #open { grid-column: 2; grid-row: 1 / 8; margin: 0; }
+}

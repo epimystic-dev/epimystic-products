@@ -1,0 +1,4 @@
+one try for the eight words: 0.21 seconds (best of 9)
+a record of 1,000 entries (0.2 MB): checked in 0.01 seconds, one more entry written and pressed to the disk in 0.02 seconds (best of 5)
+a record of 10,000 entries (2.0 MB): checked in 0.13 seconds, one more entry written and pressed to the disk in 0.15 seconds (best of 5)
+an act around a command that does nothing takes 0.01 seconds more than the command alone (best of 7 each)

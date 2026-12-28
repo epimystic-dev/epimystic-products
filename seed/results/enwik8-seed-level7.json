@@ -1,0 +1,17 @@
+{
+ "level": 7,
+ "when": "2026-11-25T12:01:42.366Z",
+ "node": "v26.13.1",
+ "rows": [
+  {
+   "file": "enwik8",
+   "size": 100000000,
+   "seed": 19555442,
+   "held": false,
+   "ok": true,
+   "tc": 683.679,
+   "tu": 1037.873
+  }
+ ],
+ "note": "Seed only: condensed, unfolded and compared with the original on one computer."
+}

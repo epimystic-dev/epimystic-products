@@ -1,0 +1,15 @@
+deed A small program
+# Makes a made-up program, so that an example has something to work on.
+let place be "{here}\a release"
+
+make folder "{place}\work"
+make file "{place}\work\about.txt" with "A small program, version 1.0"
+make file "{place}\work\old notes.txt" with "Nobody needs these any more."
+make file "{place}\work\check.js" with
+  | const fs = require('fs');
+  | if (!fs.readFileSync('about.txt', 'utf8').includes('version')) process.exit(1);
+  | console.log('I have looked, and nothing is missing.');
+make file "{place}\send.js" with
+  | // This only pretends to send something. It writes a file.
+  | require('fs').writeFileSync('sent to everyone.txt', 'version 1.1, sent on ' + new Date().toISOString());
+  | console.log('Sent.');

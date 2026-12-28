@@ -1,0 +1,513 @@
+{
+ "when": "2026-11-25T11:50:20.747Z",
+ "node": "v26.13.1",
+ "rows": [
+  {
+   "file": "audio_ring05.wav",
+   "size": 1132740,
+   "others": {
+    "gzip -9": 826310,
+    "bzip2 -9": 773158,
+    "zstd 22": 819580,
+    "brotli 11": 715069,
+    "xz -9e": 747728,
+    "7z lzma2": 677255,
+    "7z ppmd": 699849
+   },
+   "how": {
+    "gzip -9": "level 9",
+    "bzip2 -9": "-9",
+    "zstd 22": "level 22, 128 MB window, long-distance matching",
+    "brotli 11": "quality 11, large window (128 MB)",
+    "xz -9e": "-9e",
+    "7z lzma2": "ultra, 256 MB dictionary",
+    "7z ppmd": "order 6, 1 GB"
+   }
+  },
+  {
+   "file": "bin_kernel32.dll",
+   "size": 862016,
+   "others": {
+    "gzip -9": 402303,
+    "bzip2 -9": 381846,
+    "zstd 22": 343416,
+    "brotli 11": 324689,
+    "xz -9e": 315980,
+    "7z lzma2": 307369,
+    "7z ppmd": 320618
+   },
+   "how": {
+    "gzip -9": "level 9",
+    "bzip2 -9": "-9",
+    "zstd 22": "level 22",
+    "brotli 11": "quality 11, 16 MB window",
+    "xz -9e": "-9e with the x86 filter",
+    "7z lzma2": "ultra, 256 MB dictionary",
+    "7z ppmd": "order 24, 1 GB"
+   }
+  },
+  {
+   "file": "bin_python315.dll",
+   "size": 7910624,
+   "others": {
+    "gzip -9": 3220397,
+    "bzip2 -9": 2998485,
+    "zstd 22": 2623300,
+    "brotli 11": 2449229,
+    "xz -9e": 2300468,
+    "7z lzma2": 2158889,
+    "7z ppmd": 2346228
+   },
+   "how": {
+    "gzip -9": "level 9",
+    "bzip2 -9": "-9",
+    "zstd 22": "level 22, 128 MB window, long-distance matching",
+    "brotli 11": "quality 11, 16 MB window",
+    "xz -9e": "-9e with the x86 filter",
+    "7z lzma2": "ultra, 256 MB dictionary",
+    "7z ppmd": "order 24, 1 GB"
+   }
+  },
+  {
+   "file": "bin_sqlite3.dll",
+   "size": 1683680,
+   "others": {
+    "gzip -9": 931466,
+    "bzip2 -9": 851680,
+    "zstd 22": 792010,
+    "brotli 11": 755399,
+    "xz -9e": 706656,
+    "7z lzma2": 689729,
+    "7z ppmd": 697078
+   },
+   "how": {
+    "gzip -9": "level 9",
+    "bzip2 -9": "-9",
+    "zstd 22": "level 22, 128 MB window, long-distance matching",
+    "brotli 11": "quality 11, 16 MB window",
+    "xz -9e": "-9e with the x86 filter",
+    "7z lzma2": "ultra, 256 MB dictionary",
+    "7z ppmd": "order 32, 1 GB"
+   }
+  },
+  {
+   "file": "code_js2m.js",
+   "size": 2000000,
+   "others": {
+    "gzip -9": 454718,
+    "bzip2 -9": 383324,
+    "zstd 22": 361993,
+    "brotli 11": 348527,
+    "xz -9e": 353496,
+    "7z lzma2": 352993,
+    "7z ppmd": 316904
+   },
+   "how": {
+    "gzip -9": "level 9",
+    "bzip2 -9": "-9",
+    "zstd 22": "level 22, 128 MB window, long-distance matching",
+    "brotli 11": "quality 11, 16 MB window",
+    "xz -9e": "-9e",
+    "7z lzma2": "ultra, 256 MB dictionary",
+    "7z ppmd": "order 12, 1 GB"
+   }
+  },
+  {
+   "file": "code_tool.js",
+   "size": 8469649,
+   "others": {
+    "gzip -9": 1848759,
+    "bzip2 -9": 1549761,
+    "zstd 22": 1371655,
+    "brotli 11": 1330535,
+    "xz -9e": 1346032,
+    "7z lzma2": 1344422,
+    "7z ppmd": 1195988
+   },
+   "how": {
+    "gzip -9": "level 9",
+    "bzip2 -9": "-9",
+    "zstd 22": "level 22",
+    "brotli 11": "quality 11, 16 MB window",
+    "xz -9e": "-9e",
+    "7z lzma2": "ultra, 256 MB dictionary",
+    "7z ppmd": "order 16, 1 GB"
+   }
+  },
+  {
+   "file": "db_sqlite2m.db",
+   "size": 2097152,
+   "others": {
+    "gzip -9": 603052,
+    "bzip2 -9": 413491,
+    "zstd 22": 499704,
+    "brotli 11": 464941,
+    "xz -9e": 452776,
+    "7z lzma2": 451567,
+    "7z ppmd": 326301
+   },
+   "how": {
+    "gzip -9": "level 9",
+    "bzip2 -9": "-9",
+    "zstd 22": "level 22",
+    "brotli 11": "quality 11, 16 MB window",
+    "xz -9e": "-9e",
+    "7z lzma2": "ultra, 256 MB dictionary",
+    "7z ppmd": "order 6, 1 GB"
+   }
+  },
+  {
+   "file": "db_sqlite8m.db",
+   "size": 8388608,
+   "others": {
+    "gzip -9": 2555374,
+    "bzip2 -9": 1730098,
+    "zstd 22": 2037460,
+    "brotli 11": 1923369,
+    "xz -9e": 1838364,
+    "7z lzma2": 1837693,
+    "7z ppmd": 1440241
+   },
+   "how": {
+    "gzip -9": "level 9",
+    "bzip2 -9": "-9",
+    "zstd 22": "level 22",
+    "brotli 11": "quality 11, 16 MB window",
+    "xz -9e": "-9e",
+    "7z lzma2": "ultra, 256 MB dictionary",
+    "7z ppmd": "order 6, 1 GB"
+   }
+  },
+  {
+   "file": "doc_text.pdf",
+   "size": 503856,
+   "others": {
+    "gzip -9": 491215,
+    "bzip2 -9": 494136,
+    "zstd 22": 488870,
+    "brotli 11": 486793,
+    "xz -9e": 492072,
+    "7z lzma2": 491845,
+    "7z ppmd": 503174
+   },
+   "how": {
+    "gzip -9": "level 9",
+    "bzip2 -9": "-9",
+    "zstd 22": "level 22",
+    "brotli 11": "quality 11, 16 MB window",
+    "xz -9e": "-9e",
+    "7z lzma2": "ultra, 256 MB dictionary",
+    "7z ppmd": "order 8, 1 GB"
+   }
+  },
+  {
+   "file": "image_img0.jpg",
+   "size": 1602752,
+   "others": {
+    "gzip -9": 1587815,
+    "bzip2 -9": 1556009,
+    "zstd 22": 1570964,
+    "brotli 11": 1549988,
+    "xz -9e": 1572600,
+    "7z lzma2": 1571933,
+    "7z ppmd": 1541792
+   },
+   "how": {
+    "gzip -9": "level 9",
+    "bzip2 -9": "-9",
+    "zstd 22": "level 22",
+    "brotli 11": "quality 11, 16 MB window",
+    "xz -9e": "-9e",
+    "7z lzma2": "ultra, 256 MB dictionary",
+    "7z ppmd": "order 8, 1 GB"
+   }
+  },
+  {
+   "file": "image_photo.bmp",
+   "size": 1966134,
+   "others": {
+    "gzip -9": 728496,
+    "bzip2 -9": 550098,
+    "zstd 22": 640034,
+    "brotli 11": 512936,
+    "xz -9e": 475552,
+    "7z lzma2": 474923,
+    "7z ppmd": 562302
+   },
+   "how": {
+    "gzip -9": "level 9",
+    "bzip2 -9": "-9",
+    "zstd 22": "level 22, 128 MB window, long-distance matching",
+    "brotli 11": "quality 11, 16 MB window",
+    "xz -9e": "-9e",
+    "7z lzma2": "ultra, 256 MB dictionary",
+    "7z ppmd": "order 6, 1 GB"
+   }
+  },
+  {
+   "file": "json_tokenizer.json",
+   "size": 2331640,
+   "others": {
+    "gzip -9": 397647,
+    "bzip2 -9": 290332,
+    "zstd 22": 328809,
+    "brotli 11": 307339,
+    "xz -9e": 294772,
+    "7z lzma2": 292505,
+    "7z ppmd": 258812
+   },
+   "how": {
+    "gzip -9": "level 9",
+    "bzip2 -9": "-9",
+    "zstd 22": "level 22, 128 MB window, long-distance matching",
+    "brotli 11": "quality 11, 16 MB window",
+    "xz -9e": "-9e",
+    "7z lzma2": "ultra, 256 MB dictionary",
+    "7z ppmd": "order 24, 1 GB"
+   }
+  },
+  {
+   "file": "log_setupapi.log",
+   "size": 5434894,
+   "others": {
+    "gzip -9": 339442,
+    "bzip2 -9": 256524,
+    "zstd 22": 195228,
+    "brotli 11": 184693,
+    "xz -9e": 180264,
+    "7z lzma2": 177438,
+    "7z ppmd": 167985
+   },
+   "how": {
+    "gzip -9": "level 9",
+    "bzip2 -9": "-9",
+    "zstd 22": "level 22, 128 MB window, long-distance matching",
+    "brotli 11": "quality 11, 16 MB window",
+    "xz -9e": "-9e",
+    "7z lzma2": "ultra, 256 MB dictionary",
+    "7z ppmd": "order 32, 1 GB"
+   }
+  },
+  {
+   "file": "small_300bytes.txt",
+   "size": 300,
+   "others": {
+    "gzip -9": 179,
+    "bzip2 -9": 225,
+    "zstd 22": 166,
+    "brotli 11": 122,
+    "xz -9e": 228,
+    "7z lzma2": 317,
+    "7z ppmd": 289
+   },
+   "how": {
+    "gzip -9": "level 9",
+    "bzip2 -9": "-9",
+    "zstd 22": "level 22",
+    "brotli 11": "quality 11, 16 MB window",
+    "xz -9e": "-9e",
+    "7z lzma2": "ultra, 256 MB dictionary",
+    "7z ppmd": "order 6, 1 GB"
+   }
+  },
+  {
+   "file": "small_hosts.txt",
+   "size": 824,
+   "others": {
+    "gzip -9": 469,
+    "bzip2 -9": 504,
+    "zstd 22": 471,
+    "brotli 11": 338,
+    "xz -9e": 540,
+    "7z lzma2": 619,
+    "7z ppmd": 549
+   },
+   "how": {
+    "gzip -9": "level 9",
+    "bzip2 -9": "-9",
+    "zstd 22": "level 22",
+    "brotli 11": "quality 11, 16 MB window",
+    "xz -9e": "-9e",
+    "7z lzma2": "ultra, 256 MB dictionary",
+    "7z ppmd": "order 6, 1 GB"
+   }
+  },
+  {
+   "file": "small_module.js",
+   "size": 3610,
+   "others": {
+    "gzip -9": 1169,
+    "bzip2 -9": 1279,
+    "zstd 22": 1167,
+    "brotli 11": 978,
+    "xz -9e": 1240,
+    "7z lzma2": 1324,
+    "7z ppmd": 1162
+   },
+   "how": {
+    "gzip -9": "level 9",
+    "bzip2 -9": "-9",
+    "zstd 22": "level 22",
+    "brotli 11": "quality 11, 16 MB window",
+    "xz -9e": "-9e",
+    "7z lzma2": "ultra, 256 MB dictionary",
+    "7z ppmd": "order 6, 1 GB"
+   }
+  },
+  {
+   "file": "small_package.json",
+   "size": 1324,
+   "others": {
+    "gzip -9": 561,
+    "bzip2 -9": 609,
+    "zstd 22": 562,
+    "brotli 11": 487,
+    "xz -9e": 616,
+    "7z lzma2": 703,
+    "7z ppmd": 620
+   },
+   "how": {
+    "gzip -9": "level 9",
+    "bzip2 -9": "-9",
+    "zstd 22": "level 22",
+    "brotli 11": "quality 11, 16 MB window",
+    "xz -9e": "-9e",
+    "7z lzma2": "ultra, 256 MB dictionary",
+    "7z ppmd": "order 6, 1 GB"
+   }
+  },
+  {
+   "file": "synth_random1m.bin",
+   "size": 1048576,
+   "others": {
+    "gzip -9": 1048919,
+    "bzip2 -9": 1053706,
+    "zstd 22": 1048609,
+    "brotli 11": 1048581,
+    "xz -9e": 1048688,
+    "7z lzma2": 1048789,
+    "7z ppmd": 1076357
+   },
+   "how": {
+    "gzip -9": "level 9",
+    "bzip2 -9": "-9",
+    "zstd 22": "level 22",
+    "brotli 11": "quality 11, 16 MB window",
+    "xz -9e": "-9e",
+    "7z lzma2": "ultra, 256 MB dictionary",
+    "7z ppmd": "order 6, 1 GB"
+   }
+  },
+  {
+   "file": "synth_repeat1m.bin",
+   "size": 1000000,
+   "others": {
+    "gzip -9": 1000328,
+    "bzip2 -9": 276440,
+    "zstd 22": 100152,
+    "brotli 11": 100022,
+    "xz -9e": 100804,
+    "7z lzma2": 100401,
+    "7z ppmd": 103246
+   },
+   "how": {
+    "gzip -9": "level 9",
+    "bzip2 -9": "-9",
+    "zstd 22": "level 22",
+    "brotli 11": "quality 11, 16 MB window",
+    "xz -9e": "-9e",
+    "7z lzma2": "ultra, 256 MB dictionary",
+    "7z ppmd": "order 6, 1 GB"
+   }
+  },
+  {
+   "file": "synth_zeros1m.bin",
+   "size": 1048576,
+   "others": {
+    "gzip -9": 1051,
+    "bzip2 -9": 45,
+    "zstd 22": 49,
+    "brotli 11": 14,
+    "xz -9e": 284,
+    "7z lzma2": 363,
+    "7z ppmd": 530
+   },
+   "how": {
+    "gzip -9": "level 9",
+    "bzip2 -9": "-9",
+    "zstd 22": "level 22",
+    "brotli 11": "quality 11, 16 MB window",
+    "xz -9e": "-9e",
+    "7z lzma2": "ultra, 256 MB dictionary",
+    "7z ppmd": "order 6, 1 GB"
+   }
+  },
+  {
+   "file": "text_long.txt",
+   "size": 18170504,
+   "others": {
+    "gzip -9": 4488181,
+    "bzip2 -9": 2869725,
+    "zstd 22": 3108660,
+    "brotli 11": 3101949,
+    "xz -9e": 3075456,
+    "7z lzma2": 3073617,
+    "7z ppmd": 2394712
+   },
+   "how": {
+    "gzip -9": "level 9",
+    "bzip2 -9": "-9",
+    "zstd 22": "level 22, 128 MB window, long-distance matching",
+    "brotli 11": "quality 11, large window (128 MB)",
+    "xz -9e": "-9e",
+    "7z lzma2": "ultra, 256 MB dictionary",
+    "7z ppmd": "order 32, 1 GB"
+   }
+  },
+  {
+   "file": "text_part1.txt",
+   "size": 1555328,
+   "others": {
+    "gzip -9": 384535,
+    "bzip2 -9": 255541,
+    "zstd 22": 299902,
+    "brotli 11": 294120,
+    "xz -9e": 296012,
+    "7z lzma2": 295844,
+    "7z ppmd": 222856
+   },
+   "how": {
+    "gzip -9": "level 9",
+    "bzip2 -9": "-9",
+    "zstd 22": "level 22",
+    "brotli 11": "quality 11, 16 MB window",
+    "xz -9e": "-9e",
+    "7z lzma2": "ultra, 256 MB dictionary",
+    "7z ppmd": "order 16, 1 GB"
+   }
+  },
+  {
+   "file": "text_part2.txt",
+   "size": 712286,
+   "others": {
+    "gzip -9": 197022,
+    "bzip2 -9": 143014,
+    "zstd 22": 168296,
+    "brotli 11": 161977,
+    "xz -9e": 165492,
+    "7z lzma2": 165459,
+    "7z ppmd": 128959
+   },
+   "how": {
+    "gzip -9": "level 9",
+    "bzip2 -9": "-9",
+    "zstd 22": "level 22",
+    "brotli 11": "quality 11, 16 MB window",
+    "xz -9e": "-9e",
+    "7z lzma2": "ultra, 256 MB dictionary",
+    "7z ppmd": "order 12, 1 GB"
+   }
+  }
+ ],
+ "note": "The other compressors only. Each was given several of its strongest ordinary settings; \"others\" holds the smallest size for the file and \"how\" names the setting that gave it."
+}

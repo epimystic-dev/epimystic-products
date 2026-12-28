@@ -1,0 +1,94 @@
+<!doctype html>
+<!-- Copyright 2026 Epimystic. SPDX-License-Identifier: Apache-2.0 -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src data:; worker-src blob:; base-uri 'none'; form-action 'none'">
+<title>Epimystic Novel</title>
+<link house>
+<link rel="stylesheet" href="page.css">
+</head>
+<body>
+<div class="page">
+  <header>
+    <div class="who">
+      <p class="band"><b>EPIMYSTIC</b></p>
+      <h1>Novel<sup class="tm">&trade;</sup></h1>
+      <p class="deck">Shows where a text says something new.</p>
+    </div>
+    <div class="give">
+      <label for="text">Your text</label>
+      <textarea id="text" dir="auto" rows="6" spellcheck="false" autocomplete="off" placeholder="Paste a text here, or open a file. It stays on this computer."></textarea>
+      <p id="large" class="small soft" hidden></p>
+      <p class="row small"><button type="button" class="quiet" id="open">Open a file</button><select id="examples" aria-label="Look at an example"></select><button type="button" class="quiet" id="empty">Begin empty</button></p>
+      <input type="file" id="file" accept=".txt,.md,.markdown,.html,.htm,.docx" hidden>
+    </div>
+    <div class="give">
+      <p class="label">Earlier texts to hold it against, if you like</p>
+      <ol id="earlier"></ol>
+      <p class="row small"><button type="button" class="quiet" id="addfile">Open an earlier text</button><button type="button" class="quiet" id="addpaste">Paste one</button></p>
+      <input type="file" id="earlierfile" accept=".txt,.md,.markdown,.html,.htm,.docx" multiple hidden>
+    </div>
+  </header>
+
+  <p id="trouble" class="warn" role="alert"></p>
+  <div id="busy" hidden><p class="soft small" role="status">Reading, from the beginning to the end …</p><progress id="share" max="1"></progress></div>
+
+  <main id="work" hidden>
+    <figure id="figure" tabindex="0" role="group" aria-label="Every sentence as a dot. The arrow keys left and right go from dot to dot.">
+      <svg id="line" aria-hidden="true"></svg>
+      <div id="names"></div>
+      <svg id="course" aria-hidden="true"></svg>
+      <figcaption><p id="hint" class="small soft" aria-live="polite"></p><button type="button" class="quiet small" id="out" hidden>Back to the whole text</button></figcaption>
+    </figure>
+
+    <section id="says"></section>
+
+    <nav class="ways" aria-label="What to look at"><button type="button" data-way="text" aria-current="true">The whole text</button><button type="button" data-way="new">Only what is new</button><button type="button" data-way="old">What was said before</button><button type="button" data-way="gone" hidden>What is no longer said</button></nav>
+    <div id="options" class="row small">
+      <label class="for-text for-new for-old">Held against <select id="scope"><option value="0">all that stands before it</option><option value="1">this text alone</option><option value="2">its own chapter alone</option></select></label>
+      <label class="for-text"><span><span class="day">Dark</span><span class="night">Bright</span> is</span> <select id="by"><option value="fresh">what stands together for the first time</option><option value="bits">what could not be foreseen</option></select></label>
+      <label class="for-new">Left out is <select id="most"><option value="same">what was said word for word</option><option value="nearly">also what was said nearly the same</option></select></label>
+      <label class="for-old">Show <select id="kind"><option value="sentences">whole sentences</option><option value="rows">any words in a row</option></select></label>
+      <label class="for-old" id="leastlabel" hidden>from <input type="number" id="least" min="2" max="500" value="6"> words on</label>
+      <span class="for-new row"><button type="button" class="quiet" id="save">Save it as text</button><button type="button" class="quiet" id="print">Print it</button></span>
+    </div>
+    <div class="read">
+      <div id="view"><svg id="threads" aria-hidden="true"></svg><div id="page"></div></div>
+      <aside id="card" aria-live="polite" aria-label="About one sentence"></aside>
+    </div>
+  </main>
+
+  <footer class="band"><span>An Epimystic product</span><button type="button" class="quiet" id="openlimits">What it cannot do</button></footer>
+</div>
+
+<dialog id="paste">
+  <h2>An earlier text</h2>
+  <label for="pastename">Its name</label><input id="pastename" autocomplete="off" placeholder="Report of last year">
+  <label for="pastetext">The text</label><textarea id="pastetext" dir="auto" rows="9" spellcheck="false"></textarea>
+  <p class="row"><button type="button" class="go" id="pastedone">Hold it against this</button><button type="button" class="quiet" data-close>Leave it</button></p>
+</dialog>
+
+<dialog id="limits">
+  <h2>What it cannot do</h2>
+  <ul class="plain">
+    <li>It sees words, not thoughts. The same thing said in other words counts as new. Where only capitals, commas, stops, question marks, brackets, quotation marks, hyphens or dashes differ, it calls the sentence the same and says so when you press it.</li>
+    <li>A small word can turn a sentence around. If <i>not</i> was added, a sum was changed or <i>with</i> became <i>without</i>, the page marks it and still calls the sentence nearly the same. Read what is <span class="day">dark</span><span class="night">bright</span> in it.</li>
+    <li>New is not better, and said before is not worse. A refrain, a law or a definition is said again on purpose.</li>
+    <li>In a short text there is little to hold a sentence against, and nearly all of it is new.</li>
+    <li>Lists, tables, program text and names in a row have few relations between their words. What it says about them is rough. A line of a poem is taken as a sentence. The numbers in front of the points of a list are not compared.</li>
+    <li>Where sentences end it can only guess, for example after a short form or a number. A text copied from a PDF brings the head and the number of each page along, and a sentence that runs over the end of a page is taken as two.</li>
+    <li>In writings without spaces, such as Chinese, every sign counts as a word.</li>
+    <li>It knows only the texts you give it. Whether something was said elsewhere in the world, it cannot say.</li>
+    <li>It reads .txt, .md, .html and .docx, of Word files the running text only. It reads no PDF and no pictures.</li>
+    <li>It takes up to 5 million letters at once, and one then waits a minute. It keeps nothing: when you close the page, your texts are gone from it.</li>
+  </ul>
+  <p><button type="button" class="go" data-close>Close</button></p>
+</dialog>
+
+<script src="novel.js"></script>
+<script src="page.js"></script>
+</body>
+</html>

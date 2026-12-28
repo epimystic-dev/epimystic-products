@@ -1,0 +1,36 @@
+# Copyright 2026 Epimystic. SPDX-License-Identifier: Apache-2.0
+name: Checks
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  product:
+    name: ${{ matrix.product }}
+    # The programs work with files, programs and services of Windows, and the pages are tried in a real browser.
+    runs-on: windows-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        product: [abide, avail, cease, deed, innate, kin, mend, moment, naught, novel, promise, remain, seed, sheaf, sustain, vessel, witness, womb]
+    steps:
+      - uses: actions/checkout@v7
+      # the version that the READMEs name for the tests; at home everything was tried with 26
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+      - name: All checks of this product
+        run: node studio/check.mjs ${{ matrix.product }}

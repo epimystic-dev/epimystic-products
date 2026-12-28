@@ -1,0 +1,394 @@
+{
+ "English": {
+  "sentences": 40,
+  "words": 606,
+  "kinds": {
+   "word for word": {
+    "of": 800,
+    "seen": 800,
+    "place": 800,
+    "half": 0
+   },
+   "1 word in 10 exchanged": {
+    "of": 800,
+    "seen": 800,
+    "place": 800,
+    "half": 0.2
+   },
+   "2 words in 10 exchanged": {
+    "of": 800,
+    "seen": 800,
+    "place": 800,
+    "half": 0.36
+   },
+   "3 words in 10 exchanged": {
+    "of": 800,
+    "seen": 800,
+    "place": 800,
+    "half": 0.51
+   },
+   "1 word added to every 5": {
+    "of": 800,
+    "seen": 800,
+    "place": 800,
+    "half": 0.31
+   },
+   "a part moved": {
+    "of": 800,
+    "seen": 800,
+    "place": 800,
+    "half": 0.19
+   }
+  },
+  "new": {
+   "of": 40,
+   "seen": 40
+  },
+  "made": {
+   "of": 800,
+   "seen": 800
+  }
+ },
+ "German": {
+  "sentences": 40,
+  "words": 466,
+  "kinds": {
+   "word for word": {
+    "of": 780,
+    "seen": 780,
+    "place": 780,
+    "half": 0
+   },
+   "1 word in 10 exchanged": {
+    "of": 780,
+    "seen": 780,
+    "place": 780,
+    "half": 0.17
+   },
+   "2 words in 10 exchanged": {
+    "of": 780,
+    "seen": 780,
+    "place": 780,
+    "half": 0.37
+   },
+   "3 words in 10 exchanged": {
+    "of": 780,
+    "seen": 780,
+    "place": 780,
+    "half": 0.52
+   },
+   "1 word added to every 5": {
+    "of": 780,
+    "seen": 780,
+    "place": 780,
+    "half": 0.31
+   },
+   "a part moved": {
+    "of": 780,
+    "seen": 780,
+    "place": 780,
+    "half": 0.2
+   }
+  },
+  "new": {
+   "of": 40,
+   "seen": 40
+  },
+  "made": {
+   "of": 780,
+   "seen": 780
+  }
+ },
+ "Hindi": {
+  "sentences": 34,
+  "words": 431,
+  "kinds": {
+   "word for word": {
+    "of": 680,
+    "seen": 680,
+    "place": 680,
+    "half": 0
+   },
+   "1 word in 10 exchanged": {
+    "of": 680,
+    "seen": 680,
+    "place": 680,
+    "half": 0.16
+   },
+   "2 words in 10 exchanged": {
+    "of": 680,
+    "seen": 680,
+    "place": 680,
+    "half": 0.36
+   },
+   "3 words in 10 exchanged": {
+    "of": 680,
+    "seen": 680,
+    "place": 680,
+    "half": 0.52
+   },
+   "1 word added to every 5": {
+    "of": 680,
+    "seen": 680,
+    "place": 680,
+    "half": 0.31
+   },
+   "a part moved": {
+    "of": 680,
+    "seen": 680,
+    "place": 680,
+    "half": 0.2
+   }
+  },
+  "new": {
+   "of": 34,
+   "seen": 34
+  },
+  "made": {
+   "of": 680,
+   "seen": 680
+  }
+ },
+ "Kannada": {
+  "sentences": 34,
+  "words": 223,
+  "kinds": {
+   "word for word": {
+    "of": 680,
+    "seen": 680,
+    "place": 680,
+    "half": 0
+   },
+   "1 word in 10 exchanged": {
+    "of": 680,
+    "seen": 680,
+    "place": 680,
+    "half": 0.28
+   },
+   "2 words in 10 exchanged": {
+    "of": 680,
+    "seen": 680,
+    "place": 680,
+    "half": 0.31
+   },
+   "3 words in 10 exchanged": {
+    "of": 680,
+    "seen": 680,
+    "place": 680,
+    "half": 0.53
+   },
+   "1 word added to every 5": {
+    "of": 680,
+    "seen": 680,
+    "place": 680,
+    "half": 0.26
+   },
+   "a part moved": {
+    "of": 680,
+    "seen": 680,
+    "place": 680,
+    "half": 0.27
+   }
+  },
+  "new": {
+   "of": 34,
+   "seen": 34
+  },
+  "made": {
+   "of": 680,
+   "seen": 680
+  }
+ },
+ "Chinese": {
+  "sentences": 36,
+  "words": 649,
+  "kinds": {
+   "word for word": {
+    "of": 720,
+    "seen": 720,
+    "place": 720,
+    "half": 0
+   },
+   "1 word in 10 exchanged": {
+    "of": 720,
+    "seen": 720,
+    "place": 720,
+    "half": 0.21
+   },
+   "2 words in 10 exchanged": {
+    "of": 720,
+    "seen": 720,
+    "place": 720,
+    "half": 0.36
+   },
+   "3 words in 10 exchanged": {
+    "of": 720,
+    "seen": 720,
+    "place": 720,
+    "half": 0.51
+   },
+   "1 word added to every 5": {
+    "of": 720,
+    "seen": 720,
+    "place": 720,
+    "half": 0.3
+   },
+   "a part moved": {
+    "of": 720,
+    "seen": 720,
+    "place": 720,
+    "half": 0.18
+   }
+  },
+  "new": {
+   "of": 36,
+   "seen": 35
+  },
+  "made": {
+   "of": 720,
+   "seen": 720
+  }
+ },
+ "the five together": {
+  "kinds": {
+   "word for word": {
+    "of": 3660,
+    "seen": 3660,
+    "place": 3660
+   },
+   "1 word in 10 exchanged": {
+    "of": 3660,
+    "seen": 3660,
+    "place": 3660
+   },
+   "2 words in 10 exchanged": {
+    "of": 3660,
+    "seen": 3660,
+    "place": 3660
+   },
+   "3 words in 10 exchanged": {
+    "of": 3660,
+    "seen": 3660,
+    "place": 3660
+   },
+   "1 word added to every 5": {
+    "of": 3660,
+    "seen": 3660,
+    "place": 3660
+   },
+   "a part moved": {
+    "of": 3660,
+    "seen": 3660,
+    "place": 3660
+   }
+  },
+  "new": {
+   "of": 184,
+   "seen": 183
+  },
+  "made": {
+   "of": 3660,
+   "seen": 3660
+  }
+ },
+ "the manual of Git": {
+  "sentences": 4633,
+  "words": 85564,
+  "kinds": {
+   "word for word": {
+    "of": 2000,
+    "seen": 2000,
+    "place": 2000,
+    "half": 0
+   },
+   "1 word in 10 exchanged": {
+    "of": 2000,
+    "seen": 2000,
+    "place": 1996,
+    "half": 0.21
+   },
+   "2 words in 10 exchanged": {
+    "of": 2000,
+    "seen": 2000,
+    "place": 1986,
+    "half": 0.37
+   },
+   "3 words in 10 exchanged": {
+    "of": 2000,
+    "seen": 1996,
+    "place": 1978,
+    "half": 0.52
+   },
+   "1 word added to every 5": {
+    "of": 2000,
+    "seen": 2000,
+    "place": 1999,
+    "half": 0.3
+   },
+   "a part moved": {
+    "of": 2000,
+    "seen": 2000,
+    "place": 1999,
+    "half": 0.19
+   }
+  },
+  "new": {
+   "of": 540,
+   "seen": 536
+  },
+  "made": {
+   "of": 2000,
+   "seen": 1996
+  }
+ },
+ "Python's library": {
+  "sentences": 4370,
+  "words": 60530,
+  "kinds": {
+   "word for word": {
+    "of": 2000,
+    "seen": 2000,
+    "place": 2000,
+    "half": 0
+   },
+   "1 word in 10 exchanged": {
+    "of": 2000,
+    "seen": 2000,
+    "place": 1991,
+    "half": 0.21
+   },
+   "2 words in 10 exchanged": {
+    "of": 2000,
+    "seen": 2000,
+    "place": 1984,
+    "half": 0.36
+   },
+   "3 words in 10 exchanged": {
+    "of": 2000,
+    "seen": 1989,
+    "place": 1964,
+    "half": 0.52
+   },
+   "1 word added to every 5": {
+    "of": 2000,
+    "seen": 2000,
+    "place": 2000,
+    "half": 0.3
+   },
+   "a part moved": {
+    "of": 2000,
+    "seen": 2000,
+    "place": 2000,
+    "half": 0.2
+   }
+  },
+  "new": {
+   "of": 364,
+   "seen": 360
+  },
+  "made": {
+   "of": 2000,
+   "seen": 1991
+  }
+ }
+}

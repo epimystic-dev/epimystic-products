@@ -1,0 +1,77 @@
+{
+ "name": "pages",
+ "time": "2026-12-24",
+ "runs": "the best of one to nine runs of each way; sizes in three figures",
+ "ways": {
+  "plain copies": {
+   "bytes": 64500000,
+   "seconds": {
+    "keep": 0.19
+   }
+  },
+  "Abide, as kept": {
+   "bytes": 12400000,
+   "seconds": {
+    "keep": 2.21,
+    "first": 1.1
+   }
+  },
+  "Abide, rested": {
+   "bytes": 6720000,
+   "seconds": {
+    "rest": 39.91,
+    "check": 0.62,
+    "back": 1.02
+   }
+  },
+  "git, as committed": {
+   "bytes": 17400000,
+   "seconds": {
+    "keep": 2.53
+   }
+  },
+  "git gc": {
+   "bytes": 10400000,
+   "seconds": {
+    "rest": 15.92,
+    "back": 0.4
+   }
+  },
+  "git gc --aggressive": {
+   "bytes": 10400000,
+   "seconds": {
+    "rest": 22.95
+   }
+  },
+  "a zip of each moment": {
+   "bytes": 12800000,
+   "seconds": {
+    "keep": 14.01,
+    "back": 0.37
+   }
+  },
+  "a zip of each moment, strongest": {
+   "bytes": 12700000,
+   "seconds": {
+    "keep": 80.44
+   }
+  },
+  "one solid 7-Zip archive of all": {
+   "bytes": 5320000,
+   "seconds": {
+    "keep": 103.64,
+    "back": 1.39
+   }
+  }
+ },
+ "moments": 2,
+ "files": [
+  20,
+  20
+ ],
+ "bytes": [
+  32200000,
+  32300000
+ ],
+ "zipBack": 1.21
+}

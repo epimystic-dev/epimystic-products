@@ -1,0 +1,90 @@
+{
+ "the five languages": {
+  "new": 400,
+  "others": 400,
+  "against": {
+   "an old sentence, 1 word in 10 exchanged for a rare one": {
+    "relations": 100,
+    "foreseen": 76
+   },
+   "an old sentence, 2 words in 10 exchanged for rare ones": {
+    "relations": 100,
+    "foreseen": 15
+   },
+   "an old sentence, 3 words in 10 exchanged for rare ones": {
+    "relations": 100,
+    "foreseen": 0.2
+   },
+   "a sentence made of known turns of phrase": {
+    "relations": 68.7,
+    "foreseen": 100
+   }
+  },
+  "middle": {
+   "plain": {
+    "relations": 1,
+    "bits": 9.1
+   },
+   "rare1": {
+    "relations": 0.21,
+    "bits": 6.9
+   },
+   "rare2": {
+    "relations": 0.37,
+    "bits": 11.8
+   },
+   "rare3": {
+    "relations": 0.53,
+    "bits": 16.7
+   },
+   "turns": {
+    "relations": 1,
+    "bits": 3.5
+   }
+  }
+ },
+ "the manual of Git": {
+  "new": 301,
+  "others": 400,
+  "against": {
+   "an old sentence, 1 word in 10 exchanged for a rare one": {
+    "relations": 100,
+    "foreseen": 57.9
+   },
+   "an old sentence, 2 words in 10 exchanged for rare ones": {
+    "relations": 99.9,
+    "foreseen": 1.4
+   },
+   "an old sentence, 3 words in 10 exchanged for rare ones": {
+    "relations": 99.4,
+    "foreseen": 0
+   },
+   "a sentence made of known turns of phrase": {
+    "relations": 56.1,
+    "foreseen": 98.5
+   }
+  },
+  "middle": {
+   "plain": {
+    "relations": 1,
+    "bits": 8
+   },
+   "rare1": {
+    "relations": 0.26,
+    "bits": 7.6
+   },
+   "rare2": {
+    "relations": 0.45,
+    "bits": 12.7
+   },
+   "rare3": {
+    "relations": 0.61,
+    "bits": 17.6
+   },
+   "turns": {
+    "relations": 1,
+    "bits": 5.2
+   }
+  }
+ }
+}

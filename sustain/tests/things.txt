@@ -1,0 +1,513 @@
+// Things described as different people would describe them. tests/says.js takes every sentence Sustain says about them apart and
+// counts it a second time. A line with === begins the next one.
+
+=== A clinic
+The clinic needs doctors, nurses, power, water.
+Doctors need salary.
+Nurses need salary.
+Salary needs patients and insurance.
+Patients need the clinic.
+Power and water come from outside.
+Insurance comes from outside.
+Doctors last 1 month
+nurses last 1 month
+
+=== A choir
+choir needs singers, conductor, hall
+singers need choir, songs
+songs need conductor
+conductor needs fee, choir
+fee needs members or concerts
+concerts need choir, audience
+audience needs concerts
+members need singers
+hall comes from outside
+singers last 3 months
+conductor lasts 2 months
+audience lasts 1 year
+
+=== A farm with 25 parts
+milk needs cows, milker, tank
+cows need feed, water, vet, barn
+feed needs hay or maize
+hay needs meadow, tractor, sun
+maize needs field, tractor, seed, sun
+field needs manure
+manure needs cows
+meadow needs manure, rain
+tractor needs diesel, mechanic
+diesel needs money
+mechanic needs money
+vet needs money
+seed needs money
+money needs milk, dairy
+milker needs money, sleep
+tank needs power
+power needs money
+barn needs repairs
+repairs need money
+water needs well, power
+well needs rain
+sun, rain and dairy come from outside
+sleep comes from outside
+cows last 2 days
+hay lasts 8 months
+maize lasts 6 months
+milker lasts 1 month
+tractor lasts 1 year
+barn lasts 5 years
+farm is made of cows, milk, hay, maize, field, meadow, manure
+
+=== A software team
+Release needs tests, build server, developers
+developers need salary, code review
+code review needs developers
+tests need developers
+build server needs cloud account, me
+cloud account needs credit card
+salary needs customers
+customers need release, support
+support needs me
+credit card comes from outside
+customers last 6 months
+developers last 2 months
+
+=== A marriage
+love needs time, trust
+trust needs honesty, love
+honesty needs trust
+time needs money, love
+money needs work
+work comes from outside
+love lasts 2 years
+trust lasts 3 months
+
+=== A rumour
+rumour needs tellers, listeners
+tellers need rumour
+listeners need boredom
+boredom comes from outside
+rumour lasts 3 days
+
+=== A language
+language needs speakers
+speakers need children, school or grandparents
+children need language
+school needs state
+state comes from outside
+grandparents need speakers
+speakers last 60 years
+language lasts 20 years
+
+=== A war economy
+army needs soldiers, weapons, food
+soldiers need recruits, morale
+recruits need population
+weapons need steel, factories, workers
+steel needs coal, ore
+coal needs mines, workers
+mines need workers
+factories need power, workers
+power needs coal
+workers need food, population
+food needs farms
+farms need population, fuel
+fuel needs imports or army
+morale needs victory or propaganda
+propaganda needs state
+state needs taxes, army
+taxes need population, factories
+victory needs army
+ore needs army or mines
+population comes from outside
+army lasts 3 weeks
+food lasts 2 weeks
+fuel lasts 40 days
+morale lasts 3 months
+
+=== A bee colony
+queen needs royal jelly, workers
+workers need brood, honey
+brood needs queen, nurse bees, warmth
+nurse bees need brood, pollen
+royal jelly needs nurse bees
+honey needs nectar, workers
+nectar needs flowers, workers
+pollen needs flowers, workers
+warmth needs workers, honey
+flowers come from outside
+workers last 6 weeks
+honey lasts 5 months
+queen lasts 3 years
+
+=== A savings group
+savings group needs members, treasurer, trust
+members need trust, income
+trust needs payments, treasurer
+payments need members
+treasurer needs trust, record book
+record book needs treasurer
+income comes from outside
+trust lasts 2 months
+
+=== A power station
+turbine needs steam, oil
+steam needs boiler, water
+boiler needs coal, feed pump
+feed pump needs station power
+station power needs generator or diesel
+generator needs turbine, grid
+diesel needs battery
+battery needs station power
+control room needs station power or battery
+water needs pump, river
+pump needs station power
+oil needs oil pump
+oil pump needs station power
+coal, river and grid come from outside
+battery lasts 4 hours
+diesel lasts 3 days
+boiler lasts 1 hour
+
+=== A newspaper
+newspaper needs reporters, printer, paper
+reporters need salary, sources
+salary needs readers or advertisers
+readers need newspaper, trust
+trust needs reporters
+advertisers need readers
+printer needs salary
+sources need trust
+paper comes from outside
+readers last 1 year
+advertisers last 1 month
+reporters last 6 weeks
+
+=== One word
+bread
+
+=== One part, from outside
+sun comes from outside
+
+=== One part that needs itself
+fire needs fire
+
+=== One part that needs nothing
+stone needs nothing
+
+=== Everything from outside
+sun, rain and wind come from outside
+
+=== Nothing
+
+
+=== One need, and nobody says where it comes from
+lamp needs oil
+
+=== One need, from outside
+lamp needs oil
+oil comes from outside
+
+=== Several that need themselves
+customers need customers
+
+=== Two that need each other
+news needs readers
+readers need news
+
+=== Names whose number the letters do not show
+people need gas, news, glasses
+gas needs people
+news needs staff
+staff need people, glass
+glass needs gas
+glasses need glass
+bus needs gas
+people need bus
+
+=== Two wholes that overlap
+shop needs street
+bread needs oven, baker
+oven needs power
+baker needs wage
+wage needs shop
+bakery is made of bread, oven, baker
+business is made of wage, baker, shop
+street and power come from outside
+shop needs bread
+
+=== Several observations
+bread needs flour, oven, baker
+baker needs wage
+wage needs customers
+customers need bread, street
+oven needs power
+flour, street and power come from outside
+customers last 2 weeks
+when the oven stopped: bread ended, customers stayed
+when the baker left: bread ended and customers ended
+when the street ended: customers stayed, wage stayed
+when the power failed: oven stopped, bread stayed
+when the flour ended: neighbours left
+
+=== A daughter who cares for her mother
+mother needs medicine, meals, care
+care needs me or nurse
+meals need me
+nurse needs money
+money needs my job
+my job needs me
+I need sleep, help
+help needs sister
+sister needs money
+medicine needs pharmacy, prescription
+prescription needs doctor
+doctor, pharmacy and sleep come from outside
+mother lasts 1 day
+I last 2 weeks
+
+=== A free program
+releases need maintainer, tests
+tests need contributors
+contributors need releases, reviews
+reviews need maintainer
+maintainer needs time, joy
+joy needs contributors
+website needs domain, maintainer
+domain needs fee
+fee needs donations
+donations need users
+users need releases, website
+time comes from outside
+contributors last 6 months
+domain lasts 1 year
+users last 2 years
+maintainer lasts 3 months
+
+=== A kindergarten, with German names
+Kinder need Betreuung, Essen
+Betreuung needs Erzieherinnen, Räume
+Erzieherinnen need Gehalt, Ausbildung
+Gehalt needs Beiträge or Zuschuss
+Beiträge need Eltern
+Eltern need Kinder
+Räume need Miete
+Miete needs Beiträge
+Essen needs Küche
+Küche needs Gehalt
+Ausbildung comes from outside
+Zuschuss comes from outside
+Erzieherinnen last 2 months
+
+=== A shop, with Hindi names
+दुकान needs ग्राहक, माल
+ग्राहक need दुकान
+माल needs पैसा
+पैसा needs दुकान
+दुकान lasts 10 days
+
+=== A democracy
+government needs elections, taxes
+elections need voters, press, courts
+voters need trust, school
+trust needs government, press
+press needs readers, courts
+readers need school
+courts need judges, government
+judges need government
+school needs taxes, teachers
+teachers need school, taxes
+taxes need government, economy
+economy needs courts, workers
+workers need school
+voters last 4 years
+trust lasts 2 years
+judges last 10 years
+
+=== A young company
+product needs me, engineer
+engineer needs salary
+salary needs investor or revenue
+revenue needs customers
+customers need product, sales
+sales need me
+investor needs growth
+growth needs customers
+I need salary, sleep
+sleep comes from outside
+engineer lasts 1 month
+investor lasts 18 months
+
+=== A coral reef
+coral needs algae, clean water, warmth
+algae need coral, light
+fish need coral, plankton
+clean water needs seagrass or mangroves
+seagrass needs light, fish
+mangroves need coast
+plankton comes from outside
+light, warmth and coast come from outside
+coral lasts 4 weeks
+
+=== A band
+band needs singer, drummer, bass
+singer needs band
+drummer needs band
+bass needs band
+gigs need band, van
+van needs money
+money needs gigs
+
+=== A habit
+running needs mood, shoes
+mood needs running
+shoes come from outside
+mood lasts 10 days
+
+=== A library run by volunteers
+library needs books, volunteers, keys, room
+volunteers need coffee, plan
+plan needs me
+keys need me
+coffee needs me or money
+money needs members
+members need library
+books need money, me
+room comes from outside
+volunteers last 3 weeks
+members last 1 year
+
+=== A rice field
+rice needs water, seedlings, labour
+water needs canal
+canal needs dam, cleaning
+cleaning needs labour
+labour needs rice or wages
+wages need market
+market needs rice
+seedlings need rice
+dam needs monsoon
+monsoon comes from outside
+rice lasts 6 months
+canal lasts 2 months
+dam lasts 300 days
+
+=== Masks in a pandemic
+masks need fleece, elastic, machines, workers
+machines need spare parts
+spare parts need ship
+fleece needs ship
+elastic needs factory
+factory needs workers, masks
+workers need masks
+ship comes from outside
+machines last 90 days
+workers last 5 days
+
+=== A yearly festival
+festival needs money, helpers, permit
+money needs sponsors, tickets
+sponsors need festival
+tickets need festival
+helpers need friends
+friends need festival
+permit needs town hall
+town hall comes from outside
+sponsors last 1 year
+friends last 1 year
+festival lasts 1 year
+
+=== Two rings and one loan
+baker needs wage or loan
+wage needs bread
+bread needs baker
+printer needs fee or loan
+fee needs books
+books need printer
+
+=== A ring of eight
+spring needs summer
+summer needs autumn
+autumn needs winter
+winter needs january
+january needs february
+february needs march
+march needs april
+april needs spring
+
+=== Wholes within a whole
+town is made of shop, school
+shop is made of bread, oven
+school is made of teacher, room
+bread needs oven
+oven needs power
+teacher needs room
+room needs power
+power comes from outside
+
+=== A whole with a need of its own
+shop is made of bread, oven
+shop needs licence
+town needs shop
+bread needs oven
+oven needs power
+power and licence come from outside
+
+=== A store that is not one
+bread needs flour, oven
+flour comes from outside
+flour lasts 10 days
+oven comes from outside
+oven needs power
+power comes from outside
+
+=== A handover
+newsletter needs me, mailing list
+mailing list needs me
+website needs me or web agency
+web agency needs budget
+budget needs board
+board comes from outside
+accounts need me
+yearly report needs accounts
+website lasts 3 months
+newsletter lasts 2 weeks
+accounts last 1 month
+
+=== A football club, pasted from a letter
+• The team needs players, a coach & a pitch.
+• Players need the team, fun, and training
+• Training needs the coach, or Tom
+• The pitch needs grass, lines
+• Lines need me
+• Grass needs rain; sun
+• Rain and sun come from outside
+• The coach needs enough players
+• Fun needs players
+• The coach lasts half a year
+• Players last about 3 weeks
+
+=== A flat shared by four
+We need rent, peace
+rent needs jobs or (parents and patience)
+peace needs a cleaning plan, quiet nights
+the cleaning plan needs us
+quiet nights need us
+jobs come from outside
+parents come from outside
+peace lasts 10 days
+
+=== A monastery, from a table
+prayer	needs	monks	chapel
+monks	need	bread	prayer	abbot
+bread	needs	garden	guests
+garden	needs	monks	rain
+guests	need	prayer
+chapel	needs	roof
+roof	needs	guests
+abbot	needs	monks
+rain	comes from outside
+monks	last	2 months
+
+=== A podcast, in one long line
+Episodes need guests, a microphone and an editor. Guests need listeners, listeners need episodes and last 6 weeks, the editor needs money or fun, money needs listeners & sponsors, sponsors need listeners. A microphone comes from outside. Fun needs episodes. The editor lasts 2 weeks. When the editor stopped: episodes ended, listeners stayed.

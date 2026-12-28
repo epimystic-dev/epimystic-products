@@ -1,0 +1,83 @@
+/* Copyright 2026 Epimystic. SPDX-License-Identifier: Apache-2.0 */
+.page { max-width: 86rem; margin: 0 auto; padding: 2rem 1.5rem 1.2rem; display: grid; grid-template-columns: 25rem minmax(0, 1fr); gap: 1.5rem 4rem; min-height: 100vh; grid-template-rows: 1fr auto; }
+aside h1 { margin-top: 2.6rem; font-size: clamp(2.4rem, 5vw, 3.4rem); }
+.deck { margin: .7rem 0 1.6rem; font-size: 1.2rem; line-height: 1.32; letter-spacing: -.012em; color: var(--soft); }
+aside h2 { font-size: 1.3rem; overflow-wrap: anywhere; }
+aside section + section { margin-top: 1.9rem; }
+.titleline { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; border-bottom: 1px solid var(--rule); padding-bottom: .4rem; }
+.titleline h2 { font-size: 1.3rem; } .titleline .quiet, .titleline span { flex: none; }
+.inline { display: inline; }
+
+/* the place where a table is dropped */
+#take > * + * { margin-top: .9rem; }
+#open { display: grid; gap: .15rem; width: 100%; text-align: left; background: var(--paper); border: 1px dashed var(--soft); border-radius: 6px; padding: 1.5rem 1.3rem; }
+#open b { font-weight: 500; font-size: 1.15rem; letter-spacing: -.01em; } #open span { color: var(--soft); font-size: .92rem; }
+#open:hover, .over #open { border-color: var(--ink); border-style: solid; }
+.over::after { content: ""; position: fixed; inset: .6rem; border: 1.5px solid var(--ink); border-radius: 10px; pointer-events: none; z-index: 5; }
+#examples { width: auto; flex: 1; margin: 0; padding: .4rem .6rem; font-size: .95rem; }
+#fault { margin-top: 1rem; } #fault:empty { display: none; }
+.busy, .busy button { cursor: progress; }
+
+#table > * + * { margin-top: .5rem; } #table details p { margin-top: .5rem; display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .6rem; }
+#table input, #table select { width: auto; max-width: 100%; margin: 0; padding: .3rem .5rem; font-size: .92rem; } #table input { width: 4rem; }
+#notes { display: grid; gap: .3rem; } #notes:empty { display: none; }
+summary { cursor: pointer; color: var(--soft); width: fit-content; padding: .2rem 0; } summary:hover { color: var(--ink); }
+
+/* the questions */
+.sign { width: 17px; height: 17px; flex: none; overflow: visible; } .sign * { fill: none; stroke: var(--ink); stroke-width: 1.35; } .sign .full { fill: var(--ink); stroke: none; }
+#questions > * + * { margin-top: .4rem; } #said { margin-top: 1rem; } #said summary { font-size: .92rem; }
+.asked { border-bottom: 1px solid var(--rule); }
+.asked > button { display: grid; grid-template-columns: 17px minmax(0, 1fr); gap: .75rem; width: 100%; text-align: left; background: none; border: 0; padding: .7rem 0; font-size: .96rem; line-height: 1.45; overflow-wrap: anywhere; }
+.asked > button .sign { margin-top: .22rem; } .asked > button:hover .says { text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: .22em; }
+.asked .is { display: block; color: var(--soft); font-size: .88rem; }
+.inside { padding: 0 0 1rem calc(17px + .75rem); display: grid; gap: .7rem; font-size: .92rem; line-height: 1.5; }
+.inside ul { display: grid; } .inside .option { display: grid; grid-template-columns: 17px minmax(0, 1fr); gap: .7rem; align-items: start; width: 100%; text-align: left; background: none; border: 0; border-top: 1px solid var(--rule); padding: .5rem 0; font-size: .96rem; }
+.inside .option:hover { background: var(--wash); } .inside .option[aria-pressed=true] { font-weight: 600; } .inside .option .sign { margin-top: .2rem; } .inside .option small { display: block; color: var(--soft); font-size: .86rem; font-weight: 400; }
+.against { display: grid; gap: .2rem; } .against li { overflow-wrap: anywhere; }
+
+main { min-width: 0; max-width: 50rem; padding-top: 1.1rem; }
+main > :not([hidden]) ~ * { margin-top: 2.6rem; } i { font-style: normal; font-weight: 500; }
+#kinds > * + * { margin-top: 1.1rem; } #kinds h2, #answer h2 { font-size: clamp(1.7rem, 3.4vw, 2.3rem); line-height: 1.18; letter-spacing: -.024em; } #kinds > p { max-width: 40rem; }
+#idle { display: block; width: 100%; height: auto; overflow: visible; margin: 1.8rem 0 1.6rem; } #idle circle, #idle line, #idle path { fill: none; stroke: var(--ink); stroke-width: 1.5; } #idle .full { fill: var(--ink); stroke: none; } #idle .far { opacity: .3; } #idle g { transition: opacity .25s; } #idle.near g { opacity: .22; } #idle.near g.on { opacity: 1; }
+#six { margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(max(min(100%, 13rem), calc(50% - 1.2rem)), 1fr)); gap: 0 2.4rem; } #six div { display: grid; grid-template-columns: 17px minmax(0, 1fr); gap: 0 .8rem; border-top: 1px solid var(--rule); padding: .65rem 0 .75rem; align-content: start; } #six div:last-child { grid-column: 1 / -1; } #six dt { font-weight: 600; } #six dd { margin: 0; grid-column: 2; font-size: .95rem; line-height: 1.45; } #six .sign { margin-top: .25rem; } #six dd span { display: block; color: var(--soft); }
+
+#answer > * + * { margin-top: .7rem; }
+
+/* the field: every line is a column, every dot a place in it */
+figure { margin: 0; }
+#lines { display: grid; grid-template-columns: fit-content(11rem) minmax(0, 1fr); gap: 0 1rem; }
+#names { min-width: 0; font-size: .8rem; color: var(--soft); } #names span { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } #names span { text-align: left; } #names span.now { color: var(--ink); font-weight: 600; }
+#field { display: block; width: 100%; cursor: pointer; touch-action: manipulation; }
+#note { min-height: 2.9em; margin-top: .7rem; } #note b { font-weight: 600; }
+figcaption { border-top: 1px solid var(--rule); padding-top: .7rem; display: grid; gap: .5rem; }
+#legend { display: flex; flex-wrap: wrap; gap: .3rem 1.4rem; } #legend li { display: inline-flex; align-items: center; gap: .5rem; } #legend .sign { width: 15px; height: 15px; } #legend em { font-style: normal; color: var(--soft); }
+.switch { display: inline-flex; flex-wrap: wrap; gap: 0 1.1rem; } .switch .quiet { font-size: inherit; } .switch [aria-pressed=true] { color: var(--ink); text-decoration-color: var(--ink); }
+
+/* what the figures really are */
+#figures .one { padding: 1.3rem 0 1.4rem; border-bottom: 1px solid var(--rule); display: grid; gap: .7rem; } #figures h3, #figures p { overflow-wrap: anywhere; } .scroll { overflow-x: auto; }
+#figures .mean { font-size: 1.3rem; line-height: 1.3; letter-spacing: -.012em; }
+.ruler { display: block; width: 100%; height: auto; overflow: visible; margin: .3rem 0; } .ruler text { font-size: 12px; fill: var(--soft); } .ruler .base { stroke: var(--rule); } .ruler .true { stroke: var(--ink); stroke-width: 3; stroke-linecap: round; } .ruler .dot1 { fill: var(--ink); } .ruler .other { fill: var(--field); stroke: var(--ink); stroke-width: 1.4; } .ruler .tick { stroke: var(--soft); stroke-width: .8; }
+.four { border-collapse: collapse; width: 100%; font-size: .9rem; line-height: 1.4; font-variant-numeric: tabular-nums; } .four th, .four td { text-align: right; padding: .3rem 0 .3rem .8rem; font-weight: 400; vertical-align: bottom; } .four th { color: var(--soft); } .four tr > :first-child { text-align: left; padding-left: 0; } .four thead th { border-bottom: 1px solid var(--rule); font-size: .84rem; } .four td.mine { color: var(--ink); font-weight: 500; } .four td { white-space: nowrap; }
+.bounds { display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem .5rem; } .bounds input { width: 7rem; margin: 0; padding: .3rem .5rem; } .bounds .warn { flex-basis: 100%; }
+#figures .whole { padding-top: 1.1rem; display: grid; gap: .7rem; } .wide { overflow-x: auto; } .wide .four { margin: .1rem 0 .6rem; } .wide .four tbody th { color: var(--ink); }
+
+#back > * + * { margin-top: 1rem; } #back h3 { margin-top: 1.6rem; } #back p:empty { display: none; } #openyet { margin-top: .4rem !important; }
+#report { background: var(--paper); border: 1px solid var(--rule); border-radius: 6px; padding: 1rem 1.2rem; display: grid; gap: .35rem; font-size: .96rem; overflow-wrap: anywhere; } #report + p { margin-top: .4rem; }
+
+footer.band { grid-column: 1 / -1; align-items: center; border-top: 1px solid var(--rule); padding-top: .8rem; }
+dialog { background: var(--paper); color: var(--ink); border: 1px solid var(--rule); border-radius: 6px; padding: 1.8rem; width: min(38rem, calc(100vw - 2rem)); max-height: calc(100vh - 2rem); overflow: auto; }
+dialog::backdrop { background: rgba(20, 20, 18, .4); }
+dialog > * + * { margin-top: 1.2rem; }
+ul.plain { display: grid; gap: .7rem; }
+
+@media (min-width: 1041px) { aside { position: sticky; top: 1.2rem; align-self: start; max-height: calc(100vh - 2.4rem); overflow: auto; padding: .4rem 8px 1rem; margin: -.4rem -8px 0; scrollbar-width: thin; scrollbar-color: var(--rule) transparent; } }
+@media (max-width: 1040px) {
+  /* one column, and in it first the table, then its picture, then the questions, then what follows from them */
+  .page { display: flex; flex-direction: column; padding: 1.2rem 1.1rem; gap: 0; } aside, main { display: contents; }
+  aside h1 { margin-top: 1.4rem; } .page > * { order: 9; } header { order: 1; } #take { order: 2; } #fault { order: 2; } #table { order: 3; } #kinds { order: 4; } #answer { order: 4; } #picture { order: 5; } #questions { order: 6; } #figures { order: 7; } #back { order: 8; }
+  #table, #kinds, #answer, #picture, #questions, #figures, #back { margin-top: 2.2rem !important; } #take ~ #table { margin-top: .4rem !important; } footer.band { margin-top: 2.4rem; }
+}
+@media (max-width: 620px) {
+  #six { grid-template-columns: minmax(0, 1fr); } #lines { grid-template-columns: fit-content(6.4rem) minmax(0, 1fr); gap: 0 .7rem; } .four { font-size: .82rem; } .four th, .four td { padding-left: .45rem; } .four td { white-space: normal; } .four td.mine { width: 42%; } .four thead th { font-size: .78rem; } .ruler text { font-size: 21px; } #idle .far.edge { display: none; }
+}
+@media print { .one, #lines, #report { break-inside: avoid; } .titleline, h2, h3, #openyet { break-after: avoid; } #take, #table details, #sheetline, #notes button, #other, #questions, .switch, #note, footer.band, #figures button, #back .row, #formulas, .bounds { display: none; } .page { display: block; } main { max-width: none; } }

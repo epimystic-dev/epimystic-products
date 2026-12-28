@@ -1,0 +1,21 @@
+{
+ "says": "found: the change does nothing. In how many of 100 rounds of three weeks the page would all the same say that something was seen, by the way in which a person behaves. Days resemble the day before a little. Each number is exact to about 1. hard: how often a difference was promised to be noticed and was noticed when one night in fifteen is very bad (exact to about 1.6); and how often the range holds what the change did when it works on one day in eight only (exact to about 0.9).",
+ "rounds": 6000,
+ "found": {
+  "answers to the planned end": 5,
+  "looks every day and ends the round when it looks good": 0.7,
+  "looks every day and stops answering when it looks good": 1.8,
+  "leaves bad days empty, on both sides": 4.9,
+  "has the page say every day what it would say now, and ends then": 7.3,
+  "stops when it looks good, and answers only the last day again": 11.3,
+  "leaves bad days empty, but only those with it": 10.4,
+  "of these, told that it hangs on the empty days": 8.4,
+  "takes the better of two rounds": 9.6,
+  "takes the best of three rounds": 14.2
+ },
+ "hard": {
+  "promised": 78,
+  "came": 46.3,
+  "held": 92.3
+ }
+}

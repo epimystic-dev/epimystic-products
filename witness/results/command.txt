@@ -1,0 +1,7 @@
+expected against what came back: 29,530 different cases, each result as a table of the plain rules says
+the command that runs is the one that was meant: 33 hard texts (quotes, blanks, %cd%, &, line ends, other writings) reached programs and batch files unchanged in 169 runs; what Windows cannot pass on was refused 2 times before anything was written
+31 entries of real commands: the expectation closed before each ran, outputs up to 20 MB marked, changed files named, and a second look finds nothing wrong with them
+trouble around a command: 14 times something was wrong beforehand, nothing was run and nothing left waiting; an expectation exchanged while the command ran was found; what came back was not lost when the record was gone or no one listened
+a person and an agent at the command line: every command as its first lines say
+
+29,791 checks, all held

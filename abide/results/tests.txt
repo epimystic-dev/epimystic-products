@@ -1,0 +1,40 @@
+What the tests said when they were last run, 28 December 2026, on Windows 11 with Node.js v26.13.1.
+Four of them (power, refuse, damage, astray) work for a fixed time. How much they get done in it depends on the computer. Other work ran
+on it this time, so power, refuse and astray were given 150 seconds each (LIMIT=150 in the environment). By themselves they take 50, 50 and 25.
+
+tests/test.js
+whole: 60 stores by chance, 531 moments kept, 210 let go, 89 rests, 355 returned whole and 365 in part, each compared with its plain copy
+cutting: something was put before 300 large files. New pieces: 1 in 299 files, 3 in 1 files
+5,995 checks, all held (33 s)
+
+tests/power.js
+power: it went off 11710 times, once after every single thing done to the disk (3185 while keeping, 3373 while letting go, 1538 while resting, 658 while mending, 2956 while returning). Every finished moment was whole each time; what was being done was 4637 times not begun and 6523 times finished, never between. 407 kinds of places
+75,252 checks, all held (151 s)
+
+tests/refuse.js
+refused: 5673 calls to the disk failed, one after the other (1431 while keeping, 716 while letting go, 748 while resting, 1522 while mending, 1256 while returning), and 1543 times a file of the store could not be read as long as the work lasted. 3458 times it was done all the same, 3758 times it was said that it was not, and nothing was harmed. 65 times a file that could not be read was named, 0 times only a second mending found everything
+37,227 checks, all held (150 s)
+
+tests/damage.js
+heads: 384 bytes changed, one after the other, in the heads of bundles, with nothing else to heal from: mending found every piece again
+damage: 13816 bytes changed, one after the other, in every file of small stores: 13816 seen. 13327 times nothing was lost by it, 489 times files were touched, and the check named exactly those. 286 times larger harm, 77 times something was let go in a damaged store and 83 times the folder was kept into one, and the new moment was whole. Mending brought back 158 files, 83 stayed lost and were named
+29,293 checks, all held (50 s)
+
+tests/astray.js
+astray: 60 stores with missing records, 60 with exchanged names, each then let go, rested, mended or kept into, 40 with damaged old pieces, 20 with a lock deleted in the last instant, in 34 harmed stores the power went off 428 times and 2277 calls were refused, and single questions
+3,692 checks, all held (180 s)
+
+tests/lost.js
+66 checks, all held (2 s)
+
+tests/real.js
+whole, on the real disk: 2 stores by chance, 13 moments kept, 2 let go, 1 rests, 11 returned whole and 11 in part, each compared with its plain copy
+large files: 12.0 MB of text and 20 MB that cannot be condensed. A line put before the text: 1 new piece
+real disk: 5 moments, 14 programs killed in the middle, two at once, a held file, a file that never stands still, links, read by a second program
+149 checks, all held (22 s)
+
+tests/page.mjs
+page: 220 checks, all held
+
+tests/mixed.mjs
+mixed: 47 checks, all held

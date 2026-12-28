@@ -1,0 +1,11 @@
+{
+ "made": "2026-12-28",
+ "checks": 18,
+ "missing": 0,
+ "heldAgainst": [
+  "tasklist",
+  "sc query",
+  "schtasks /query",
+  "netstat -ano"
+ ]
+}

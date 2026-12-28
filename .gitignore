@@ -1,0 +1,15 @@
+# made again by studio/paper.mjs and studio/check.mjs
+*/paper/*.html
+*/paper/page-*.png
+studio/checked/
+
+# what a person keeps with a product, and what a product notes about it, never belongs in here
+*/data/
+
+# test files of others, fetched by whoever measures Seed again (see seed/README.md)
+seed/bench/
+
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

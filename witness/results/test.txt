@@ -1,0 +1,13 @@
+every bit of 3 records changed: 15,048 changes, all found, and shown at the entry where they were made or the next one (15,048). Other bytes in their place: 21,291, all found. Bytes taken out, doubled or put in at every place: 8,651, all found
+of a record of 12 entries: each taken out (11), doubled at every place (156), exchanged with every other (66), moved to every other place (110), a foreign one put in at every place (37): all found, and described rightly 380 times of 380. When a foreign entry is closed as if it belonged there, the file alone cannot tell which one stood there first; it says so, and words given away tell
+one entry changed and at the same time another doubled, exchanged or put in: 1290 cases, both found out by words given away before
+one entry changed and all after it closed anew, by someone who knows how: closed in itself every time, and shown by words given before in all 144 cases, never wrongly. The end cut off at each of 2,146 bytes: found, or between two entries shown by a later head
+4,881 records damaged in one to four ways by chance: all found by both definitions, except 62 that were a true record without its end; those were found with the later head
+10,375 different moments of records, no two with the same head
+every sentence said about 1,500 records that were changed in one to four of 13 ways was held against the plain definition: 7,962 sentences, all true. Words given away before were asked 1,500 times, and fitted 1,080 times; what is said about them is true each time. With only closing lines changed (78 runs) the words fit every time
+900 messages and 900 whole records quoted, wrapped, with other line ends or lost blanks, made of ordinary texts: all read as they were. With one word changed besides, 900 records opened at that one place and 120 messages were refused
+proofs of single entries: all 561 of records with 1 to 33 entries hold for their own words; 2,088 times the words of another moment, and 351 messages made up from parts of others: all refused. Every bit of 2 messages changed (7,304): 7,276 refused, 28 put right to the very same entry
+one entry of a thousand is shown by a message of 975 signs
+check.py, a second program written from the README alone: the same result for 298 of 298 records and messages, 103 of them whole and the others damaged, forged or bent by an editor
+
+90,896 checks, all held

@@ -1,0 +1,116 @@
+<!doctype html>
+<!-- Copyright 2026 Epimystic. SPDX-License-Identifier: Apache-2.0 -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="mend" content="%TOKEN%">
+<title>Epimystic Mend</title>
+<link house>
+<link rel="stylesheet" href="page.css">
+</head>
+<body>
+<div class="page">
+  <aside>
+    <p class="band"><b>EPIMYSTIC</b></p>
+    <h1>Mend<sup class="tm">&trade;</sup></h1>
+    <p class="deck">A file that can heal.</p>
+    <form id="ask">
+      <label for="path">A file or a folder</label><input id="path" autocomplete="off" spellcheck="false" placeholder="C:\my\photos">
+      <p class="row"><button class="go" id="doask">Look at it</button></p>
+      <p class="row"><button type="button" class="quiet" id="file">Choose a file</button><button type="button" class="quiet" id="folder">Choose a folder</button></p>
+      <p id="note" class="warn" role="alert"></p>
+    </form>
+    <section id="known" hidden>
+      <h2>Protected</h2>
+      <p id="listtrouble" class="warn small"></p>
+      <ul id="list"></ul>
+      <button type="button" class="quiet" id="all">Look at all of them</button>
+    </section>
+  </aside>
+
+  <main>
+    <div class="view">
+      <svg id="ring" viewBox="-170 -170 340 340" role="img" aria-labelledby="ringsays"><title id="ringsays">A ring of small strokes, one for each block of a file and its companion</title><g id="lines"></g><g id="strokes"></g><g id="names"></g><circle id="dot" r="8"/></svg>
+      <div class="says" aria-live="polite">
+        <h2 id="title" tabindex="-1">Files that are kept for years rot.</h2>
+        <p id="where" class="soft small"></p>
+        <p id="spare">A bit flips on an old disk, a stick is lost, and a photograph does not open any more. Mend lays a small companion beside your file or folder. As long as no more is damaged than the companion bears, all of it comes back exactly as it was.</p>
+        <p id="disk" class="warn"></p>
+        <p id="deeds" class="row"></p>
+        <p id="ringtext" class="soft small" aria-live="off">Each stroke of the ring is a block. Damage opens it. The others close it again.</p>
+      </div>
+    </div>
+
+    <ul id="details"></ul>
+
+    <section id="kept" hidden>
+      <h3>Kept until you let them go</h3>
+      <ul id="keptlist"></ul>
+      <p class="soft small">This is what was replaced. Compare it with what is there now, if you like. When you let them go, they are deleted.</p>
+      <button type="button" class="quiet" id="letgo">Let them go</button>
+    </section>
+
+    <details id="copy" class="part" hidden>
+      <summary>Is there another copy?</summary>
+      <p>It may be damaged too. Mend knows which of its blocks are right, and takes only those.</p>
+      <label for="other">Where the other copy lies</label><input id="other" autocomplete="off" spellcheck="false" placeholder="D:\old\photos">
+      <p class="row"><button type="button" class="quiet" id="withcopy">Look again with this copy</button></p>
+    </details>
+
+    <details id="elsewhere" class="part" hidden>
+      <summary>Can this disk no longer be trusted?</summary>
+      <p>Then lay all of it on another disk, healed, as its companion knows it. Files that are new since then do not go along. Nothing is changed here.</p>
+      <label for="there">A folder on another disk</label><input id="there" autocomplete="off" spellcheck="false" placeholder="E:\saved">
+      <p class="row"><button type="button" class="quiet" id="dothere">Lay it there, healed</button></p>
+    </details>
+
+    <details id="protect" class="part" hidden>
+      <summary id="protectname">Lay a companion beside it</summary>
+      <fieldset><legend class="label">How much of it may be damaged or lost?</legend><div id="strengths" class="choice"></div></fieldset>
+      <ul id="offer" class="offer"></ul>
+      <p class="row"><button type="button" class="go" id="doprotect">Make the companion</button></p>
+      <p class="soft small">The companion heals what is damaged beside it. If the whole disk is lost, it is lost as well. For that, lay the file into places.</p>
+    </details>
+
+    <details id="spread" class="part" hidden>
+      <summary>Lay it into places</summary>
+      <p>The file or folder becomes several pieces for several places: disks, sticks, relatives. Enough of them together bring all of it back, whichever they are.</p>
+      <div class="step"><span id="placeslabel">Places</span><span class="stepper" role="group" aria-labelledby="placeslabel"><button type="button" id="placesless" aria-label="One less">&minus;</button><output id="places">5</output><button type="button" id="placesmore" aria-label="One more">+</button></span></div>
+      <div class="step"><span id="needlabel">Places that must come together</span><span class="stepper" role="group" aria-labelledby="needlabel"><button type="button" id="needless" aria-label="One less">&minus;</button><output id="need">3</output><button type="button" id="needmore" aria-label="One more">+</button></span></div>
+      <ul id="parts" class="offer"></ul>
+      <p class="row"><button type="button" class="go" id="dospread">Make the pieces</button></p>
+    </details>
+
+    <section id="pieces" hidden>
+      <label for="paths">The pieces, or the folders they lie in, one in each line</label><textarea id="paths" rows="3" spellcheck="false" autocomplete="off"></textarea>
+      <p class="row"><button type="button" class="quiet" id="lookpieces">Look at these</button><button type="button" class="quiet" id="morepieces">Choose more pieces</button></p>
+      <label for="into">Bring it back into this folder. If you leave this empty, it lies beside the pieces.</label><input id="into" autocomplete="off" spellcheck="false" placeholder="C:\back">
+    </section>
+  </main>
+
+  <footer class="band"><span>An Epimystic product</span><button type="button" class="quiet" id="openlimits">What it cannot do</button></footer>
+</div>
+
+<dialog id="limits">
+  <h2 tabindex="-1" autofocus>What it cannot do</h2>
+  <ul class="plain">
+    <li>It heals only what was protected before the damage. It cannot repair a file that never had a companion.</li>
+    <li>If more is lost than the companion bears, nothing of what is lost comes back. Then only another copy helps.</li>
+    <li>A companion on the same disk dies with that disk. It is no substitute for a second copy in another place, or for laying the file into places.</li>
+    <li>It heals back to the day the companion was made. When you change a file, make a new companion.</li>
+    <li>It finds damage only when you look. Nothing runs by itself.</li>
+    <li>A piece is not locked. Whoever has one cannot read the file from it at a glance, but it is no encryption. Lock secrets first.</li>
+    <li>It does not help against someone who changes a file and its companion on purpose.</li>
+    <li>A single changed bit takes a whole block with it, and a damage across the border of two blocks takes both. So many tiny damages can be more than it bears.</li>
+    <li>It knows damage by this: the content is different and the date is not. A program that writes to a file and puts the date back looks the same, and so does another copy that you lay there. Then make a new companion instead of healing.</li>
+    <li>What was put aside is not protected itself. And Mend knows it only where it was laid: when a stick comes back with another letter, delete it yourself.</li>
+    <li>Links, special rights, marks such as hidden, and extra streams of Windows files are not protected. A healed file does not have them, the one that is kept still does. Thumbs.db, desktop.ini and .DS_Store are left out, because the system changes them by itself.</li>
+  </ul>
+  <p><button type="button" class="go" data-close>Close</button></p>
+</dialog>
+<script src="page.js"></script>
+</body>
+</html>

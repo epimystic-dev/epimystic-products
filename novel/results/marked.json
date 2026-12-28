@@ -1,0 +1,113 @@
+{
+ "the five together": {
+  "a word exchanged": {
+   "of": 200,
+   "marked": 200,
+   "elsewhere": 0
+  },
+  "another number": {
+   "of": 130,
+   "marked": 130,
+   "elsewhere": 0
+  },
+  "a small word turned around": {
+   "of": 24,
+   "marked": 24,
+   "elsewhere": 0
+  },
+  "a part moved": {
+   "of": 126,
+   "marked": 126,
+   "elsewhere": 0
+  },
+  "a word left out": {
+   "of": 122,
+   "marked": 122,
+   "elsewhere": 0
+  },
+  "a word put in": {
+   "of": 122,
+   "marked": 122,
+   "elsewhere": 0
+  },
+  "together": {
+   "of": 724,
+   "marked": 724,
+   "elsewhere": 0
+  }
+ },
+ "the manual of Git": {
+  "another number": {
+   "of": 214,
+   "marked": 214,
+   "elsewhere": 0
+  },
+  "a word exchanged": {
+   "of": 264,
+   "marked": 264,
+   "elsewhere": 0
+  },
+  "a word put in": {
+   "of": 211,
+   "marked": 211,
+   "elsewhere": 0
+  },
+  "a part moved": {
+   "of": 202,
+   "marked": 202,
+   "elsewhere": 0
+  },
+  "a word left out": {
+   "of": 221,
+   "marked": 221,
+   "elsewhere": 0
+  },
+  "a small word turned around": {
+   "of": 161,
+   "marked": 161,
+   "elsewhere": 0
+  },
+  "together": {
+   "of": 1273,
+   "marked": 1273,
+   "elsewhere": 0
+  }
+ },
+ "Python's library": {
+  "a word left out": {
+   "of": 270,
+   "marked": 269,
+   "elsewhere": 1
+  },
+  "a word exchanged": {
+   "of": 378,
+   "marked": 378,
+   "elsewhere": 0
+  },
+  "a part moved": {
+   "of": 268,
+   "marked": 268,
+   "elsewhere": 0
+  },
+  "a small word turned around": {
+   "of": 179,
+   "marked": 178,
+   "elsewhere": 1
+  },
+  "another number": {
+   "of": 256,
+   "marked": 256,
+   "elsewhere": 0
+  },
+  "a word put in": {
+   "of": 273,
+   "marked": 273,
+   "elsewhere": 0
+  },
+  "together": {
+   "of": 1624,
+   "marked": 1622,
+   "elsewhere": 2
+  }
+ }
+}

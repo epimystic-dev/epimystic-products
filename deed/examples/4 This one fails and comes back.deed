@@ -1,0 +1,13 @@
+deed This one fails and comes back
+# The program in act 6 says that all went well, and brings nothing. Watch the way back.
+let place be "{here}\a failure"
+
+make folder "{place}"
+make file "{place}\plan.txt" with "Tea at four."
+copy "{place}\plan.txt" to "{place}\plan, first version.txt"
+change in "{place}\plan.txt" "four" to "five"
+make file "{place}\print.js" with "console.log('Printed. All went well.');"
+run node print.js in "{place}"
+  expect it ends well
+  expect file "{place}\print.pdf"
+  to undo it put back "{place}"

@@ -1,0 +1,215 @@
+{
+ "level": 7,
+ "when": "2026-11-25T10:47:37.780Z",
+ "node": "v26.13.1",
+ "rows": [
+  {
+   "file": "audio_ring05.wav",
+   "size": 1132740,
+   "seed": 641370,
+   "held": false,
+   "ok": true,
+   "tc": 11.496,
+   "tu": 16.068
+  },
+  {
+   "file": "bin_kernel32.dll",
+   "size": 862016,
+   "seed": 263952,
+   "held": false,
+   "ok": true,
+   "tc": 7.756,
+   "tu": 11.067
+  },
+  {
+   "file": "bin_python315.dll",
+   "size": 7910624,
+   "seed": 1880454,
+   "held": false,
+   "ok": true,
+   "tc": 70.999,
+   "tu": 97.847
+  },
+  {
+   "file": "bin_sqlite3.dll",
+   "size": 1683680,
+   "seed": 606861,
+   "held": false,
+   "ok": true,
+   "tc": 16.201,
+   "tu": 22.289
+  },
+  {
+   "file": "code_js2m.js",
+   "size": 2000000,
+   "seed": 250543,
+   "held": false,
+   "ok": true,
+   "tc": 14.511,
+   "tu": 22.969
+  },
+  {
+   "file": "code_tool.js",
+   "size": 8469649,
+   "seed": 929302,
+   "held": false,
+   "ok": true,
+   "tc": 63.007,
+   "tu": 96.033
+  },
+  {
+   "file": "db_sqlite2m.db",
+   "size": 2097152,
+   "seed": 249822,
+   "held": false,
+   "ok": true,
+   "tc": 16.15,
+   "tu": 22.674
+  },
+  {
+   "file": "db_sqlite8m.db",
+   "size": 8388608,
+   "seed": 991836,
+   "held": false,
+   "ok": true,
+   "tc": 64.792,
+   "tu": 93.289
+  },
+  {
+   "file": "doc_text.pdf",
+   "size": 503856,
+   "seed": 486960,
+   "held": false,
+   "ok": true,
+   "tc": 5.707,
+   "tu": 7.379
+  },
+  {
+   "file": "image_img0.jpg",
+   "size": 1602752,
+   "seed": 1506627,
+   "held": false,
+   "ok": true,
+   "tc": 18.784,
+   "tu": 23.32
+  },
+  {
+   "file": "image_photo.bmp",
+   "size": 1966134,
+   "seed": 292878,
+   "held": false,
+   "ok": true,
+   "tc": 15.343,
+   "tu": 21.313
+  },
+  {
+   "file": "json_tokenizer.json",
+   "size": 2331640,
+   "seed": 176156,
+   "held": false,
+   "ok": true,
+   "tc": 15.099,
+   "tu": 22.44
+  },
+  {
+   "file": "log_setupapi.log",
+   "size": 5434894,
+   "seed": 98885,
+   "held": false,
+   "ok": true,
+   "tc": 33.541,
+   "tu": 49.094
+  },
+  {
+   "file": "small_300bytes.txt",
+   "size": 300,
+   "seed": 154,
+   "held": false,
+   "ok": true,
+   "tc": 0.035,
+   "tu": 0.028
+  },
+  {
+   "file": "small_hosts.txt",
+   "size": 824,
+   "seed": 426,
+   "held": false,
+   "ok": true,
+   "tc": 0.06,
+   "tu": 0.039
+  },
+  {
+   "file": "small_module.js",
+   "size": 3610,
+   "seed": 1051,
+   "held": false,
+   "ok": true,
+   "tc": 0.084,
+   "tu": 0.072
+  },
+  {
+   "file": "small_package.json",
+   "size": 1324,
+   "seed": 483,
+   "held": false,
+   "ok": true,
+   "tc": 0.062,
+   "tu": 0.051
+  },
+  {
+   "file": "synth_random1m.bin",
+   "size": 1048576,
+   "seed": 1048586,
+   "held": true,
+   "ok": true,
+   "tc": 12.144,
+   "tu": 0.004
+  },
+  {
+   "file": "synth_repeat1m.bin",
+   "size": 1000000,
+   "seed": 100375,
+   "held": false,
+   "ok": true,
+   "tc": 8.669,
+   "tu": 11.573
+  },
+  {
+   "file": "synth_zeros1m.bin",
+   "size": 1048576,
+   "seed": 11,
+   "held": false,
+   "ok": true,
+   "tc": 5.488,
+   "tu": 8.157
+  },
+  {
+   "file": "text_long.txt",
+   "size": 18170504,
+   "seed": 2069170,
+   "held": false,
+   "ok": true,
+   "tc": 124.101,
+   "tu": 154.539
+  },
+  {
+   "file": "text_part1.txt",
+   "size": 1555328,
+   "seed": 200736,
+   "held": false,
+   "ok": true,
+   "tc": 12.55,
+   "tu": 18.511
+  },
+  {
+   "file": "text_part2.txt",
+   "size": 712286,
+   "seed": 115327,
+   "held": false,
+   "ok": true,
+   "tc": 5.67,
+   "tu": 8.164
+  }
+ ],
+ "note": "Seed only: condensed, unfolded and compared with the original on one computer."
+}

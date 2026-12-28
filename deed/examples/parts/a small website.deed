@@ -1,0 +1,16 @@
+deed A small website
+# Makes a made-up website, so that an example has something to work on.
+let place be "{here}\a website"
+
+make folder "{place}\public"
+make file "{place}\public\index.html" with
+  | <h1>The bakery</h1>
+  | <p>You find us at old-bakery.example</p>
+make file "{place}\public\bread.html" with
+  | <h1>Bread</h1>
+  | <p>Fresh every morning.</p>
+make file "{place}\list.js" with
+  | // writes down which pages there are, as many websites do
+  | const fs = require('fs'), pages = fs.readdirSync('next').filter((n) => n.endsWith('.html'));
+  | fs.writeFileSync('next/sitemap.xml', pages.map((n) => '<url>' + n + '</url>').join('\n'));
+  | console.log('I have written down ' + pages.length + ' pages.');

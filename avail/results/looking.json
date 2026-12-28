@@ -1,0 +1,52 @@
+{
+ "says": "The change does nothing. How often someone is deceived who looks every day from the sixth on and stops at the best moment, of 100 rounds; and what the careful count still finds when a round of four weeks is ended early and the change does something, by its size in units of the usual spread.",
+ "nothing": [
+  {
+   "days": 14,
+   "rounds": 1500,
+   "lookingEveryDay": 15.6,
+   "onlyAtTheEnd": 5.2,
+   "careful": 1.5
+  },
+  {
+   "days": 21,
+   "rounds": 1200,
+   "lookingEveryDay": 18.9,
+   "onlyAtTheEnd": 4.5,
+   "careful": 2
+  },
+  {
+   "days": 28,
+   "rounds": 700,
+   "lookingEveryDay": 19.7,
+   "onlyAtTheEnd": 4.6,
+   "careful": 2.9
+  }
+ ],
+ "found": [
+  {
+   "spread": 1.5,
+   "afterTwoWeeks": 12.9,
+   "afterThree": 32,
+   "afterFour": 48.3
+  },
+  {
+   "spread": 2,
+   "afterTwoWeeks": 20.3,
+   "afterThree": 49.4,
+   "afterFour": 71.7
+  },
+  {
+   "spread": 3,
+   "afterTwoWeeks": 34.1,
+   "afterThree": 76.7,
+   "afterFour": 93.3
+  },
+  {
+   "spread": 4,
+   "afterTwoWeeks": 39.5,
+   "afterThree": 81.9,
+   "afterFour": 96.7
+  }
+ ]
+}

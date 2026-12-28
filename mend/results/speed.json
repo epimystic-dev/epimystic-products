@@ -1,0 +1,160 @@
+{
+ "note": "Best of several runs on one computer with 8 cores, which was busy with other work all the time. MB/s are millions of bytes of the protected file in a second.",
+ "runs": 19,
+ "best": {
+  "arithmetic, 5%, 1 thread": {
+   "speed": 884,
+   "leaves": 256
+  },
+  "the plain way, 5%, 1 thread": {
+   "speed": 28,
+   "leaves": 256
+  },
+  "arithmetic, 10%, 1 thread": {
+   "speed": 756,
+   "leaves": 512
+  },
+  "the plain way, 10%, 1 thread": {
+   "speed": 13,
+   "leaves": 512
+  },
+  "arithmetic, 25%, 1 thread": {
+   "speed": 551,
+   "leaves": 4096
+  },
+  "the plain way, 25%, 1 thread": {
+   "speed": 1.9,
+   "leaves": 4096
+  },
+  "arithmetic, 50%, 1 thread": {
+   "speed": 427,
+   "leaves": 4096
+  },
+  "the plain way, 50%, 1 thread": {
+   "speed": 1.6,
+   "leaves": 4096
+  },
+  "arithmetic, 100%, 1 thread": {
+   "speed": 330,
+   "leaves": 4096
+  },
+  "the plain way, 100%, 1 thread": {
+   "speed": 1.9,
+   "leaves": 4096
+  },
+  "arithmetic, 5%, 4 threads": {
+   "speed": 2918,
+   "leaves": 256
+  },
+  "arithmetic, 10%, 4 threads": {
+   "speed": 2225,
+   "leaves": 512
+  },
+  "arithmetic, 25%, 4 threads": {
+   "speed": 1129,
+   "leaves": 4096
+  },
+  "arithmetic, 50%, 4 threads": {
+   "speed": 916,
+   "leaves": 4096
+  },
+  "arithmetic, 100%, 4 threads": {
+   "speed": 696,
+   "leaves": 4096
+  },
+  "arithmetic, 10%, 1 thread, JavaScript": {
+   "speed": 22,
+   "leaves": 512
+  },
+  "for comparison: the system copies the file": {
+   "speed": 1851
+  },
+  "for comparison: SHA-256 of the file, 1 thread": {
+   "speed": 763
+  },
+  "making, 5%, 4 threads": {
+   "speed": 405,
+   "leaves": 128,
+   "block": 41408,
+   "size": 5718016,
+   "of": 96000000,
+   "places": 116
+  },
+  "looking, 4 threads": {
+   "speed": 1201
+  },
+  "healing one bit, 4 threads": {
+   "speed": 205
+  },
+  "making, 10%, 4 threads": {
+   "speed": 517,
+   "leaves": 256,
+   "block": 40000,
+   "size": 10891264,
+   "of": 96000000,
+   "places": 240
+  },
+  "making, 25%, 4 threads": {
+   "speed": 321,
+   "leaves": 2048,
+   "block": 12512,
+   "size": 27856896,
+   "of": 96000000,
+   "places": 1920
+  },
+  "making, 50%, 4 threads": {
+   "speed": 208,
+   "leaves": 4096,
+   "block": 12320,
+   "size": 53612544,
+   "of": 96000000,
+   "places": 3904
+  },
+  "making, 100%, 4 threads": {
+   "speed": 74,
+   "leaves": 4096,
+   "block": 24000,
+   "size": 101453824,
+   "of": 96000000,
+   "places": 4000
+  },
+  "laying into 5 places, 3 needed, 4 threads": {
+   "speed": 69
+  },
+  "gathering from 3 places, 4 threads": {
+   "speed": 142
+  },
+  "healing as much as it bears, 5%, 4 threads": {
+   "speed": 138,
+   "lost": 116
+  },
+  "healing as much as it bears, 10%, 4 threads": {
+   "speed": 159,
+   "lost": 240
+  },
+  "healing as much as it bears, 25%, 4 threads": {
+   "speed": 84,
+   "lost": 1920
+  },
+  "healing as much as it bears, 50%, 4 threads": {
+   "speed": 39,
+   "lost": 3904
+  },
+  "healing as much as it bears, 100%, 4 threads": {
+   "speed": 26,
+   "lost": 4000
+  }
+ },
+ "large": {
+  "bytes": 2500000000,
+  "threads": 4,
+  "making": 11.6,
+  "companion": 276828160,
+  "places": 2000,
+  "piece": 253825025,
+  "looking": 1.7,
+  "lost": 228442522,
+  "healing": 20.5,
+  "memory": 435
+ }
+}

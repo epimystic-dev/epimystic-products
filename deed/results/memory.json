@@ -1,0 +1,21 @@
+{
+ "day": "2026-12-25",
+ "checks": 384630,
+ "seed": 2026,
+ "seconds": 457,
+ "cases": 33,
+ "deeds": 400,
+ "acts": 1876,
+ "wrong": 69,
+ "between": 20981,
+ "asked": 10278,
+ "aside": 2329,
+ "cuts": 69612,
+ "cutDeeds": 488,
+ "twice": 13418,
+ "killed": 14098,
+ "hands": 59530,
+ "begin": 40906,
+ "end": 13608,
+ "stopped": 1680
+}

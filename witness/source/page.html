@@ -1,0 +1,145 @@
+<!doctype html>
+<!-- Copyright 2026 Epimystic. SPDX-License-Identifier: Apache-2.0 -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src data:; base-uri 'none'; form-action 'none'">
+<title>Epimystic Witness</title>
+<link house>
+<link rel="stylesheet" href="page.css">
+</head>
+<body>
+<div class="page">
+  <aside>
+    <p class="band"><b>EPIMYSTIC</b></p>
+    <h1>Witness<sup class="tm">&trade;</sup></h1>
+    <p class="deck">What was expected, what was done, what came back. Give its eight words away, and nothing up to there can be changed in silence.</p>
+
+    <section id="start">
+      <form id="begin">
+        <label for="title">Begin a record. What is it about?</label>
+        <input id="title" maxlength="120" autocomplete="off" placeholder="The pump in the garden house">
+        <p><button class="go">Begin it</button></p>
+      </form>
+      <div id="here" hidden><p class="label">Still in this browser</p><ul id="kept"></ul></div>
+      <p class="row"><button type="button" class="quiet" id="open">Open a record</button><button type="button" class="quiet" id="example">Look at an example</button></p>
+      <details id="pastebox">
+        <summary>Paste an entry or a record</summary>
+        <label for="paste">Paste all of it here, from its first line to the last.</label>
+        <textarea id="paste" rows="4" spellcheck="false" autocomplete="off"></textarea>
+        <p><button type="button" class="quiet" id="readpaste">Read it</button></p>
+      </details>
+      <p class="small soft" id="hint" role="status">You can also drop a record, a single entry, or a file it names anywhere on this page. Nothing leaves this device.</p>
+    </section>
+
+    <section id="desk" hidden>
+      <h2 id="name" tabindex="-1"></h2>
+      <p class="small soft" id="where"></p>
+      <p class="row" id="saving"><button type="button" class="go" id="save">Save it as a file</button></p>
+      <div id="waiting" hidden>
+        <p class="label">You expected</p>
+        <p id="waits"></p>
+        <p class="small soft">Now do it. Then write what came back. If others should believe later that you expected this, give the eight words away first.</p>
+      </div>
+      <div id="kinds" role="group" aria-label="Add an entry"></div>
+      <form id="form" hidden></form>
+      <p class="warn" id="note" role="alert"></p>
+      <p><button type="button" class="quiet" id="away">Put this record away</button></p>
+    </section>
+    <input type="file" id="pick" multiple hidden aria-hidden="true" tabindex="-1">
+  </aside>
+
+  <main>
+    <svg id="chain" role="img" aria-labelledby="chainsays"><title id="chainsays"></title></svg>
+
+    <section id="empty">
+      <p>Later, nobody can say what was really expected, what was done and what came back. Write it down as you go. Every entry is closed to the one before it. If an entry is changed afterwards, the chain opens at that place. Only someone who closes everything after it anew can hide that, and then the eight words show it.</p>
+      <ul class="plain soft">
+        <li>Before you do something, write what you expect and close it. Then do it, and write what came back.</li>
+        <li>Hold a text, a picture or any other file as it stands today. Only its name, its size and its mark are written.</li>
+        <li>Give eight words to someone. They hold everything you have written until then.</li>
+      </ul>
+    </section>
+
+    <section id="state" hidden>
+      <div aria-live="polite">
+        <h2 id="verdict" tabindex="-1"></h2>
+        <p id="reason"></p>
+        <p id="who" class="small soft"></p>
+        <p id="mended" class="small soft"></p>
+      </div>
+      <p class="row"><button type="button" class="quiet" id="try">Change something in it and see</button></p>
+      <div id="trying" hidden>
+        <label for="tried">This is a copy. Change, take out or put in whatever you like. Your record is not touched.</label>
+        <textarea id="tried" rows="12" spellcheck="false" autocomplete="off"></textarea>
+        <p><button type="button" class="quiet" id="tryend">Back to the record</button></p>
+      </div>
+
+      <div id="earlier">
+        <h3><label for="said" id="saidlabel">Were words given away earlier? Type them here</label></h3>
+        <textarea id="said" rows="1" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="12 kimuba dosovi lirana ..."></textarea>
+        <div aria-live="polite"><p id="fits"></p><p id="fitsmore" class="soft"></p></div>
+      </div>
+
+      <div id="now">
+        <h3 id="nowsays" tabindex="-1"></h3>
+        <p id="words"></p>
+        <p class="row"><button type="button" class="quiet" id="copywords">Copy the words</button><button type="button" class="quiet" id="printwords">Print them</button><button type="button" class="quiet" id="givewords">Write down to whom I give them</button></p>
+        <form id="give" hidden><label for="towhom">To whom, and how?</label><input id="towhom" autocomplete="off" placeholder="Meera, by letter"><p><button class="go">Close it</button></p></form>
+        <p class="small soft">Give them to someone who will still have them later: by letter, in a message, on a page that others see. Only they can show that nothing was written anew.</p>
+      </div>
+
+      <div id="second">
+        <h3>A second look</h3>
+        <p id="acts"></p>
+        <ul id="found"></ul>
+        <p id="foundfiles" class="soft"></p>
+        <p id="heldsays" class="soft"></p>
+        <p><button type="button" class="quiet" id="savelook">Save this look as a record of its own</button></p>
+      </div>
+
+      <h3 id="listname">Entry by entry</h3>
+      <p class="small soft" id="listhelp">Press one to see how it is closed, to show it alone to someone, or to see it as it stands in the file.</p>
+      <p><button type="button" class="quiet" id="older" hidden></button></p>
+      <ol id="entries"></ol>
+    </section>
+  </main>
+
+  <footer class="band"><span>An Epimystic product</span><button type="button" class="quiet" id="openlimits">What it cannot do</button></footer>
+</div>
+
+<div id="paper" aria-hidden="true"></div>
+
+<dialog id="alone">
+  <h2 id="alonename"></h2>
+  <p>Send this to someone who has the words. It shows this one entry and that it stood at this place. Of the others it shows nothing but how many there are.</p>
+  <p id="alonewhich"><label for="alonefor">For the words after entry</label><select id="alonefor"></select></p>
+  <textarea id="alonetext" rows="12" readonly spellcheck="false" aria-label="The message"></textarea>
+  <p class="row"><button type="button" class="go" id="alonecopy">Copy the message</button><button type="button" class="quiet" id="alonesave">Save it as a file</button><button type="button" class="quiet" data-close>Close</button></p>
+</dialog>
+
+<dialog id="limits">
+  <h2 tabindex="-1">What it cannot do</h2>
+  <ul class="plain">
+    <li>Whoever holds the file can write all of it anew from the beginning and close it again. Only words that were given away before can show that.</li>
+    <li>The words show that this record stood so at that time. They do not show that it was the only one. Someone can keep several records, give away the words of each, and later show the one that suits.</li>
+    <li>Compare all eight words, and take them from the one who was given them. Words that stand in the record itself show nothing, and three or four of the eight are not enough.</li>
+    <li>The clock of your own computer proves nothing to others. What counts is the day on which someone else had the words.</li>
+    <li>It sees what is written and in which order. It does not see what happened. If someone acts first and then writes down what they expected, the record cannot know it. Only when the program runs a command itself is the order sure, and only for the one who ran it: anyone can type such an entry by hand.</li>
+    <li>Words that hold the first 12 entries do not hold the 13th. Give new words from time to time.</li>
+    <li>A mark shows that a file is the same file. It does not show that what stands in it is true, or who made it. A name in an entry proves nothing either.</li>
+    <li>A file cannot be brought back from its mark. Keep the files themselves. But whoever guesses what stands in a very short file, such as a number of four digits, can see from the mark that the guess is right.</li>
+    <li>All of this rests on a page that no one has changed. Keep your own copy of this file, and do not take one from the person whose record you are checking.</li>
+    <li>While you write in a record, this browser keeps a copy of it until you put it away. Whoever uses this browser can read it. In a private window the copy is gone when the window closes, and some browsers throw such copies away after some days. Save the record as a file.</li>
+    <li>Not every browser lets a page write into a file. In the others every saving gives a new file, and the page cannot see whether it has arrived. If you save over a file that is there already, the browser empties it before the page can look into it. Take a new name.</li>
+    <li>If a program writes into the same record in the same instant as this page, an entry can be lost.</li>
+  </ul>
+  <p><button type="button" class="go" data-close>Close</button></p>
+</dialog>
+
+<script src="../lib/core.js"></script>
+<script src="page.js"></script>
+</body>
+</html>

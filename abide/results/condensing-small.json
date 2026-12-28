@@ -1,0 +1,150 @@
+{
+ "name": "condensing-small",
+ "files": 490,
+ "pieces": 1000,
+ "bytes": 3220000,
+ "runs": 1,
+ "note": "sizes in three figures, files and pieces in two",
+ "rows": [
+  {
+   "id": "as they come, zstd 1",
+   "raw": 3220000,
+   "bytes": 878000,
+   "seconds": 0.034,
+   "open": 0.018
+  },
+  {
+   "id": "as they come, zstd 3",
+   "raw": 3220000,
+   "bytes": 805000,
+   "seconds": 0.053,
+   "open": 0.028
+  },
+  {
+   "id": "as they come, zstd 6",
+   "raw": 3220000,
+   "bytes": 721000,
+   "seconds": 0.102,
+   "open": 0.017
+  },
+  {
+   "id": "as they come, zstd 9",
+   "raw": 3220000,
+   "bytes": 692000,
+   "seconds": 0.174,
+   "open": 0.016
+  },
+  {
+   "id": "as they come, zstd 12",
+   "raw": 3220000,
+   "bytes": 667000,
+   "seconds": 0.361,
+   "open": 0.015
+  },
+  {
+   "id": "as they come, zstd 19",
+   "raw": 3220000,
+   "bytes": 601000,
+   "seconds": 3.143,
+   "open": 0.023
+  },
+  {
+   "id": "as they come, brotli 4",
+   "raw": 3220000,
+   "bytes": 799000,
+   "seconds": 0.089,
+   "open": 0.018
+  },
+  {
+   "id": "as they come, brotli 6",
+   "raw": 3220000,
+   "bytes": 699000,
+   "seconds": 0.214,
+   "open": 0.017
+  },
+  {
+   "id": "as they come, brotli 9",
+   "raw": 3220000,
+   "bytes": 652000,
+   "seconds": 0.694,
+   "open": 0.016
+  },
+  {
+   "id": "side by side, zstd 3",
+   "raw": 3220000,
+   "bytes": 445000,
+   "seconds": 0.031,
+   "open": 0.019
+  },
+  {
+   "id": "side by side, zstd 6",
+   "raw": 3220000,
+   "bytes": 394000,
+   "seconds": 0.086,
+   "open": 0.012
+  },
+  {
+   "id": "side by side, zstd 12",
+   "raw": 3220000,
+   "bytes": 358000,
+   "seconds": 0.208,
+   "open": 0.013
+  },
+  {
+   "id": "side by side, zstd 15",
+   "raw": 3220000,
+   "bytes": 341000,
+   "seconds": 1.644,
+   "open": 0.011
+  },
+  {
+   "id": "side by side, zstd 17",
+   "raw": 3220000,
+   "bytes": 320000,
+   "seconds": 1.607,
+   "open": 0.031
+  },
+  {
+   "id": "side by side, zstd 19",
+   "raw": 3220000,
+   "bytes": 317000,
+   "seconds": 2.219,
+   "open": 0.012
+  },
+  {
+   "id": "side by side, brotli 9",
+   "raw": 3220000,
+   "bytes": 346000,
+   "seconds": 0.542,
+   "open": 0.011
+  },
+  {
+   "id": "side by side, brotli 11",
+   "raw": 3220000,
+   "bytes": 311000,
+   "seconds": 7.133,
+   "open": 0.018
+  },
+  {
+   "id": "one bundle of 1 MB, side by side, zstd 19",
+   "raw": 1050000,
+   "bytes": 111000,
+   "seconds": 0.642,
+   "open": 0.005
+  },
+  {
+   "id": "one bundle of 1 MB, side by side, brotli 11",
+   "raw": 1050000,
+   "bytes": 108000,
+   "seconds": 2.119,
+   "open": 0.006
+  },
+  {
+   "id": "one bundle of 1 MB, side by side, Seed 7",
+   "raw": 1050000,
+   "bytes": 77000,
+   "seconds": 22.92,
+   "open": 33.63
+  }
+ ]
+}

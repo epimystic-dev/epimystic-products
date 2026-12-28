@@ -1,0 +1,65 @@
+<!doctype html>
+<!-- Copyright 2026 Epimystic. SPDX-License-Identifier: Apache-2.0 -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="womb" content="%TOKEN%">
+<title>Epimystic Womb</title>
+<link house>
+<link rel="stylesheet" href="page.css">
+</head>
+<body>
+<div class="page">
+  <aside>
+    <p class="band"><b>EPIMYSTIC</b></p>
+    <h1>Womb<sup class="tm">&trade;</sup></h1>
+    <p class="deck">Try anything in shelter. Then let it be born whole, or let it go.</p>
+    <form id="make">
+      <label for="path">Shelter this folder</label><input id="path" autocomplete="off" spellcheck="false" placeholder="C:\my\folder">
+      <details><summary>Leave something out</summary><label for="leave">Names, with commas between, wherever they stand in the folder. They are not copied, stay untouched, and are not watched.</label><input id="leave" autocomplete="off" spellcheck="false" placeholder="node_modules, *.mp4"></details>
+      <p class="row"><button class="go" id="domake">Make the shelter</button><button type="button" class="quiet" id="choose">Choose a folder</button><button type="button" class="quiet" id="cancel" hidden>Stop copying</button></p>
+      <p id="makenote" class="warn" role="alert"></p>
+    </form>
+    <h2 id="listname" hidden>Shelters</h2>
+    <ul id="list"></ul>
+    <p id="lost" class="soft small"></p>
+  </aside>
+  <main>
+    <svg id="sky" viewBox="0 0 640 300" role="img" aria-label="The shelter, and below it the real folder"></svg>
+    <section id="empty"><p>A program, a script, an AI agent or your own hands can work on a full copy of a folder. The real one stays as it is. Afterwards you see what was really changed, file by file, and decide.</p><p class="soft">If you let it be born, all of it passes into the real folder at once. If anything goes wrong on the way, even the power, nothing of it has happened.</p></section>
+    <section id="one" hidden>
+      <h2 id="name"></h2>
+      <dl id="where" class="soft small"><dt>The real folder</dt><dd id="real"></dd><dt>The shelter</dt><dd id="work"></dd></dl>
+      <form id="run"><label for="command">Run something in the shelter</label><div class="line"><input id="command" autocomplete="off" spellcheck="false" placeholder="npm run build"><button class="go" id="dorun">Run</button><button type="button" class="quiet" id="stop" hidden>Stop it</button></div>
+      <p class="row small"><span class="soft">or work in it by hand:</span><button type="button" class="quiet" id="window">Open a command window</button><button type="button" class="quiet" id="folder">Open the folder</button><button type="button" class="quiet" id="again">Look again</button></p></form>
+      <pre id="said" tabindex="0" aria-label="What the program says" hidden></pre><p id="ended" class="small soft" role="status"></p>
+      <p id="outside" class="warn"></p>
+      <h3 id="count" tabindex="-1"></h3>
+      <ul id="changes"></ul>
+      <p id="links" class="soft small"></p><p id="apart" class="small"></p>
+      <p id="note" class="warn" role="alert"></p>
+      <p class="row" id="deeds"><button type="button" class="go" id="born">Let it be born</button><button type="button" class="quiet" id="back">Take the last birth back</button><button type="button" class="quiet" id="release">Let it go</button></p>
+    </section>
+  </main>
+  <footer class="band"><span>An Epimystic product</span><button type="button" class="quiet" id="openlimits">What it cannot do</button></footer>
+</div>
+<dialog id="limits">
+  <h2>What it cannot do</h2>
+  <ul class="plain">
+    <li>It is a shelter and not a cage. A program that is told a full path to somewhere else, or that sends something over the network, does so for real. If it changed files or folders in the real folder, Womb sees that and says so, afterwards, unless it left no trace in their times. What you left out is not watched.</li>
+    <li>A program that keeps full paths in its files, as a Python environment does, may still work in the real folder. What the folder needs beside itself is not there in the shelter.</li>
+    <li>It copies the whole folder. Large ones take time and room.</li>
+    <li>It shelters files. What a program keeps in databases, in the registry or in other programs is not sheltered.</li>
+    <li>A program that is run from this page cannot ask you anything. Open a command window for that.</li>
+    <li>Files that another program holds open cannot be born until it lets them go. Then nothing is born, and you can try again.</li>
+    <li>Links are not followed and not born. They stay as they are.</li>
+    <li>A birth can be taken back only while the born files are as they were born, and only until you let the shelter go.</li>
+  </ul>
+  <p><button type="button" class="go" data-close>Close</button></p>
+</dialog>
+<script src="page.js"></script>
+</body>
+</html>

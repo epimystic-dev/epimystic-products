@@ -1,0 +1,47 @@
+{
+ "limits": {
+  "columns": 1500,
+  "ways": 1550552
+ },
+ "written": {
+  "tables": 699,
+  "ways": 350975
+ },
+ "rules": {
+  "tables": 1000,
+  "rules": 1248
+ },
+ "chance": {
+  "tables": 2000,
+  "told": 0,
+  "allowed": 20
+ },
+ "text": {
+  "tables": 2000
+ },
+ "damaged": {
+  "files": 300,
+  "read": 50,
+  "refused": 250
+ },
+ "random": {
+  "texts": 1500,
+  "read": 1229,
+  "refused": 271
+ },
+ "large": {
+  "rows": 100000,
+  "columns": 9,
+  "read": 1.1,
+  "figures": 0.1
+ },
+ "lands": {
+  "columns": 1500,
+  "open": 146
+ },
+ "below": {
+  "columns": 251,
+  "ways": 20875
+ },
+ "checks": 33674
+}

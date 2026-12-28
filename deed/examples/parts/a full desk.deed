@@ -1,0 +1,9 @@
+deed A full desk
+# Makes a made-up disorder, so that an example has something to work on.
+let place be "{here}\an archive"
+
+make folder "{place}\pics"
+make file "{place}\pics\garden.txt" with "This stands for a picture of the garden."
+make file "{place}\letter 2025-11-03.txt" with "Dear Ada, the pears are ripe."
+make file "{place}\letter 2026-02-17.txt" with "Dear Ada, it is snowing."
+copy "{place}\letter 2026-02-17.txt" to "{place}\letter 2026-02-17 (copy).txt"

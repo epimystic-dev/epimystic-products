@@ -1,0 +1,63 @@
+<!doctype html>
+<!-- Copyright 2026 Epimystic. SPDX-License-Identifier: Apache-2.0 -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="kin" content="%TOKEN%">
+<title>Epimystic Kin</title>
+<link house>
+<link rel="stylesheet" href="page.css">
+</head>
+<body>
+<div class="page">
+  <aside>
+    <p class="band"><b>EPIMYSTIC</b></p>
+    <h1>Kin<sup class="tm">&trade;</sup></h1>
+    <p class="deck">Finds what belongs together in your own files.</p>
+    <section id="where">
+      <h2>Where it looks</h2>
+      <ul id="folders"></ul>
+      <form id="addform"><label for="path">A folder</label><input id="path" autocomplete="off" spellcheck="false" placeholder="C:\my\papers"><p class="row"><button class="quiet" id="add">Add it</button><button type="button" class="quiet" id="choose">Choose one</button></p></form>
+      <p id="wrong" class="warn small" role="alert"></p>
+      <p id="state" class="soft small" role="status"></p>
+      <progress id="share" max="1" aria-label="How far it is" hidden></progress>
+      <p class="row small needs"><button type="button" class="quiet" id="again">Look again</button><button type="button" class="quiet" id="check">How well does it find here?</button></p>
+      <p id="checked" class="small needs" role="status"></p>
+    </section>
+  </aside>
+  <main>
+    <form id="ask" role="search"><label for="q" class="unseen">What are you looking for?</label><textarea id="q" rows="1" placeholder="What are you looking for? Say it in your own words." autocomplete="off"></textarea></form>
+    <p id="with" class="row small"></p>
+    <p id="note" class="soft" role="status"></p>
+    <ol id="results"></ol>
+    <p id="rest" class="row"></p>
+    <section id="groups" hidden>
+      <div class="titleline"><h2 id="groupsname">Your files, as they stand together</h2><button type="button" class="quiet" id="up" hidden>Back out</button></div>
+      <svg id="circles" viewBox="0 0 640 640" role="group" aria-label="Groups of files, and groups within them"></svg>
+      <p id="leads" class="soft small"></p>
+      <p id="among" class="row"></p>
+      <ul id="inside"></ul>
+    </section>
+  </main>
+  <footer class="band"><span>An Epimystic product</span><button type="button" class="quiet" id="openlimits">What it cannot do</button></footer>
+</div>
+<dialog id="limits" aria-labelledby="limitsname">
+  <h2 id="limitsname">What it cannot do</h2>
+  <ul class="plain">
+    <li>It learns from your files alone. In a few short files there is little to learn, and it then finds by words, as any search does.</li>
+    <li>Your word, or a form of it, has to stand somewhere in your files. If it stands in none of them, Kin cannot know what it belongs to. It says so and finds nothing by it.</li>
+    <li>It knows which words keep the same company. It does not know what they mean, and it answers no question. It shows you places.</li>
+    <li>What stands close may contradict. Two texts about the same thing are kin, also when they disagree.</li>
+    <li>It cannot read scanned pages, sealed files, mail, pictures, sound and film. What it left out stands beside your folders. Links, hidden files and folders that programs keep for themselves are passed over.</li>
+    <li>It does not see that a file has changed or come new until you press <i>Look again</i>.</li>
+    <li>It holds everything in memory while it runs. More than about 200 million letters are too much for it.</li>
+    <li>It changes no file and keeps no copy. The list of your folders is all it writes down. When you end it, what it learned is gone.</li>
+  </ul>
+  <p><button type="button" class="go" data-close>Close</button></p>
+</dialog>
+<script src="page.js"></script>
+</body>
+</html>

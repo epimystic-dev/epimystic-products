@@ -1,0 +1,108 @@
+<!doctype html>
+<!-- Copyright 2026 Epimystic. SPDX-License-Identifier: Apache-2.0 -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="cease" content="%TOKEN%">
+<title>Epimystic Cease</title>
+<link house>
+<link rel="stylesheet" href="page.css">
+</head>
+<body>
+<div class="page">
+  <aside>
+    <p class="band"><b>EPIMYSTIC</b></p>
+    <h1>Cease<sup class="tm">&trade;</sup></h1>
+    <p class="deck">Is it really over? See what of a program still runs, starts by itself, listens or lies there.</p>
+    <form id="ask">
+      <label for="what">What should be over?</label><input id="what" autocomplete="off" spellcheck="false" placeholder="a program, a folder or a port">
+      <p class="row"><button class="go" id="doask">Is it over?</button><button type="button" class="quiet" id="choose">Choose from a list</button></p>
+      <p id="asknote" class="warn" role="alert"></p>
+    </form>
+    <section>
+      <h2>Before and after</h2>
+      <p class="soft small">Take a picture before you install or begin something, and another one later. Cease shows what came with it.</p>
+      <p class="row"><button type="button" class="quiet" id="picture">Take a picture</button><button type="button" class="quiet" id="compare" hidden>Compare two pictures</button></p>
+      <ul id="pictures" class="list"></ul>
+    </section>
+    <section id="askedbox" hidden><h2>Asked before</h2><ul id="asked" class="list"></ul></section>
+    <section>
+      <h2>Final records</h2>
+      <p class="soft small">For a contract, a project or a club, answer the same questions by hand.</p>
+      <p><button type="button" class="quiet" id="byhand">Write a final record</button></p>
+      <ul id="records" class="list"></ul>
+    </section>
+  </aside>
+  <main>
+    <p id="made" class="made" hidden><span>This is an example. The computer in it is made up.</span><button type="button" class="quiet" id="leave">Leave the example</button></p>
+    <svg id="figure" viewBox="0 0 640 300" role="img" aria-label="A circle for what was named, and below it the line of what is at rest"></svg>
+    <p id="busy" class="soft" role="status" aria-live="polite"></p>
+    <section id="empty">
+      <p>You remove a program, end a trial, stop an experiment, and its window is gone. But a service may still start with the computer, a task may still run at three in the morning, a port may still be open.</p>
+      <p class="soft">Write its name and Cease looks. It changes nothing on this computer: it shows what is still alive and how you can end it yourself.</p>
+      <p><button type="button" class="quiet" id="example">Try it with an example first</button></p>
+    </section>
+    <section id="answer" hidden>
+      <div class="over"><h2 id="name" tabindex="-1" aria-describedby="verdict line"></h2><p id="when" class="soft small"></p></div>
+      <p id="verdict"></p>
+      <p id="line"></p>
+      <p id="advice" class="soft"></p>
+      <p class="row"><button type="button" class="go" id="again">Look again</button><button type="button" class="quiet" id="torecord">Write the final record</button></p>
+      <p id="note" class="warn" role="alert"></p>
+      <div id="parts"></div>
+      <p id="around" class="small soft"></p>
+      <div id="dark" class="small soft"></div>
+      <div id="history" class="small soft" hidden><h3>Looks so far</h3><ol></ol></div>
+    </section>
+    <section id="whole" hidden>
+      <div class="over"><h2 tabindex="-1">What is alive</h2><p id="wwhen" class="soft small"></p></div>
+      <p id="wline"></p>
+      <p class="row"><input id="wfilter" autocomplete="off" spellcheck="false" placeholder="Search in this picture" aria-label="Search in this picture"><label class="tick"><input type="checkbox" id="wall"> with the parts of Windows</label></p>
+      <div id="wkinds"></div>
+      <div id="wdark" class="small soft"></div>
+    </section>
+    <section id="between" hidden>
+      <h2 tabindex="-1">What came between</h2>
+      <form id="pair" class="pair"><span><label for="from">the picture of</label><select id="from"></select></span><span><label for="to">and the picture of</label><select id="to"></select></span></form>
+      <p id="count"></p>
+      <div id="groups"></div>
+      <div id="left"></div>
+    </section>
+    <section id="record" hidden>
+      <h2 id="rhead" tabindex="-1"></h2>
+      <p id="rline"></p>
+      <form id="rform"></form>
+      <div id="rprint"></div>
+      <p class="row noprint"><button type="button" class="go" id="keep">Keep it</button><button type="button" class="quiet" id="print">Print it</button><button type="button" class="quiet" id="drop" hidden>Delete it</button><span id="rnote" class="soft small" role="status"></span></p>
+      <p class="small soft noprint">It is for programs, projects and contracts, not for people. A loss stays a loss, also when a page says that something has ended.</p>
+    </section>
+  </main>
+  <footer class="band"><span>An Epimystic product</span><span class="row"><button type="button" class="quiet" id="openlimits">What it cannot do</button><button type="button" class="quiet" id="end">End Cease</button></span></footer>
+</div>
+<dialog id="picker">
+  <h2 id="picktitle"></h2>
+  <input id="filter" autocomplete="off" spellcheck="false" placeholder="Search" aria-label="Search">
+  <ul id="picks" class="list"></ul>
+  <p class="row"><button type="button" class="quiet" id="theword" hidden></button><button type="button" class="quiet" data-close>Close</button></p>
+</dialog>
+<dialog id="limits">
+  <h2>What it cannot do</h2>
+  <ul class="plain">
+    <li>It sees what the person sees who started it. Without administrator rights some programs hide where they lie, and planned tasks of the system or of other people can stay unseen. Each answer says so. To see them too, right-click CEASE.bat and choose Run as administrator.</li>
+    <li>It looks where most things are: running programs, services, drivers, planned tasks, what starts with you, ports, installed programs, the PATH, and folders. It does not look at add-ons in a browser or in the Explorer, at firewall rules, printers, fonts and other settings, at the rarer places from which something can start, into virtual machines, or at other computers.</li>
+    <li>Subscriptions and accounts on the internet cannot be seen from here. Write them into the final record by hand.</li>
+    <li>Whose a thing is, it tells by the place, the name and the maker. That is mostly right, and not always. Each line says how it was known. Read it before you end something. What only comes from the same maker may be needed by another program or by a device; the answer says so.</li>
+    <li>Something with a name that tells nothing, in a place of its own and signed by nobody, can only be found with a picture from before and one from after.</li>
+    <li>It does not find what hides on purpose. That is the work of a virus scanner.</li>
+    <li>Of a running program Windows does not tell in which folder it was started. If it names no file there, it cannot be linked with that folder. If several programs share one UDP port, Windows names only one of them.</li>
+    <li>It is a look at one moment. What runs only between two looks is not seen.</li>
+    <li>Ended means that nothing of it is alive on this computer. It does not mean that everything about you was deleted.</li>
+  </ul>
+  <p><button type="button" class="go" data-close>Close</button></p>
+</dialog>
+<script src="page.js"></script>
+</body>
+</html>

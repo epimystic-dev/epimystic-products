@@ -1,0 +1,7 @@
+the power went off after every single step of writing, 21 times played and 21 times by killing the program: 15 times the record was as before, 6 times it had the new entry whole, and never anything between. In 8 acts the command had run; the expectation stood in the record each time
+four programs wrote 12 entries each into the same record at the same time: 48 of 48 are there, and all are closed. When two of four were killed in the middle of their turn, the other two went on: 24 of 24
+13 troubles while writing (a held lock, a full disk, bytes taken a few at a time, a read-only record, one that another program holds open, other line ends, a turn on another computer): the record was whole each time, and nothing was left lying about
+the second look: 99 faults of 33 kinds planted, each found and nothing else; files changed or gone, and a record within a record
+a look looked over, three deep. 9 ways of lying in a look (keeping something back, making something up, wrong numbers): all found
+
+284 checks, all held

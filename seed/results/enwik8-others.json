@@ -1,0 +1,29 @@
+{
+ "when": "2026-11-25T12:20:31.742Z",
+ "node": "v26.13.1",
+ "rows": [
+  {
+   "file": "enwik8",
+   "size": 100000000,
+   "others": {
+    "gzip -9": 36470486,
+    "bzip2 -9": 29008758,
+    "zstd 22": 25273899,
+    "brotli 11": 24810180,
+    "xz -9e": 24831648,
+    "7z lzma2": 24755823,
+    "7z ppmd": 21348864
+   },
+   "how": {
+    "gzip -9": "level 9",
+    "bzip2 -9": "-9",
+    "zstd 22": "level 22",
+    "brotli 11": "quality 11, large window (128 MB)",
+    "xz -9e": "-9e",
+    "7z lzma2": "ultra, 256 MB dictionary",
+    "7z ppmd": "order 12, 1 GB"
+   }
+  }
+ ],
+ "note": "The other compressors only. Each was given several of its strongest ordinary settings; \"others\" holds the smallest size for the file and \"how\" names the setting that gave it."
+}

@@ -1,0 +1,21 @@
+{
+ "made": "2026-12-28",
+ "checks": 644,
+ "programs": 87,
+ "asked": 348,
+ "alive": 464,
+ "found": 427,
+ "unsure": 2,
+ "beside": 33,
+ "lost": 2,
+ "taken": 602,
+ "wrong": 0,
+ "right": 340,
+ "careful": 3,
+ "falseEnd": 5,
+ "falseEndTold": 5,
+ "falseLife": 0,
+ "arrivals": 96,
+ "things": 628,
+ "hidden": 0
+}

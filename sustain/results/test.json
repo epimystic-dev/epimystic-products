@@ -1,0 +1,16 @@
+{
+ "things": 2500,
+ "somethingToLight": 1513,
+ "notOnlyWhatHolds": 92,
+ "endings": 4822,
+ "daysOfReturn": 10949,
+ "lines": 286,
+ "rubbish": 40000,
+ "tangle": {
+  "parts": 120,
+  "light": 23,
+  "exact": false,
+  "ms": 389
+ },
+ "checks": 93411
+}

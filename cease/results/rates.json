@@ -1,0 +1,115 @@
+{
+ "made": "2026-12-28",
+ "computers": 2000,
+ "first": 200001,
+ "seconds": 191,
+ "noise": {
+  "facts": 43761,
+  "aside": 21963,
+  "came": 21716,
+  "shown": 21716,
+  "foreign": 0,
+  "grouped": 21706,
+  "strangers": 0
+ },
+ "ways": {
+  "with an earlier picture": {
+   "planted": 3673,
+   "found": 3670,
+   "perhaps": 0,
+   "stray": 129,
+   "strayFound": 35,
+   "strayEnd": 28,
+   "strayTold": 28,
+   "taken": 6708,
+   "wrong": 0,
+   "guess": 8,
+   "shared": 1838,
+   "verdicts": 1871,
+   "right": 1864,
+   "careful": 0,
+   "falseEnd": 0,
+   "falseLife": 0
+  },
+  "by its name alone": {
+   "planted": 3673,
+   "found": 3624,
+   "perhaps": 46,
+   "stray": 129,
+   "strayFound": 25,
+   "strayEnd": 31,
+   "strayTold": 29,
+   "taken": 7007,
+   "wrong": 0,
+   "guess": 8,
+   "shared": 1397,
+   "verdicts": 1871,
+   "right": 1832,
+   "careful": 32,
+   "falseEnd": 0,
+   "falseLife": 0
+  },
+  "by what came between two pictures": {
+   "planted": 3673,
+   "found": 3670,
+   "perhaps": 0,
+   "stray": 129,
+   "strayFound": 129,
+   "strayEnd": 0,
+   "strayTold": 0,
+   "taken": 6802,
+   "wrong": 0,
+   "guess": 8,
+   "shared": 1838,
+   "verdicts": 1871,
+   "right": 1864,
+   "careful": 0,
+   "falseEnd": 0,
+   "falseLife": 0
+  },
+  "by its folder": {
+   "planted": 2894,
+   "found": 2894,
+   "perhaps": 0,
+   "stray": 0,
+   "strayFound": 0,
+   "strayEnd": 0,
+   "strayTold": 0,
+   "taken": 5302,
+   "wrong": 0,
+   "guess": 7,
+   "shared": 0,
+   "verdicts": 0,
+   "right": 0,
+   "careful": 0,
+   "falseEnd": 0,
+   "falseLife": 0
+  }
+ },
+ "examples": {
+  "not found": {
+   "n": 55,
+   "some": [
+    "200048 with an earlier picture, MyTL by Marrow & Pine Ltd: service myflt \\SystemRoot\\System32\\drivers\\myflt.sys",
+    "200048 by its name alone, MyTL by Marrow & Pine Ltd: service myflt \\SystemRoot\\System32\\drivers\\myflt.sys",
+    "200048 by what came between two pictures, MyTL by Marrow & Pine Ltd: service myflt \\SystemRoot\\System32\\drivers\\myflt.sys",
+    "200119 by its name alone, Fathom Desktop by Ostler Systems AG: task \\OstlerSystemsUpdateTaskMachineUA \"C:\\Program Files\\Common Files\\Ostler Systems\\Update\\ostlersystemsupdate.exe\" /ua",
+    "200213 by its name alone, Sablen Draw by Halden Works: service HaldenWorksUpdate \"C:\\Program Files (x86)\\Halden Works\\Update\\haldenworksupdate.exe\" /svc",
+    "200294 by its name alone, Inkwelt Chat by Grün & Söhne GmbH: service GrünSöhneUpdate \"C:\\Program Files\\Common Files\\Grün & Söhne\\Update\\grünsöhneupdate.exe\" /svc",
+    "200298 by its name alone, Hollin Draw by Palisade Computing Corp.: task \\PalisadeComputingUpdateTaskMachineUA \"C:\\Program Files (x86)\\Palisade Computing\\Update\\palisadecomputingupdate.exe\" /ua",
+    "200301 by its name alone, Hollin Reader by Sorrel s.r.o.: service SorrelUpdate \"C:\\Program Files\\Common Files\\Sorrel\\Update\\sorrelupdate.exe\" /svc",
+    "200353 by its name alone, पुल Sync by Palisade Computing Corp.: service PalisadeComputingUpdate \"C:\\Program Files (x86)\\Palisade Computing\\Update\\palisadecomputingupdate.exe\" /svc",
+    "200353 by its name alone, पुल Sync by Palisade Computing Corp.: task \\PalisadeComputingUpdateTaskMachineUA \"C:\\Program Files (x86)\\Palisade Computing\\Update\\palisadecomputingupdate.exe\" /ua",
+    "200401 by its name alone, Mistrel Backup by Marrow & Pine Ltd: task \\MarrowPineUpdateTaskMachineUA \"C:\\Program Files (x86)\\Marrow & Pine\\Update\\marrowpineupdate.exe\" /ua",
+    "200439 by its name alone, Willowby Notes by Marrow & Pine Ltd: proc marrowpineupdate.exe "
+   ]
+  },
+  "called ended, and the thing is not named": {
+   "n": 2,
+   "some": [
+    "200093 by its name alone, Emberin Backup: proc zk877.exe",
+    "200923 by its name alone, Vellumi: proc bhr71e.exe"
+   ]
+  }
+ }
+}

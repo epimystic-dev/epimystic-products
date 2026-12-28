@@ -1,0 +1,138 @@
+<!doctype html>
+<!-- Copyright 2026 Epimystic. SPDX-License-Identifier: Apache-2.0 -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src data:; base-uri 'none'; form-action 'none'">
+<title>Epimystic Sheaf</title>
+<link house>
+<link rel="stylesheet" href="page.css">
+</head>
+<body>
+<div class="page">
+  <aside>
+    <p class="band"><b>EPIMYSTIC</b></p>
+    <h1>Sheaf<sup class="tm">&trade;</sup></h1>
+    <p class="deck">A secret that no one holds.</p>
+    <svg id="ring" viewBox="-150 -150 300 300" role="img" aria-labelledby="ringsays"><title id="ringsays"></title><g id="rays"></g><g id="dots"></g><circle id="centre" r="9"/></svg>
+    <p class="soft small" id="ringtext"></p>
+  </aside>
+
+  <main>
+    <nav class="ways" aria-label="What to do">
+      <button type="button" data-way="make" aria-current="true">Make cards</button>
+      <button type="button" data-way="back">Bring it back</button>
+    </nav>
+
+    <section id="make">
+      <p id="tocards" hidden><button type="button" class="quiet">Go back to the cards that are made</button></p>
+      <p>Sheaf turns a secret into cards for people you trust. Enough of them together bring it back. Fewer learn nothing, however long they try. A sheaf is a bundle of stalks: tied together they stand, one alone falls.</p>
+
+      <div class="field" id="whatfield">
+        <label for="what">What should be held? <span class="soft">Say also what it opens. In twenty years no one may know.</span></label>
+        <textarea id="what" rows="4" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="A password, a key, a few lines"></textarea>
+        <p class="row small soft"><span>It stays in this page and is saved nowhere.</span><button type="button" class="quiet" id="cover">Cover what I type</button></p>
+      </div>
+      <div class="field" id="cardfield" hidden>
+        <p id="cardsays"></p>
+        <button type="button" class="quiet" id="cardcancel">Hold something else instead</button>
+      </div>
+
+      <div class="field">
+        <label for="title">What is this set called? <span class="soft">Printed on every card, so anyone may read it.</span></label>
+        <input id="title" maxlength="60" autocomplete="off" placeholder="Family safe">
+      </div>
+
+      <fieldset class="field">
+        <legend class="label">Who keeps the cards?</legend>
+        <ul id="people"></ul>
+        <button type="button" class="quiet" id="addperson">Add a person</button>
+        <label class="check" id="namesrow" hidden><input type="checkbox" id="names" checked>Each card also says who keeps the others, so that they can find each other.</label>
+      </fieldset>
+
+      <div class="field step">
+        <span id="needlabel">Cards that must come together</span>
+        <span class="stepper" role="group" aria-labelledby="needlabel"><button type="button" id="needless" aria-label="One less">&minus;</button><output id="need">2</output><button type="button" id="needmore" aria-label="One more">+</button></span>
+      </div>
+
+      <div class="says" aria-live="polite">
+        <p id="enoughsays"></p>
+        <ul id="enough"></ul>
+        <p id="losssays" class="soft"></p>
+      </div>
+
+      <details>
+        <summary>Add chance of your own</summary>
+        <label for="own">Strike keys without thinking, or roll dice and write them down. It is laid over the chance this device makes, and can only add to it.</label>
+        <input id="own" autocomplete="off">
+      </details>
+
+      <p class="row"><button type="button" class="go" id="domake">Make the cards</button><span class="soft small" id="size"></span></p>
+      <p class="warn" id="makenote" role="alert"></p>
+    </section>
+
+    <section id="made" hidden>
+      <div class="after">
+        <h2 id="madesays" tabindex="-1"></h2>
+        <p id="tried" class="soft"></p>
+        <p class="row"><button type="button" class="go" id="print">Print the cards</button><button type="button" class="quiet" id="clear" data-clear>Clear this page</button></p>
+        <ol class="todo">
+          <li>Give each card to its person, each by its own way. Together in one message they protect nothing.</li>
+          <li>Give each of them this page too. It is one file, sheaf.html. Ask them to type their card once under <em>Bring it back</em>. It says whether the card is whole, and shows nothing.</li>
+          <li>What is given cannot be called back, and new cards do not end the old ones.</li>
+          <li>When everyone has theirs, clear this page. Delete the card files too, if you saved any.</li>
+        </ol>
+      </div>
+      <div id="sets"></div>
+    </section>
+
+    <section id="back" hidden>
+      <p>Type the words of each card. Row numbers and capital letters do not matter. Write <b>?</b> for a word you cannot read. One or two misread words are mended.</p>
+      <div id="typed"></div>
+      <p class="row"><button type="button" class="quiet" id="another">Another card</button><button type="button" class="quiet" id="openfiles">Open card files</button><input type="file" id="files" multiple accept=".txt,text/plain" hidden></p>
+      <p class="warn" id="filenote" role="alert"></p>
+      <div class="says" id="state" aria-live="polite"></div>
+      <div id="found" hidden><div id="texts"></div></div>
+      <details id="lostcard" hidden>
+        <summary>Make a lost card again, or one card more</summary>
+        <div id="ofwhich" hidden><label for="which">Of which set?</label><select id="which"></select></div>
+        <label for="lost">Which card? Its number stands on it. A number no one has yet makes one card more.</label>
+        <p class="row"><input id="lost" type="number" min="1" max="31" value="1"><button type="button" class="quiet" id="again">Make it</button></p>
+        <p class="warn" id="againnote" role="alert"></p>
+      </details>
+      <p id="clearback" hidden><button type="button" class="quiet" data-clear>Clear this page</button></p>
+    </section>
+  </main>
+
+  <footer class="band"><span>An Epimystic product</span><button type="button" class="quiet" id="openlimits">What it cannot do</button></footer>
+</div>
+
+<div id="paper" aria-hidden="true"></div>
+
+<dialog id="sure" aria-labelledby="suretitle">
+  <h2 id="suretitle">Clear this page?</h2>
+  <p id="suresays"></p>
+  <p class="row"><button type="button" class="go" id="doclear">Clear it</button><button type="button" class="quiet" data-close autofocus>Not yet</button></p>
+</dialog>
+
+<dialog id="limits" aria-labelledby="limitstitle">
+  <h2 id="limitstitle">What it cannot do</h2>
+  <ul class="plain">
+    <li>Whoever makes the cards knows the secret at that moment, and so does the device it is made on. If the device is watched, the secret is seen before it is held.</li>
+    <li>Whoever brings enough cards together holds the secret from then on. The cards do not ask why.</li>
+    <li>A few cards tell about how long the secret is, and nothing else about it.</li>
+    <li>Whoever has once seen the secret can make a false card that brings back something else. With exactly enough cards no one can notice. One card more shows that something is wrong. Two more show which card is false.</li>
+    <li>If more cards are lost than can be missed, it is lost for good. No one can help, and that is the point.</li>
+    <li>Clearing this page does not reach what was printed, saved as a file or copied.</li>
+    <li>A card says nothing about whether what it opens still exists. Change the lock, and the cards bring back an old key.</li>
+    <li>That few cards tell nothing is arithmetic and does not rest on any computer being slow. It does rest on this device giving true chance, and on a page that no one has changed. Keep your own copy.</li>
+  </ul>
+  <p><button type="button" class="go" data-close>Close</button></p>
+</dialog>
+
+<script src="sheaf.js"></script>
+<script src="page.js"></script>
+</body>
+</html>

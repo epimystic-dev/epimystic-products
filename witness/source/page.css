@@ -1,0 +1,79 @@
+/* Copyright 2026 Epimystic. SPDX-License-Identifier: Apache-2.0 */
+/* letters grow with those of the browser, and a name without a blank does not push anything over the edge */
+body { font-size: 1.0625rem; overflow-wrap: anywhere; }
+.page { max-width: 80rem; margin: 0 auto; padding: 2rem 1.5rem 1.2rem; display: grid; grid-template-columns: 20rem minmax(0, 1fr); gap: 1.5rem 4.5rem; min-height: 100vh; grid-template-rows: 1fr auto; }
+aside h1 { margin-top: 2.6rem; }
+.deck { margin: .7rem 0 2rem; font-size: 1.2rem; line-height: 1.32; letter-spacing: -.012em; color: var(--soft); }
+aside section > * + * { margin-top: 1rem; }
+aside form > * + * { margin-top: .8rem; }
+summary { cursor: pointer; color: var(--soft); font-size: .92rem; padding: .2rem 0; width: fit-content; }
+summary:hover { color: var(--ink); }
+details > * + * { margin-top: .6rem; }
+.warn:empty, p:empty { display: none; }
+#desk > #where { margin-top: .3rem; }
+
+/* what can be written */
+#note { white-space: pre-wrap; } #kept { border-top: 1px solid var(--rule); margin-top: .4rem; } #kept button { width: 100%; text-align: left; background: none; border: 0; border-bottom: 1px solid var(--rule); padding: .5rem 0; } #kept button:hover { background: var(--wash); } #kept small { display: block; color: var(--soft); font-size: .84rem; }
+#kinds { display: grid; border-top: 1px solid var(--rule); }
+#kinds button { text-align: left; background: none; border: 0; border-bottom: 1px solid var(--rule); padding: .55rem 0; }
+#kinds button:hover { background: var(--wash); }
+#kinds button[aria-expanded=true] { font-weight: 600; }
+#waiting { border-left: 2px solid var(--ink); padding-left: .9rem; } #waiting > * + * { margin-top: .3rem; } #waits { white-space: pre-wrap; }
+fieldset label { display: flex; gap: .6rem; align-items: center; color: var(--ink); font-size: 1rem; padding: .15rem 0; } fieldset input { width: 1rem; height: 1rem; margin: 0; accent-color: var(--ink); }
+input[type=file] { width: 100%; font-size: .92rem; margin-top: .3rem; color: var(--soft); }
+input[type=file]::file-selector-button { font: inherit; color: var(--ink); background: var(--paper); border: 1px solid var(--rule); border-radius: 999px; padding: .35rem .9rem; margin-right: .7rem; cursor: pointer; }
+
+main { min-width: 0; max-width: 46rem; }
+main section > * + * { margin-top: 1.3rem; }
+#chain { display: block; width: 100%; overflow: visible; margin-bottom: 1.4rem; }
+#chain .line { stroke: var(--rule); stroke-width: 1.2; } #chain .veil { stroke: var(--field); stroke-width: 4; } #chain .rest { stroke: var(--soft); stroke-width: 1.2; stroke-dasharray: 1.5 5; stroke-linecap: round; }
+#chain .ring, #chain .arm { fill: none; stroke: var(--ink); stroke-width: var(--thin); stroke-linecap: round; transition: stroke-width .5s, opacity .5s; }
+#chain .arm { transition: stroke-width .5s, transform .9s cubic-bezier(.3, 1.5, .5, 1); }
+#chain .open .arm { transform: rotate(128deg); }
+#chain .held .ring, #chain .held .arm { stroke-width: var(--thick); }
+#chain .dot { fill: var(--ink); stroke: var(--ink); stroke-width: 1.1; } #chain .waits .dot { fill: var(--field); }
+#chain .e { cursor: pointer; } #chain .hit { fill: transparent; } #chain .chosen .dot { r: var(--big); }
+#chain .gone { fill: none; stroke: var(--soft); stroke-width: 1; stroke-dasharray: 1.5 3.5; stroke-linecap: round; }
+#chain .faint { fill: none; stroke: var(--rule); stroke-width: 1.1; } #chain .way { stroke: var(--ink); stroke-width: 1.2; fill: none; } #chain .side { fill: var(--field); stroke: var(--soft); stroke-width: 1.1; }
+#chain text { fill: var(--soft); font-size: 12.5px; } #chain .span { stroke: var(--ink); stroke-width: 1.2; }
+
+ul.plain { display: grid; gap: .7rem; } #empty .plain li, #found li { position: relative; padding-left: 1.2rem; }
+#empty .plain li::before, #found li::before { content: ""; position: absolute; left: 0; top: .62em; width: .38em; height: .38em; border-radius: 50%; background: var(--ink); }
+#found { display: grid; gap: .3rem; } #found li::before { background: none; border: 1.3px solid var(--ink); width: .46em; height: .46em; top: .56em; } #found button { background: none; border: 0; padding: .1rem 0; text-align: left; max-width: 100%; } #found button:hover { text-decoration: underline; text-underline-offset: .2em; }
+#state h3 { margin-top: 2.2rem; } #state h3 + * { margin-top: .5rem; } #state h3 label { color: inherit; font-size: inherit; }
+#earlier > * + *, #now > * + *, #second > * + *, #trying > * + * { margin-top: .5rem; } #verdict + p, #fits + p { margin-top: .4rem; } #who, #mended { margin-top: .6rem; }
+#earlier #said { font-size: 1.05rem; letter-spacing: .02em; field-sizing: content; min-height: 3rem; resize: none; }
+#fits { font-size: 1.15rem; line-height: 1.35; margin-top: .8rem; }
+#words { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 5.4em), 1fr)); gap: .1rem 1rem; max-width: 34rem; overflow-wrap: normal; font-size: 1.4rem; letter-spacing: .01em; line-height: 1.5; min-height: 2.1rem; }
+/* which is the third word? They are read row by row */
+#words, #paper .eight { counter-reset: w; } #words span:not(.soft), #paper .eight span { counter-increment: w; } #words span:not(.soft)::before, #paper .eight span::before { content: counter(w); font-size: .5em; color: var(--soft); margin-right: .5em; vertical-align: .35em; }
+#tried { font: .84rem/1.55 ui-monospace, Consolas, monospace; white-space: pre; overflow: auto; }
+
+/* the entries */
+#entries li { border-top: 1px solid var(--rule); padding: .9rem 0 .7rem; display: grid; grid-template-columns: 2.6rem minmax(0, 1fr); scroll-margin-top: 1rem; }
+#entries li:last-child { border-bottom: 1px solid var(--rule); } #entries li.chosen { background: var(--wash); box-shadow: 0 0 0 .6rem var(--wash); border-color: transparent; }
+#entries .n, #entries time { font-variant-numeric: tabular-nums; } #entries .n { color: var(--soft); } #entries .b > * + * { margin-top: .35rem; } #entries header { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1rem; align-items: baseline; } #entries .kind { background: none; border: 0; padding: 0; font-weight: 600; text-align: left; } #entries .kind:hover { text-decoration: underline; text-underline-offset: .2em; text-decoration-thickness: 1px; } #entries time { color: var(--soft); font-size: .84rem; white-space: nowrap; }
+#entries .said, #name, #waits, #entries pre { unicode-bidi: plaintext; } #entries .said { white-space: pre-wrap; } #entries .lab { color: var(--soft); font-size: .92rem; } #entries .f { font-size: .92rem; color: var(--soft); } #entries .f span { color: var(--ink); } #entries .mark { font: .8rem/1.5 ui-monospace, Consolas, monospace; color: var(--soft); }
+#entries pre { font: .82rem/1.5 ui-monospace, Consolas, monospace; background: var(--paper); border: 1px solid var(--rule); border-radius: 6px; padding: .6rem .8rem; margin: .4rem 0 0; white-space: pre-wrap; max-height: 20rem; overflow: auto; }
+#entries .answers li { display: block; border: 0; padding: 0; } #entries .answers li:last-child { border: 0; } #entries .row { display: none; font-size: .92rem; gap: .2rem 1.3rem; } #entries .chosen .row { display: flex; } #entries .more { display: none; } #entries .chosen .more { display: block; } #entries .open { color: var(--warn); }
+
+dialog { background: var(--paper); color: var(--ink); border: 1px solid var(--rule); border-radius: 6px; padding: 1.8rem; width: min(38rem, calc(100vw - 2rem)); } dialog::backdrop { background: rgba(20, 20, 18, .4); } dialog > * + * { margin-top: 1.1rem; }
+#alonetext { font: .8rem/1.5 ui-monospace, Consolas, monospace; } #alonewhich { display: flex; gap: .7rem; align-items: center; } #alonefor { width: auto; margin: 0; padding: .35rem .6rem; }
+footer.band { grid-column: 1 / -1; align-items: center; border-top: 1px solid var(--rule); padding-top: .8rem; }
+body.over::after { content: "Let it go here"; position: fixed; inset: .8rem; border: 1.5px dashed var(--ink); border-radius: 10px; display: grid; place-items: center; font-size: 1.5rem; background: color-mix(in srgb, var(--field) 88%, transparent); z-index: 5; }
+#paper { display: none; }
+
+@media (min-width: 981px) { aside { position: sticky; top: 1.2rem; align-self: start; } }
+@media (max-width: 980px) { .page { grid-template-columns: minmax(0, 1fr); padding: 1.2rem 1.1rem; } aside h1 { margin-top: 1.4rem; } .deck { margin-bottom: 1.4rem; } }
+@media (max-width: 480px) { #words { max-width: 20rem; } #entries li { grid-template-columns: 2rem minmax(0, 1fr); } }
+
+/* The button prints the sheet with the eight words. Whoever prints in the way of the browser gets the record as it stands on the screen */
+@media print {
+  @page { size: A4; margin: 18mm 20mm; }
+  .go, .quiet:not(#older), form, textarea, dialog, footer, #kinds, #start, #earlier h3, #listhelp, #now .small { display: none !important; }
+  .page { display: block; max-width: none; padding: 0; } aside { position: static; } main { max-width: none; } #entries li { break-inside: avoid; } #entries pre { max-height: none; }
+  .sheet .page { display: none; } .sheet #paper { display: block; font: 400 10.5pt/1.5 Inter, sans-serif; }
+  #paper .top { display: flex; justify-content: space-between; font-size: 8.5pt; color: var(--soft); } #paper .top b { font-weight: 500; letter-spacing: .3em; }
+  #paper h2 { font-size: 19pt; margin: 14mm 0 2mm; } #paper .eight { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3mm 4mm; font-size: 17pt; margin: 8mm 0; padding: 6mm 0; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); }
+  #paper p + p { margin-top: 2mm; } #paper .method { margin-top: 10mm; font-size: 8pt; line-height: 1.45; } #paper .method h3 { font-size: 8.5pt; margin-bottom: 1.5mm; }
+}
